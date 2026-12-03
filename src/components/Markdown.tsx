@@ -58,7 +58,7 @@ export function protectDollars(src: string): string {
 export default function Markdown({ source }: { source: string }) {
   return (
     <div className="prose">
-      <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeRaw, rehypeSlug, rehypeKatex]} components={components}>
+      <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeRaw, rehypeSlug, [rehypeKatex, { strict: false }]]} components={components}>
         {protectDollars(source)}
       </ReactMarkdown>
     </div>
