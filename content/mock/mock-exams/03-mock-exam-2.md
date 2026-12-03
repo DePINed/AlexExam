@@ -71,9 +71,9 @@ The first half is correct: private companies usually issue **preferred stock** r
 
 | Round | Price per share | Number of shares issued |
 |---|---|---|
-| Series A | $0.50 | 1,000,000 |
-| Series B | $1.25 | 800,000 |
-| Series C | $2.50 | 1,200,000 |
+| Series A | \$0.50 | 1,000,000 |
+| Series B | \$1.25 | 800,000 |
+| Series C | \$2.50 | 1,200,000 |
 
 a) How many shares are outstanding after the Series C round, and what fraction of the company do the Series C investors own? [2]
 b) What were the pre-money and post-money valuations at the Series C round? [2]
@@ -96,19 +96,19 @@ Check: Series C invested $1{,}200{,}000 \times \$2.50 = \$3{,}000{,}000$, and $\
 c) Founder's fraction $= \dfrac{2{,}000{,}000}{5{,}000{,}000} = 0.40 = 40\%$.
 Value of her stake $= 2{,}000{,}000 \times \$2.50 = \$5{,}000{,}000$.
 
-**Evaluate.** Each round diluted the founder (from 100% to 40%), but each round also raised the price per share, so the value of her 2 million shares rose to $5 million. The Series A investors own 20% and Series B 16%; with the founder's 40% and Series C's 24% the total is 100%. ✓
+**Evaluate.** Each round diluted the founder (from 100% to 40%), but each round also raised the price per share, so the value of her 2 million shares rose to \$5 million. The Series A investors own 20% and Series B 16%; with the founder's 40% and Series C's 24% the total is 100%. ✓
 
 </details>
 </div>
 
 <div class="question">
 
-**Question 5.** [3 marks] A company sells 8 million shares in its IPO at an offer price of $18.00. At the end of the first day of trading the shares close at $22.50. How much money did the company "leave on the table" because of underpricing?
+**Question 5.** [3 marks] A company sells 8 million shares in its IPO at an offer price of \$18.00. At the end of the first day of trading the shares close at \$22.50. How much money did the company "leave on the table" because of underpricing?
 
-A) $4.50 million
-B) $36.00 million
-C) $144.00 million
-D) $180.00 million
+A) \$4.50 million
+B) \$36.00 million
+C) \$144.00 million
+D) \$180.00 million
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -122,7 +122,7 @@ Underpricing per share $= \$22.50 - \$18.00 = \$4.50$ (as a percentage of the of
 
 Money left on the table $= \$4.50 \times 8{,}000{,}000 = \$36{,}000{,}000$.
 
-**Evaluate.** The IPO investors earned a 25% return in one day; the pre-IPO shareholders gave up $36 million of value. Option A is the per-share figure. Option C is the gross proceeds actually raised ($18 × 8 million) and option D is what the shares were worth at the close ($22.50 × 8 million); the money left on the table is the difference between them.
+**Evaluate.** The IPO investors earned a 25% return in one day; the pre-IPO shareholders gave up \$36 million of value. Option A is the per-share figure. Option C is the gross proceeds actually raised (\$18 × 8 million) and option D is what the shares were worth at the close (\$22.50 × 8 million); the money left on the table is the difference between them.
 
 </details>
 </div>

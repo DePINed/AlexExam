@@ -54,12 +54,12 @@ Why the others are wrong: an angel investor (A) is a wealthy *individual* invest
 
 <div class="question">
 
-**Question 3.** [3 marks] A founder started a company with $150,000 of her own money and issued herself 300,000 shares. An angel investor later bought 150,000 shares for $225,000. The company now sells 550,000 new shares to a venture capitalist for $3.3 million. What is the post-money valuation?
+**Question 3.** [3 marks] A founder started a company with \$150,000 of her own money and issued herself 300,000 shares. An angel investor later bought 150,000 shares for \$225,000. The company now sells 550,000 new shares to a venture capitalist for \$3.3 million. What is the post-money valuation?
 
-A) $2,700,000
-B) $3,300,000
-C) $3,675,000
-D) $6,000,000
+A) \$2,700,000
+B) \$3,300,000
+C) \$3,675,000
+D) \$6,000,000
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -75,7 +75,7 @@ Total shares after the round $= 300{,}000 + 150{,}000 + 550{,}000 = 1{,}000{,}00
 
 Post-money valuation $= \$6.00 \times 1{,}000{,}000 = \$6{,}000{,}000$.
 
-**Evaluate.** The venture capitalist pays $3.3 million for 55% of a company now valued at $6 million. Option A ($2.7 million) is the *pre-money* valuation (450,000 old shares × $6). Option B is just the cash invested in this round. Option C adds up all the cash ever invested ($150,000 + $225,000 + $3.3 million), which is not a valuation at all: historical cost says nothing about what the shares are worth today.
+**Evaluate.** The venture capitalist pays \$3.3 million for 55% of a company now valued at \$6 million. Option A (\$2.7 million) is the *pre-money* valuation (450,000 old shares × \$6). Option B is just the cash invested in this round. Option C adds up all the cash ever invested (\$150,000 + \$225,000 + \$3.3 million), which is not a valuation at all: historical cost says nothing about what the shares are worth today.
 
 </details>
 </div>
@@ -95,12 +95,12 @@ That description is a **firm commitment** IPO: the underwriter buys the whole is
 
 <div class="question">
 
-**Question 5.** [3 marks] A publishing company goes public at an offer price of $14.00 per share. The underwriters charge a spread of 7%. If 3.5 million shares are sold, how much does the company receive?
+**Question 5.** [3 marks] A publishing company goes public at an offer price of \$14.00 per share. The underwriters charge a spread of 7%. If 3.5 million shares are sold, how much does the company receive?
 
-A) $3.43 million
-B) $45.57 million
-C) $49.00 million
-D) $52.43 million
+A) \$3.43 million
+B) \$45.57 million
+C) \$49.00 million
+D) \$52.43 million
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -114,14 +114,14 @@ Gross $= \$14.00 \times 3{,}500{,}000 = \$49{,}000{,}000$.
 
 Net to the firm $= \$49{,}000{,}000 \times (1 - 0.07) = \$49{,}000{,}000 \times 0.93 = \$45{,}570{,}000$.
 
-**Evaluate.** The firm receives $45.57 million; the underwriters keep $3.43 million (option A is the fee, not the proceeds). Option C forgets the spread. Option D *adds* the spread, which is backwards: the underwriter is paid out of the proceeds, not on top of them.
+**Evaluate.** The firm receives \$45.57 million; the underwriters keep \$3.43 million (option A is the fee, not the proceeds). Option C forgets the spread. Option D *adds* the spread, which is backwards: the underwriter is paid out of the proceeds, not on top of them.
 
 </details>
 </div>
 
 <div class="question">
 
-**Question 6.** [6 marks] You founded a firm three years ago, contributing $200,000 for 2,000,000 shares. You later sold 600,000 shares to angel investors. A venture capitalist now offers to invest $4.55 million for 1,300,000 newly issued shares.
+**Question 6.** [6 marks] You founded a firm three years ago, contributing \$200,000 for 2,000,000 shares. You later sold 600,000 shares to angel investors. A venture capitalist now offers to invest \$4.55 million for 1,300,000 newly issued shares.
 
 a) What price per share is the venture capitalist paying? [1]
 b) What are the pre-money and post-money valuations? [2]
@@ -147,7 +147,7 @@ c) VC ownership $= \dfrac{1{,}300{,}000}{3{,}900{,}000} = 0.3333 = 33.33\%$.
 d) Your ownership $= \dfrac{2{,}000{,}000}{3{,}900{,}000} = 0.5128 = 51.28\%$.
 Value of your shares $= 2{,}000{,}000 \times \$3.50 = \$7{,}000{,}000$.
 
-**Evaluate.** You gave up a third of the company for $4.55 million of new capital but kept a majority (51.28%), and your stake is now worth $7 million, 35 times your original $200,000. The angel investors hold the remaining $600{,}000 / 3{,}900{,}000 = 15.38\%$; the three percentages sum to 100%.
+**Evaluate.** You gave up a third of the company for \$4.55 million of new capital but kept a majority (51.28%), and your stake is now worth \$7 million, 35 times your original \$200,000. The angel investors hold the remaining $600{,}000 / 3{,}900{,}000 = 15.38\%$; the three percentages sum to 100%.
 
 </details>
 </div>
@@ -202,7 +202,7 @@ Why the others are wrong: a domestic bond (A) is issued by a local company in it
 
 **Answer: TRUE.**
 
-Interest is an expense that lowers taxable income, so each euro of interest saves the firm $\text{tax rate} \times 1$ euro of tax. Dividends are paid out of after-tax profit and save nothing. The slides' example: EBIT of $1,000,000, interest of $200,000, tax rate 21% → tax shield $= \$200{,}000 \times 0.21 = \$42{,}000$ per year compared with all-equity financing. This tax advantage is the main reason debt is said to be "cheaper" than equity, but it must be weighed against the costs of financial distress that come with higher leverage.
+Interest is an expense that lowers taxable income, so each euro of interest saves the firm $\text{tax rate} \times 1$ euro of tax. Dividends are paid out of after-tax profit and save nothing. The slides' example: EBIT of \$1,000,000, interest of \$200,000, tax rate 21% → tax shield $= \$200{,}000 \times 0.21 = \$42{,}000$ per year compared with all-equity financing. This tax advantage is the main reason debt is said to be "cheaper" than equity, but it must be weighed against the costs of financial distress that come with higher leverage.
 
 </details>
 </div>
@@ -224,19 +224,19 @@ D) €153.75 million
 
 **Execute.** $€150 \text{ million} \times (1 - 0.025) = €150 \text{ million} \times 0.975 = €146.25 \text{ million}$.
 
-**Evaluate.** Fees of $€3.75$ million are deducted. Option A wrongly deducts the 5% coupon as if it were a fee. Option C ignores the fee. Option D adds the fee instead of subtracting it. Note the firm still owes the full €150 million at maturity and pays interest of $0.05 \times €150 = €7.5$ million per year on the full face value, which is why the true cost of the debt is slightly above 5%.
+**Evaluate.** Fees of €3.75 million are deducted. Option A wrongly deducts the 5% coupon as if it were a fee. Option C ignores the fee. Option D adds the fee instead of subtracting it. Note the firm still owes the full €150 million at maturity and pays interest of $0.05 \times €150 = €7.5$ million per year on the full face value, which is why the true cost of the debt is slightly above 5%.
 
 </details>
 </div>
 
 <div class="question">
 
-**Question 11.** [3 marks] A convertible bond has a face value of $1,000 and a conversion ratio of 40. The company's shares currently trade at $22. What is the bond's conversion price?
+**Question 11.** [3 marks] A convertible bond has a face value of \$1,000 and a conversion ratio of 40. The company's shares currently trade at \$22. What is the bond's conversion price?
 
-A) $22.00
-B) $25.00
-C) $40.00
-D) $45.45
+A) \$22.00
+B) \$25.00
+C) \$40.00
+D) \$45.45
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -246,7 +246,7 @@ D) $45.45
 
 **Execute.** $\dfrac{\$1{,}000}{40} = \$25.00$ per share.
 
-**Evaluate.** With the stock at $22, converting would give $40 \times \$22 = \$880$ of shares, less than the $1,000 face value, so the holder would not convert yet. Option A is the current market price, which has nothing to do with the terms written into the bond. Option C is the conversion ratio itself. Option D is $\$1{,}000 / \$22$, the number of shares you *would need* to receive at today's price, not the conversion price.
+**Evaluate.** With the stock at \$22, converting would give $40 \times \$22 = \$880$ of shares, less than the \$1,000 face value, so the holder would not convert yet. Option A is the current market price, which has nothing to do with the terms written into the bond. Option C is the conversion ratio itself. Option D is $\$1{,}000 / \$22$, the number of shares you *would need* to receive at today's price, not the conversion price.
 
 </details>
 </div>

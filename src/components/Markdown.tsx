@@ -30,6 +30,7 @@ export function protectDollars(src: string): string {
     if (inFence) { out += ch; i++; continue; }
     if (!inMath && ch === "`") { inCode = !inCode; out += ch; i++; continue; }
     if (inCode) { out += ch; i++; continue; }
+    if (inMath && ch === "€") { out += "\\text{€}"; i++; continue; }
     if (ch === "\\" && next === "$") { out += inMath ? "\\textdollar " : "\\$"; i += 2; continue; }
     if (ch === "\\" && next !== undefined) { out += ch + next; i += 2; continue; }
     if (ch === "$") {
