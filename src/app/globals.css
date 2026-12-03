@@ -12,6 +12,7 @@
   --font-mono: var(--font-geist-mono);
 }
 
+html, body { max-width: 100%; overflow-x: hidden; }
 body {
   background: var(--background);
   color: var(--foreground);
@@ -36,7 +37,11 @@ body {
 .prose pre code { background: none; padding: 0; }
 .prose blockquote { border-left: 3px solid #d4d4d8; padding-left: 1rem; color: #52525b; }
 .prose hr { border: 0; border-top: 1px solid #e4e4e7; margin: 2.5em 0; }
-.prose table { width: 100%; border-collapse: collapse; font-size: 0.95em; }
+.prose table { width: 100%; border-collapse: collapse; font-size: 0.95em; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.prose table tbody, .prose table thead { display: table; width: 100%; }
+.prose .katex { white-space: normal; }
+.prose .katex-display > .katex { white-space: nowrap; }
+.prose h1, .prose h2, .prose h3, .prose p, .prose li { overflow-wrap: anywhere; }
 .prose th, .prose td { border: 1px solid #e4e4e7; padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
 .prose th { background: #fafafa; font-weight: 600; }
 .prose .katex-display { overflow-x: auto; padding: 0.25rem 0; }
