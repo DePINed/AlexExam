@@ -112,3 +112,9 @@ The official exam formula sheet lists the heading "Raising Equity Capital & Long
 8. Underpricing = (first-day close − offer price) ÷ offer price; money left on the table = (close − offer) × shares sold; net proceeds = offer price × shares × (1 − spread).
 9. The four IPO puzzles are underpricing, cyclicality, high cost and long-run underperformance; underpricing exists because underwriters bearing firm-commitment risk deliberately price low (the book), and because of the winner's curse: uninformed investors get full allocations only in bad deals, so IPOs must be underpriced on average to keep them bidding.
 10. A rights issue raises (old shares ÷ rights per new share) × subscription price; the ex-rights price is (n × P_cum + S) ÷ (n + 1) and the holder loses nothing. A cash offer's advantage is the underwriter's certification; an SEO announcement lowers the price (about 1.5% in the book's chart) because of adverse selection.
+
+<div class="tip">
+
+**In the book:** Key Points and Equations and Key Terms, pp. 453–454 (PDF 482–483), **Should read**. Full reading plan: [Read in the book](/chapters/ch14-raising-equity-capital/read-in-the-book).
+
+</div>

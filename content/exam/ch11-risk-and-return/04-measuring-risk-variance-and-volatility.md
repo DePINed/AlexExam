@@ -194,3 +194,9 @@ Answer on paper, from memory, before opening the answers.
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §11.2 The Variance and Volatility of Returns (Example 11.3) with the Common Mistake box, pp. 342–344 (PDF 371–373), **Must read**; Using Excel box on the standard deviation, p. 344 (PDF 373), **Skim**. Full reading plan: [Read in the book](/chapters/ch11-risk-and-return/read-in-the-book).
+
+</div>

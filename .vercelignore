@@ -1,0 +1,5 @@
+# Never upload course files or textbooks (copyrighted, kept locally only)
+materials/
+# Local-only files
+.env*
+*.log

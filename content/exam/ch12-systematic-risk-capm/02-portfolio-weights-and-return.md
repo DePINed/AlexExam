@@ -102,7 +102,7 @@ $$
 
 To use it you need exactly two ingredients: the expected return of each asset, and the weight of each asset (Critical Thinking question 1).
 
-A theory twist from the textbook problems (problem 5): you could instead compute the portfolio's expected return directly, from the expected end value and dividends of the portfolio as a whole. Which method gives the higher number? Neither: both give exactly the same expected return, because the expectation of a weighted sum is the weighted sum of the expectations.
+A theory twist from the textbook problems (problem 6; problem 5 in the 3rd edition): you could instead compute the portfolio's expected return directly, from the expected end value and dividends of the portfolio as a whole. Which method gives the higher number? Neither: both give exactly the same expected return, because the expectation of a weighted sum is the weighted sum of the expectations.
 
 <div class="memo">
 
@@ -159,4 +159,10 @@ The first two lines are printed on your exam formula sheet (as $w_i$ and $R_p$).
 4. Need: each asset's expected return and each asset's weight. Not needed: the assets' volatilities and their correlation (those are for portfolio *risk*).
 
 </details>
+</div>
+
+<div class="tip">
+
+**In the book:** §12.1 The Expected Return of a Portfolio, pp. 364–366 (PDF 393–395), **Must read**. Full reading plan: [Read in the book](/chapters/ch12-systematic-risk-capm/read-in-the-book).
+
 </div>

@@ -44,3 +44,9 @@ The lecturer's slides cover four things in depth: portfolio weights and returns 
 **How to study this chapter.** Read lessons 02 to 06 in order with a pen. Each lesson has one worked example per formula; redo it yourself before moving on, and do not open the next lesson until you have passed the recall check at the end of the current one (write the answers, then compare). Then do the practice sets. The formula sheet you get in the exam prints every formula of this chapter (portfolio weight and return, the two-stock variance, correlation = covariance ÷ product of volatilities, market capitalisation, beta = covariance ÷ market variance, portfolio beta, the CAPM), but in a cramped block with no words. Lesson 07 walks through that block line by line so you can find each formula under exam pressure; the skill you must bring is knowing *which* line answers *which* question.
 
 </div>
+
+<div class="tip">
+
+**In the book:** Chapter opener and introduction, pp. 363–364 (PDF 392–393), **Skim**; §12.4 Summary of the Capital Asset Pricing Model and The Big Picture, pp. 388–389 (PDF 417–418), **Should read**. Full reading plan: [Read in the book](/chapters/ch12-systematic-risk-capm/read-in-the-book).
+
+</div>

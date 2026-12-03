@@ -171,3 +171,9 @@ Close the page and answer on paper:
 </details>
 
 </div>
+
+<div class="tip">
+
+**In the book:** §14.2 Advantages and Disadvantages, Underwriters, SEC Filings, Valuation and Pricing the Deal, pp. 434–441 (PDF 463–470), **Must read**; §14.2 Other IPO Types (best-efforts, auction), pp. 441–444 (PDF 470–473), **Must read**. Full reading plan: [Read in the book](/chapters/ch14-raising-equity-capital/read-in-the-book).
+
+</div>

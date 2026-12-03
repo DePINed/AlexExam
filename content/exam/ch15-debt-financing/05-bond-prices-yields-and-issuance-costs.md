@@ -215,3 +215,9 @@ Exam habit for every bond-price question: write the four inputs in a row before 
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §15.1 Public Debt (face value versus money raised, OID bonds), pp. 461–462 (PDF 490–491), **Must read**; Problems 1–3, p. 474 (PDF 503), **Should read**. The bond price formula itself is in the book's Chapter 6, not Chapter 15. Full reading plan: [Read in the book](/chapters/ch15-debt-financing/read-in-the-book).
+
+</div>

@@ -97,7 +97,7 @@ Plot the stock's excess returns (return minus the risk-free rate) against the ma
 
 In the book's notation the fitted line is the **linear regression** $R_i - r_f = \alpha_i + \beta_i\,(R_{Mkt} - r_f) + \varepsilon_i$ (book formula; may not be on the slides): $\beta_i$ is the slope, $\varepsilon_i$ is the **error (residual) term**, zero on average, which is the firm-specific, diversifiable risk, and the intercept $\alpha_i$ is the stock's **alpha**, the distance of its average return above or below the security market line. Under the CAPM, alpha should be about zero.
 
-Data sources typically estimate beta from two to five years of weekly or monthly returns (most use five years of monthly returns), with the S&P 500 as the market, and different websites use different windows, so they quote different betas for the same stock. The textbook's own regression is Apple against the S&P 500 over 2008–2012: the slope, and so the beta, is about 1.2. A quoted beta is always an estimate, not a fixed property of the firm: the sibling edition's Callaway Golf example gives a beta of 1.76 with a 95% confidence interval from 1.5 to 2.0, which at a 3% risk-free rate and a 5% market risk premium means a cost of equity anywhere from 10.5% to 13%. Textbook problem 24 makes the same point with Microsoft: estimate its beta in four successive five-year windows (1987–1991 up to 2002–2006) and explain how its exposure to systematic risk changed. Two book statements worth memorising: unlike an average return, a reliable beta can be estimated from just a few years of data (the book's box: with a 20% volatility you would need about 1,600 years of returns to pin a stock's average return down to within ±1%, which is why we do not estimate expected returns directly); and betas tend to remain fairly stable over time, whereas alphas do not persist.
+Data sources typically estimate beta from two to five years of weekly or monthly returns (most use five years of monthly returns), with the S&P 500 as the market, and different websites use different windows, so they quote different betas for the same stock. The textbook's own regression is Apple against the S&P 500 over 2008–2012: the slope, and so the beta, is about 1.2. A quoted beta is always an estimate, not a fixed property of the firm: the sibling edition's Callaway Golf example gives a beta of 1.76 with a 95% confidence interval from 1.5 to 2.0, which at a 3% risk-free rate and a 5% market risk premium means a cost of equity anywhere from 10.5% to 13%. Textbook problem 27 (problem 24 in the 3rd edition) makes the same point with Microsoft: estimate its beta in four successive five-year windows (1987–1991 up to 2002–2006) and explain how its exposure to systematic risk changed. Two book statements worth memorising: unlike an average return, a reliable beta can be estimated from just a few years of data (the book's box: with a 20% volatility you would need about 1,600 years of returns to pin a stock's average return down to within ±1%, which is why we do not estimate expected returns directly); and betas tend to remain fairly stable over time, whereas alphas do not persist.
 
 ### (b) From covariance and variance
 
@@ -197,4 +197,10 @@ $\beta_P = 0.25 \times 1.2 + 0.25 \times 0.6 + 0.50 \times 1.0 = 0.30 + 0.15 + 0
 5. Nothing. Each holding's value moves in step with the firm's market cap, so the weights stay value weights.
 
 </details>
+</div>
+
+<div class="tip">
+
+**In the book:** §12.3 Measuring Systematic Risk, pp. 375–382 (PDF 404–411), **Must read** (its Stock Market Indexes subsection, pp. 376–377, is **Should read**; skip the Using Excel box on p. 382); §12.4 The CAPM and Portfolios, for Eq. 12.7 (portfolio beta), p. 387 (PDF 416), **Must read**. Full reading plan: [Read in the book](/chapters/ch12-systematic-risk-capm/read-in-the-book).
+
 </div>

@@ -172,3 +172,9 @@ Answer on paper, from memory, before opening the answers.
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §11.4 Common Versus Independent Risk, pp. 348–350 (PDF 377–379), **Must read**; §11.5 Diversification in Stock Portfolios, pp. 350–355 (PDF 379–384), **Must read**; Common Mistake box A Fallacy of Long-Run Diversification, p. 355 (PDF 384), **Skim**. Full reading plan: [Read in the book](/chapters/ch11-risk-and-return/read-in-the-book).
+
+</div>

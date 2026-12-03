@@ -212,3 +212,9 @@ Close the page and answer on paper:
 </details>
 
 </div>
+
+<div class="tip">
+
+**In the book:** §14.1 Securities and Valuation (pre- and post-money valuation, Example 14.1), pp. 432–434 (PDF 461–463), **Must read**; Problems 1–6, pp. 454–455 (PDF 483–484), **Should read**. Full reading plan: [Read in the book](/chapters/ch14-raising-equity-capital/read-in-the-book).
+
+</div>

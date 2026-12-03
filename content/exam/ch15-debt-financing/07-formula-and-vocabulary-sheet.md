@@ -123,3 +123,9 @@
 8. Net proceeds = gross × (1 − fee); the true rate of a loan with fees is interest on the gross divided by the net received.
 9. Covenants lower the bondholders' risk and so the yield, which is why issuers accept them; a callable bond sells for less and yields more because the issuer holds the option; a convertible or puttable bond sells for more and yields less because the holder holds the option.
 10. Conversion price = face ÷ ratio, conversion value = ratio × share price; a premium callable bond has YTC < YTM and its yield to worst is the YTC; a sinking fund raises the company's yearly outflows and shrinks the final one.
+
+<div class="tip">
+
+**In the book:** Key Points and Equations, pp. 472–473 (PDF 501–502), **Should read**; Key Terms, pp. 472–473 (PDF 501–502), **Should read**. Full reading plan: [Read in the book](/chapters/ch15-debt-financing/read-in-the-book).
+
+</div>

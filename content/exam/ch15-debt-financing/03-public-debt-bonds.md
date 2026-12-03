@@ -172,3 +172,9 @@ Exam habit: for "which type of debt is this?" questions, first decide **secured 
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §15.1 Public Debt: the prospectus, secured and unsecured debt, seniority, pp. 461–464 (PDF 490–493), **Must read**; §15.1 International Bond Markets, pp. 464–465 (PDF 493–494), **Must read**. Full reading plan: [Read in the book](/chapters/ch15-debt-financing/read-in-the-book).
+
+</div>

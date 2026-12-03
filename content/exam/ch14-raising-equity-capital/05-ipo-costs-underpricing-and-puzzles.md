@@ -183,3 +183,9 @@ Close the page and answer on paper:
 </details>
 
 </div>
+
+<div class="tip">
+
+**In the book:** §14.2 Pricing the Deal and Managing Risk (the spread), pp. 440–441 (PDF 469–470), **Must read**; §14.3 IPO Puzzles, pp. 444–448 (PDF 473–477), **Must read** (the hot/cold markets and long-run performance parts: **Should read**). Full reading plan: [Read in the book](/chapters/ch14-raising-equity-capital/read-in-the-book).
+
+</div>

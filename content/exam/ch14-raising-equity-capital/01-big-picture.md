@@ -44,3 +44,9 @@ The mocks show exactly the style. Expect:
 Read lessons 02–06 in order; each builds the vocabulary the next one uses. Lesson 03 (funding rounds) and lesson 05 (IPO costs) carry nearly all the calculations. At the end of every lesson there is a recall check: close the page, answer on paper, then open the answers. Then do the theory set (08), the calculation set (09), and finish with the 30-minute drill (10).
 
 *Study tip: before you open lesson 02, say the five lines in the violet box aloud once. They will mean little now; by lesson 06 they will be a complete summary you own.*
+
+<div class="tip">
+
+**In the book:** Chapter opener and learning objectives, p. 429 (PDF 458), **Skim**; Key Points and Equations, pp. 453–454 (PDF 482–483), **Should read**. Full reading plan: [Read in the book](/chapters/ch14-raising-equity-capital/read-in-the-book).
+
+</div>

@@ -43,3 +43,9 @@ From the mock exams and the module guide (Critical Thinking 1–11; Problems 1, 
 Most marks in this chapter come from knowing the definitions precisely. Read each lesson once for understanding, then do the vocabulary sheet (07) as a self-test: cover the right-hand column and define each term in one sentence. Finish every lesson with its recall check, on paper, before you open the answers.
 
 </div>
+
+<div class="tip">
+
+**In the book:** Chapter opener and learning objectives, pp. 459–460 (PDF 488–489), **Skim**; Key Points and Equations, pp. 472–473 (PDF 501–502), **Should read**. Your 3rd edition has no section on Treasury, municipal or asset-backed debt (the newer edition's §15.2), so lesson 04 is your only source for it. Full reading plan: [Read in the book](/chapters/ch15-debt-financing/read-in-the-book).
+
+</div>

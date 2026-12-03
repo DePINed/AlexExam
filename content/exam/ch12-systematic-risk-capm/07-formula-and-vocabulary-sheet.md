@@ -114,3 +114,9 @@ The sheet also repeats the Chapter 11 tools you need for problems that start fro
 8. The CAPM says $E[R_i] = r_f + \beta_i(E[R_{Mkt}] - r_f)$: systematic risk drives expected returns; the market risk premium is $E[R_{Mkt}] - r_f$, and this expected return is the firm's cost of equity capital.
 9. The beta of a portfolio is the weighted average of the betas of its securities, so a portfolio's CAPM expected return can be found either by averaging the stocks' CAPM returns or by applying the CAPM to the portfolio beta; both give the same answer.
 10. The security market line plots expected return against beta with intercept $r_f$ and slope equal to the market risk premium, passing through the market at $(1, E[R_{Mkt}])$; a stock above the line is underpriced (buy), a stock below it is overpriced.
+
+<div class="tip">
+
+**In the book:** Key Points and Equations and Key Terms, pp. 389–390 (PDF 418–419), **Should read**. Full reading plan: [Read in the book](/chapters/ch12-systematic-risk-capm/read-in-the-book).
+
+</div>

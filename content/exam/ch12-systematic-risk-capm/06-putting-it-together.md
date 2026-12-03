@@ -176,3 +176,9 @@ Apple's managers delivered far more than the 12.9% investors required for its sy
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §12.4 The CAPM and Portfolios (Example 12.8), pp. 387–388 (PDF 416–417), **Must read**; §12.4 Summary of the Capital Asset Pricing Model, p. 388 (PDF 417), **Should read**. Full reading plan: [Read in the book](/chapters/ch12-systematic-risk-capm/read-in-the-book).
+
+</div>

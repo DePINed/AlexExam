@@ -109,3 +109,9 @@ Ranking by return = ranking by volatility. Stocks beat bonds; small stocks beat 
 8. **Common (systematic, market, undiversifiable) risk** hits all firms together and stays in a portfolio; **independent (unsystematic, firm-specific, diversifiable) risk** averages out: with $N$ independent firms, volatility falls to $\mathrm{SD}/\sqrt{N}$.
 9. The volatility of an individual stock is higher than that of a well-diversified portfolio, yet among individual stocks there is **no clear relation** between volatility and average return.
 10. The **risk premium** of a security depends only on its systematic risk, not on its unsystematic risk: investors can remove diversifiable risk for free, so competition leaves no reward for bearing it.
+
+<div class="tip">
+
+**In the book:** Key Points and Equations, pp. 355–356 (PDF 384–385), **Should read**; Key Terms, pp. 355–356 (PDF 384–385), **Skim**. Full reading plan: [Read in the book](/chapters/ch11-risk-and-return/read-in-the-book).
+
+</div>

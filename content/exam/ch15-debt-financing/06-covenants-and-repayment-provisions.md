@@ -250,3 +250,9 @@ Exam habit: for any "which is more valuable / which yields more" question, ask *
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §15.2 Bond Covenants, pp. 465–466 (PDF 494–495), **Must read**; §15.3 Repayment Provisions (calls, yield to call, sinking funds, convertibles), pp. 466–471 (PDF 495–500), **Must read**. In the 6th edition these are §15.3 and §15.4. Full reading plan: [Read in the book](/chapters/ch15-debt-financing/read-in-the-book).
+
+</div>

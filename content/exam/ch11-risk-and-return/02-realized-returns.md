@@ -145,7 +145,7 @@ When the book's problem gives a year of prices with four or five dividends and t
 
 Realized return for the year (compound the five periods): $-8.97\%$, $-3.29\%$, $+10.38\%$, $+21.19\%$, $+7.47\%$, so $(0.9103)(0.9671)(1.1038)(1.2119)(1.0747) - 1 = 26.55\%$.
 
-Dividend yield for the year $= (4 \times 0.17)/33.88 = 0.68/33.88 = 2.01\%$. Capital gain yield $= (41.99 - 33.88)/33.88 = 8.11/33.88 = 23.94\%$. Sum $= 25.95\%$: a little below 26.55% because the reinvested dividends grew too. Almost all of the year's return was price appreciation.
+Dividend yield for the year $= (4 \times 0.17)/33.88 = 0.68/33.88 = 2.01\%$. Capital gain yield $= (41.99 - 33.88)/33.88 = 8.11/33.88 = 23.94\%$. Sum $= 25.95\%$: a little below 26.55% because the reinvested dividends grew too. Almost all of the year's return was price appreciation. The course's solutions manual computes the dividend yield a second way: each dividend divided by the share price at the start of *its own* period (0.17/33.88, 0.17/30.67, 0.17/29.49, 0.17/32.38), then those four small returns compounded, which gives **2.17%**. Both are accepted ways to answer; if a multiple-choice option shows 2.17% rather than 2.01%, it is the manual's period-by-period version. The capital gain, 23.94%, is the same either way.
 
 </div>
 
@@ -207,4 +207,10 @@ Answer on paper, from memory, before opening the answers.
 5. The **starting** price. The second slip is forgetting the dividend when the question mentions it in passing (DVY: 12.51%, not 11.86%).
 
 </details>
+</div>
+
+<div class="tip">
+
+**In the book:** §11.2 Historical Risks and Returns of Stocks: Computing Historical Returns (Examples 11.1–11.2), pp. 336–339 (PDF 365–368), **Must read**. Full reading plan: [Read in the book](/chapters/ch11-risk-and-return/read-in-the-book).
+
 </div>

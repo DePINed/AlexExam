@@ -168,3 +168,9 @@ Answer on paper, from memory, before opening the answers.
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §11.2 The Normal Distribution (Example 11.4, Table 11.2), pp. 345–347 (PDF 374–376), **Must read**; §11.3 The Historical Tradeoff Between Risk and Return, pp. 347–348 (PDF 376–377), **Must read**. Full reading plan: [Read in the book](/chapters/ch11-risk-and-return/read-in-the-book).
+
+</div>

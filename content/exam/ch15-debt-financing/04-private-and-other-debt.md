@@ -143,3 +143,9 @@ Exam habit: if a question says "sold directly to institutional investors without
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §15.1 Private Debt, pp. 460–461 (PDF 489–490), **Must read**; §15.3 Leveraged Buyouts, pp. 471–472 (PDF 500–501), **Should read**. Government, municipal and asset-backed debt are the newer edition's §15.2, which your 3rd edition does not have: learn them from this lesson. Full reading plan: [Read in the book](/chapters/ch15-debt-financing/read-in-the-book).
+
+</div>

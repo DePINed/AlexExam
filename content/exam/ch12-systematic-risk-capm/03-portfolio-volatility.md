@@ -204,3 +204,9 @@ The book's formula for an equally weighted portfolio of $n$ stocks (book formula
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §12.2 The Volatility of a Portfolio, pp. 367–374 (PDF 396–403), **Must read** (all four subsections; skip the Using Excel box on p. 371 and the Markowitz box on p. 374). Full reading plan: [Read in the book](/chapters/ch12-systematic-risk-capm/read-in-the-book).
+
+</div>

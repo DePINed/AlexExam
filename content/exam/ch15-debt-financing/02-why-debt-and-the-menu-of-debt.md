@@ -144,3 +144,9 @@ Exam habit: when a question asks for an "advantage of debt", answer with the two
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** Chapter opener, pp. 459–460 (PDF 488–489), **Skim**; §15.1 Private Debt, pp. 460–461 (PDF 489–490), **Must read**. The tax shield, distress costs and rating grades are not in this chapter of the book; learn them here. Full reading plan: [Read in the book](/chapters/ch15-debt-financing/read-in-the-book).
+
+</div>

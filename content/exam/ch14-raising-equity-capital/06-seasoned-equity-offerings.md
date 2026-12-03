@@ -190,3 +190,9 @@ Close the page and answer on paper:
 </details>
 
 </div>
+
+<div class="tip">
+
+**In the book:** §14.4 SEO Process (cash and rights offers, Example 14.4), pp. 449–451 (PDF 478–480), **Must read**; §14.4 SEO Price Reaction and SEO Costs, pp. 451–452 (PDF 480–481), **Must read**. Full reading plan: [Read in the book](/chapters/ch14-raising-equity-capital/read-in-the-book).
+
+</div>

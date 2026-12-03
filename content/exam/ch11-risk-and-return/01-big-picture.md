@@ -41,3 +41,9 @@ The cost of equity in the CAPM (Chapter 12), the WACC, and every discount rate y
 **How to study this chapter.** Read lessons 02 to 06 in order with a pen. Each one has a worked example that uses exactly the arithmetic the exam asks for, violet "Remember it" boxes to anchor each idea, and a recall check at the end that you must do on paper before moving on. Then do the theory set (08), the calculation set (09) and finally the 30-minute drill (10) under exam conditions, with only the formula sheet (lesson 07 shows you how it is laid out).
 
 </div>
+
+<div class="tip">
+
+**In the book:** Chapter opener, pp. 333–334 (PDF 362–363), **Skim**; §11.1 A First Look at Risk and Return, pp. 334–336 (PDF 363–365), **Must read**. Full reading plan: [Read in the book](/chapters/ch11-risk-and-return/read-in-the-book).
+
+</div>

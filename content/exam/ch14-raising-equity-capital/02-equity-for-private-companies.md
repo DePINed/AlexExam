@@ -118,3 +118,9 @@ Close the page and answer on paper:
 </details>
 
 </div>
+
+<div class="tip">
+
+**In the book:** §14.1 Sources of Funding, pp. 430–432 (PDF 459–461), **Must read**; §14.1 Securities and Valuation (convertible preferred stock), p. 432 (PDF 461), **Must read**; §14.1 Exiting an Investment in a Private Company, p. 434 (PDF 463), **Must read**. Full reading plan: [Read in the book](/chapters/ch14-raising-equity-capital/read-in-the-book).
+
+</div>

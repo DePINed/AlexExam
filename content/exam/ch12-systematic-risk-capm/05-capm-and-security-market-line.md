@@ -181,3 +181,9 @@ The stock offers only 11% $<$ 12.2%: it plots **below** the SML. Do not buy; it 
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §12.4 The CAPM Equation Relating Risk to Expected Return, pp. 383–384 (PDF 412–413), **Must read**; §12.4 The Security Market Line with Example 12.7, pp. 385–387 (PDF 414–416), **Must read**. Full reading plan: [Read in the book](/chapters/ch12-systematic-risk-capm/read-in-the-book).
+
+</div>

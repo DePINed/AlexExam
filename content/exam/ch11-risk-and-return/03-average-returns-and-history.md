@@ -135,3 +135,9 @@ Answer on paper, from memory, before opening the answers.
 
 </details>
 </div>
+
+<div class="tip">
+
+**In the book:** §11.1 A First Look at Risk and Return, pp. 334–336 (PDF 363–365), **Must read**; §11.2 Average Annual Returns and the box Arithmetic Average Returns Versus Compound Annual Returns, pp. 339–341 (PDF 368–370), **Must read**. Full reading plan: [Read in the book](/chapters/ch11-risk-and-return/read-in-the-book).
+
+</div>
