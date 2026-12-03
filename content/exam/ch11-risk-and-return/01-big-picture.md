@@ -5,7 +5,7 @@ Chapter 11 answers one question: **when you invest in stocks, what do you get, a
 ## The story in four steps
 
 1. **Measure what you earned.** A stock pays you in two ways: the dividend and the change in price. Add them, divide by what you paid, and you have the **realized return**. Over several periods you compound the returns; over several years you average them.
-2. **Look at history.** From 1926 to 2021, $100 in small US stocks grew to about $10 million, $100 in the S&P 500 to about $1.3 million, and $100 in Treasury bills to only about $2,100. But the stock lines on the chart are wild and the T-bill line is almost flat. Higher average return came with far bigger swings.
+2. **Look at history.** From 1926 to 2021, \$100 in small US stocks grew to about \$10 million, \$100 in the S&P 500 to about \$1.3 million, and \$100 in Treasury bills to only about \$2,100. But the stock lines on the chart are wild and the T-bill line is almost flat. Higher average return came with far bigger swings.
 3. **Put a number on the swings.** The spread of returns around their average is the **variance**; its square root is the **standard deviation**, which finance calls **volatility**. Once you have an average and a volatility you can say "95% of years will fall within average ± 2 SD" (the **95% prediction interval**).
 4. **Ask which risk gets paid.** Large diversified portfolios of stocks line up neatly: more volatility, more return. Individual stocks do not. The reason is **diversification**: risk that is specific to one firm (independent, idiosyncratic, unsystematic) averages out in a portfolio, so the market does not pay you a premium for carrying it. Only **common (systematic, market) risk**, which no amount of diversification removes, earns a risk premium. Chapter 12 then measures that systematic risk with beta.
 
@@ -15,7 +15,7 @@ The cost of equity in the CAPM (Chapter 12), the WACC, and every discount rate y
 
 ## What the exam can ask you (from the slides, the module-guide problems and both mock exams)
 
-1. Compute a realized return and split it into **dividend yield** and **capital gain yield** (Microsoft example on the slides; mock question "DVY fund: $59, dividend $0.38, sold at $66").
+1. Compute a realized return and split it into **dividend yield** and **capital gain yield** (Microsoft example on the slides; mock question "DVY fund: \$59, dividend \$0.38, sold at \$66").
 2. Compound several quarterly returns into one annual return, or work backwards: what sale price (or purchase price) gives a required return?
 3. Compute the **average annual return**, the **variance (with $T-1$)** and the **standard deviation** of a short series of returns (mock: Ford 20%, 30%, 30%, 20%; mock: −4%, 28%, 12%, 4%).
 4. Compute the **arithmetic** and the **geometric** average return (formula sheet) and say which one you would use to forecast next year versus to describe what you actually earned.

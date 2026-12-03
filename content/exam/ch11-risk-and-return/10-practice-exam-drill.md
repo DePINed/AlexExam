@@ -104,7 +104,7 @@ A) total, market  B) systematic, unsystematic  C) diversifiable, systematic  D) 
 
 <div class="question">
 
-**Question 9 (3 min).** You hold 200 shares of X bought at $15 and 100 shares of Y bought at $40. X rises to $18 and Y falls to $36. The return on your portfolio is closest to:
+**Question 9 (3 min).** You hold 200 shares of X bought at \$15 and 100 shares of Y bought at \$40. X rises to \$18 and Y falls to \$36. The return on your portfolio is closest to:
 
 A) 5.00%  B) 2.86%  C) −1.43%  D) 10.00%
 

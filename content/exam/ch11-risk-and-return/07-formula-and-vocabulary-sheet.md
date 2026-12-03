@@ -41,12 +41,12 @@ and under "Uncategorized":
 
 ## Historical numbers worth remembering (1926–2021, US)
 
-| | Average return | Volatility | $100 became |
+| | Average return | Volatility | \$100 became |
 |---|---|---|---|
-| Small stocks | 18.6% | 38.6% | ≈ $10.3 million |
-| S&P 500 | 12.2% | 19.7% | ≈ $1.27 million |
-| Corporate bonds | 6.2% | 6.3% | ≈ $26,900 |
-| Treasury bills | 3.3% | 3.1% | ≈ $2,150 |
+| Small stocks | 18.6% | 38.6% | ≈ \$10.3 million |
+| S&P 500 | 12.2% | 19.7% | ≈ \$1.27 million |
+| Corporate bonds | 6.2% | 6.3% | ≈ \$26,900 |
+| Treasury bills | 3.3% | 3.1% | ≈ \$2,150 |
 
 Ranking by return = ranking by volatility. Stocks beat bonds; small stocks beat large stocks.
 

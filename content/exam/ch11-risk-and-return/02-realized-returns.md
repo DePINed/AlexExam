@@ -26,7 +26,7 @@ Everything is divided by the **starting** price $P_t$. That is the most common s
 
 <div class="key">
 
-**Worked example (from the slides).** Microsoft paid a one-time special dividend of $3.08 on 15 November 2004. You bought the stock on 1 November 2004 for $28.08 and sold it immediately after the dividend was paid for $27.39. What was your realized return?
+**Worked example (from the slides).** Microsoft paid a one-time special dividend of \$3.08 on 15 November 2004. You bought the stock on 1 November 2004 for \$28.08 and sold it immediately after the dividend was paid for \$27.39. What was your realized return?
 
 $$
 R = \frac{3.08 + 27.39 - 28.08}{28.08} = \frac{2.39}{28.08} = 0.0851 = 8.51\%
@@ -44,11 +44,11 @@ The price fell (a capital loss) but the big dividend more than made up for it.
 
 <div class="key">
 
-**Worked example (module-guide problems 1 to 3).** You bought a share one year ago for $50. Today it paid a $1 dividend and you sold it for $55.
+**Worked example (module-guide problems 1 to 3).** You bought a share one year ago for \$50. Today it paid a \$1 dividend and you sold it for \$55.
 
 Realized return $= (1 + 55 - 50)/50 = 6/50 = 12\%$. Dividend yield $= 1/50 = 2\%$; capital gain yield $= 5/50 = 10\%$. Most of the return came from price appreciation.
 
-Now suppose the price had fallen to $45 instead. Capital gain yield $= (45 - 50)/50 = -10\%$, so the total return is $2\% - 10\% = -8\%$. The dividend yield is unchanged at 2% because neither the dividend nor the purchase price changed; only the capital gain part moved.
+Now suppose the price had fallen to \$45 instead. Capital gain yield $= (45 - 50)/50 = -10\%$, so the total return is $2\% - 10\% = -8\%$. The dividend yield is unchanged at 2% because neither the dividend nor the purchase price changed; only the capital gain part moved.
 
 </div>
 
@@ -58,7 +58,7 @@ The same formula can be solved for a price. Two patterns appear in the module-gu
 
 <div class="key">
 
-**Required sale price (problem 5).** You just bought a share for $20. In one year it will pay a dividend of $0.50. What must the price be right after the dividend for you to earn 10%?
+**Required sale price (problem 5).** You just bought a share for \$20. In one year it will pay a dividend of \$0.50. What must the price be right after the dividend for you to earn 10%?
 
 $$
 0.10 = \frac{0.50 + P_1 - 20}{20} \;\Rightarrow\; 0.50 + P_1 - 20 = 2 \;\Rightarrow\; P_1 = 21.50
@@ -66,13 +66,13 @@ $$
 
 Shortcut: $P_1 = P_0(1 + R) - Div_1 = 20 \times 1.10 - 0.50 = 21.50$.
 
-**Maximum purchase price (problem 6).** You expect a stock to pay a $2 dividend and to sell for $100 in one year. If you require 15%, what will you pay today?
+**Maximum purchase price (problem 6).** You expect a stock to pay a \$2 dividend and to sell for \$100 in one year. If you require 15%, what will you pay today?
 
 $$
 0.15 = \frac{2 + 100 - P_0}{P_0} \;\Rightarrow\; 1.15\,P_0 = 102 \;\Rightarrow\; P_0 = \frac{102}{1.15} = 88.70
 $$
 
-The logic is the same as a one-year present value: you discount what you will receive ($102) at the return you demand.
+The logic is the same as a one-year present value: you discount what you will receive (\$102) at the return you demand.
 
 </div>
 
@@ -92,11 +92,11 @@ Compounding is right because a dividend received in March is reinvested and earn
 
 | Date | Price | Dividend |
 |---|---|---|
-| 1 Jan | $10.00 | |
-| 31 Mar | $11.00 | $0.20 |
-| 30 Jun | $10.50 | $0.20 |
-| 30 Sep | $11.10 | $0.20 |
-| 31 Dec | $11.00 | $0.20 |
+| 1 Jan | \$10.00 | |
+| 31 Mar | \$11.00 | \$0.20 |
+| 30 Jun | \$10.50 | \$0.20 |
+| 30 Sep | \$11.10 | \$0.20 |
+| 31 Dec | \$11.00 | \$0.20 |
 
 Quarterly returns:
 
@@ -117,7 +117,7 @@ If you hold several stocks, the easiest route is to value the whole portfolio be
 
 <div class="key">
 
-**Worked example (problem 4 / mock "Harley-Davidson and Yahoo").** You buy 100 shares of CSH at $20 and 50 shares of EJH at $30. CSH rises to $23, EJH falls to $29.
+**Worked example (problem 4 / mock "Harley-Davidson and Yahoo").** You buy 100 shares of CSH at \$20 and 50 shares of EJH at \$30. CSH rises to \$23, EJH falls to \$29.
 
 Starting values: CSH $2{,}000$, EJH $1{,}500$, total $3{,}500$. Weights: $2000/3500 = 0.5714$ and $1500/3500 = 0.4286$.
 
@@ -133,7 +133,7 @@ Check by values: $2{,}300 + 1{,}450 = 3{,}750$; $3750/3500 - 1 = 7.14\%$ ✓
 
 **Common mistakes.**
 - Dividing by the *ending* price. The denominator is always the price at the **start** of the period.
-- Forgetting the dividend when the question says "it paid a dividend of … today and then you sold it". The mock question (DVY: bought at $59, dividend $0.38, sold at $66) is designed to catch this: $(66 + 0.38 - 59)/59 = 7.38/59 = 12.51\%$, not $11.86\%$.
+- Forgetting the dividend when the question says "it paid a dividend of … today and then you sold it". The mock question (DVY: bought at \$59, dividend \$0.38, sold at \$66) is designed to catch this: $(66 + 0.38 - 59)/59 = 7.38/59 = 12.51\%$, not $11.86\%$.
 - Adding quarterly returns instead of compounding them.
 
 </div>

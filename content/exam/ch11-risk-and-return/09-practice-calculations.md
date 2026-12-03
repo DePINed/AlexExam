@@ -55,7 +55,7 @@ Dividend yield $= 1.20/42 = 0.0286 = 2.86\%$. Capital gain yield $= (45.30 - 42)
 
 <div class="question">
 
-**Question 4 (portfolio return; problem 4 and the mock's "HOG and YHOO").** You buy 150 shares of Alpha at $24 and 80 shares of Beta at $45. A month later Alpha is $27 and Beta is $42. (a) What are the portfolio weights at purchase? (b) What is the return on your portfolio? Show both methods.
+**Question 4 (portfolio return; problem 4 and the mock's "HOG and YHOO").** You buy 150 shares of Alpha at \$24 and 80 shares of Beta at \$45. A month later Alpha is \$27 and Beta is \$42. (a) What are the portfolio weights at purchase? (b) What is the return on your portfolio? Show both methods.
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -78,11 +78,11 @@ By values: ending $150 \times 27 + 80 \times 42 = 4{,}050 + 3{,}360 = \$7{,}410$
 
 | Date | Price | Dividend |
 |---|---|---|
-| 1 Jan | $30.00 | |
-| 31 Mar | $31.20 | $0.30 |
-| 30 Jun | $30.00 | $0.30 |
-| 30 Sep | $32.10 | $0.40 |
-| 31 Dec | $33.00 | $0.40 |
+| 1 Jan | \$30.00 | |
+| 31 Mar | \$31.20 | \$0.30 |
+| 30 Jun | \$30.00 | \$0.30 |
+| 30 Sep | \$32.10 | \$0.40 |
+| 31 Dec | \$33.00 | \$0.40 |
 
 (a) Compute the realized return for each quarter. (b) What is the realized return for the year? (c) What would you get by simply adding the four quarterly returns, and why is that not the answer?
 
@@ -103,7 +103,7 @@ By values: ending $150 \times 27 + 80 \times 42 = 4{,}050 + 3{,}360 = \$7{,}410$
 
 (c) Adding: $0.0500 - 0.0288 + 0.0833 + 0.0405 = 0.1450 = 14.50\%$. Lower, because adding ignores that each quarter's gain (including reinvested dividends) earns the following quarters' returns.
 
-**Evaluate.** A $30 share that ends at $33 and paid $1.40 in dividends returned 14.94%, not the naive $(1.40 + 3)/30 = 14.67\%$ either: the quarterly dividends were reinvested and compounded.
+**Evaluate.** A \$30 share that ends at \$33 and paid \$1.40 in dividends returned 14.94%, not the naive $(1.40 + 3)/30 = 14.67\%$ either: the quarterly dividends were reinvested and compounded.
 
 </details>
 </div>
@@ -258,7 +258,7 @@ Bank B, one €100m loan: $\mathrm{SD} = 100 \times 0.1960 = €19.60$ million.
 
 <div class="question">
 
-**Question 12 (putting it together: the S&P 500 example with the real book data).** The S&P 500 returned 4.9%, 15.8%, 5.5%, −37.0% and 26.5% in 2005–2009. (a) Compute the average, variance and volatility. (b) Give the 95% prediction interval for 2010. (c) Compute the geometric average and the value at the end of 2009 of $1,000 invested at the start of 2005. (d) In one sentence each: why is the arithmetic average much higher than the geometric average here, and why is the volatility an incomplete description of the risk an investor in a single stock in the index would face?
+**Question 12 (putting it together: the S&P 500 example with the real book data).** The S&P 500 returned 4.9%, 15.8%, 5.5%, −37.0% and 26.5% in 2005–2009. (a) Compute the average, variance and volatility. (b) Give the 95% prediction interval for 2010. (c) Compute the geometric average and the value at the end of 2009 of \$1,000 invested at the start of 2005. (d) In one sentence each: why is the arithmetic average much higher than the geometric average here, and why is the volatility an incomplete description of the risk an investor in a single stock in the index would face?
 
 <details class="solution"><summary>Show solution</summary>
 

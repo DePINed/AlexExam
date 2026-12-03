@@ -63,7 +63,7 @@ Real firms are a mix: part of their return is driven by the economy (type S beha
 
 ## Two banks (critical-thinking question 6 / book problem 23)
 
-Bank A lends $1 million each to 100 different borrowers; Bank B lends $100 million to one borrower. Each loan has a 5% chance of default (paying nothing) and 95% chance of full repayment. Both banks expect to collect $95 million. But Bank A's defaults are independent, so the standard deviation of its total is $\sqrt{100} \times 0.2179 = 2.18$ million, while Bank B's is $100 \times 0.2179 = 21.79$ million (where $0.2179 = \sqrt{0.95 \times 0.05}$ is the SD of a single $1 million loan). Same expected payoff, one-tenth the risk. Both banks face the same systematic risk (a recession raises all default probabilities), but Bank B carries far more unsystematic risk. A risk-averse investor prefers Bank A.
+Bank A lends \$1 million each to 100 different borrowers; Bank B lends \$100 million to one borrower. Each loan has a 5% chance of default (paying nothing) and 95% chance of full repayment. Both banks expect to collect \$95 million. But Bank A's defaults are independent, so the standard deviation of its total is $\sqrt{100} \times 0.2179 = 2.18$ million, while Bank B's is $100 \times 0.2179 = 21.79$ million (where $0.2179 = \sqrt{0.95 \times 0.05}$ is the SD of a single \$1 million loan). Same expected payoff, one-tenth the risk. Both banks face the same systematic risk (a recession raises all default probabilities), but Bank B carries far more unsystematic risk. A risk-averse investor prefers Bank A.
 
 ## Why only systematic risk earns a risk premium
 

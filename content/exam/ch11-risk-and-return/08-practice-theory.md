@@ -35,7 +35,7 @@ That investors are **risk averse** (critical-thinking question 1). Over 1926–2
 
 <details class="solution"><summary>Show solution</summary>
 
-**True.** Average annual returns 1926–2021: small stocks 18.6%, S&P 500 12.2%, corporate bonds 6.2%, Treasury bills 3.3%. $100 at the end of 1925 grew to about $10.3 million in small stocks versus $1.27 million in the S&P 500. The companion mock statement "On average, stocks have delivered higher returns than bonds in the long run" is also true.
+**True.** Average annual returns 1926–2021: small stocks 18.6%, S&P 500 12.2%, corporate bonds 6.2%, Treasury bills 3.3%. \$100 at the end of 1925 grew to about \$10.3 million in small stocks versus \$1.27 million in the S&P 500. The companion mock statement "On average, stocks have delivered higher returns than bonds in the long run" is also true.
 
 </details>
 </div>
