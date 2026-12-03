@@ -25,7 +25,7 @@ export function ReturnDecomposition() {
       note={<>Bought at P₀ = €40. Total return = (D₁ + P₁ − P₀) / P₀ = {pct(total)}. Move the sale price below €40 to see a negative capital gain eat into the dividend.</>}
     >
       <svg viewBox={`0 0 ${W} 150`} className="w-full h-auto">
-        <line x1={zero} y1={20} x2={zero} y2={130} stroke="#a1a1aa" />
+        <line x1={zero} y1={20} x2={zero} y2={72} stroke="#a1a1aa" />
         <g style={{ transition: "all .4s" }}>
           <rect x={s1.x} y={35} width={s1.w} height={28} fill="#0ea5e9" style={{ transition: "all .4s" }} />
           <rect x={s2.x} y={35} width={s2.w} height={28} fill={cg >= 0 ? "#10b981" : "#f43f5e"} style={{ transition: "all .4s" }} />
@@ -46,10 +46,11 @@ export function Distribution() {
   const xs = scale([-0.7, 0.9], [pad, W - pad]);
   const ys = scale([0, 1], [H - pad, pad]);
   const pts: string[] = [];
-  for (let x = -0.7; x <= 0.9; x += 0.01) {
+  for (let i = 0; i <= 160; i++) {
+    const x = -0.7 + i / 100;
     const z = (x - mu) / sd;
     const y = Math.exp(-0.5 * z * z) * (0.2 / sd) * 0.95; // scaled so sd=0.2 peaks at ~0.95
-    pts.push(`${xs(x)},${ys(Math.min(y, 1))}`);
+    pts.push(`${xs(x).toFixed(2)},${ys(Math.min(y, 1)).toFixed(2)}`);
   }
   const lo = mu - 2 * sd, hi = mu + 2 * sd;
   return (
@@ -92,7 +93,7 @@ export function RiskReturnHistory() {
     const t = setTimeout(() => setShown(shown + 1), 600);
     return () => clearTimeout(t);
   }, [shown]);
-  const W = 560, H = 300, pad = 46;
+  const W = 560, H = 310, pad = 46;
   const xs = scale([0, 0.45], [pad, W - pad]);
   const ys = scale([0, 0.22], [H - pad, pad]);
   return (
@@ -128,7 +129,7 @@ export function Diversification() {
   }, [n, auto]);
   const vol = (k: number) => Math.sqrt((sigma * sigma) / k + (1 - 1 / k) * rho * sigma * sigma);
   const floor = sigma * Math.sqrt(rho);
-  const W = 560, H = 280, pad = 46;
+  const W = 560, H = 290, pad = 46;
   const xs = scale([1, 50], [pad, W - pad]);
   const ys = scale([0, 0.45], [H - pad, pad]);
   const pts = Array.from({ length: 50 }, (_, i) => `${xs(i + 1)},${ys(vol(i + 1))}`).join(" ");

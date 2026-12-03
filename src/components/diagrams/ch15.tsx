@@ -8,7 +8,7 @@ export function BondPriceYield() {
   const c = 0.06, N = 10, F = 1000, call = 1050;
   const price = (yy: number) => { const C = c * F; return (C / yy) * (1 - 1 / (1 + yy) ** N) + F / (1 + yy) ** N; };
   const shown = (yy: number) => (callable ? Math.min(price(yy), call) : price(yy));
-  const W = 560, H = 300, pad = 46;
+  const W = 560, H = 310, pad = 46;
   const xs = scale([0.01, 0.12], [pad, W - pad]);
   const ys = scale([500, 1500], [H - pad, pad]);
   const pts = Array.from({ length: 111 }, (_, i) => { const yy = 0.01 + i * 0.001; return `${xs(yy)},${ys(shown(yy))}`; }).join(" ");
@@ -62,9 +62,9 @@ export function Seniority() {
           return (
             <g key={cl.name}>
               <text x={10} y={y + 15} fontSize={12} fill="#3f3f46">{cl.name}</text>
-              <rect x={250} y={y} width={cl.amount * 9} height={22} fill="#f4f4f5" stroke="#e4e4e7" rx={3} />
-              <rect x={250} y={y} width={paid * 9} height={22} fill={cl.color} rx={3} style={{ transition: "width .4s" }} />
-              <text x={255 + cl.amount * 9} y={y + 16} fontSize={12} fill="#18181b">{paid === cl.amount ? "paid in full" : paid === 0 ? "nothing" : `${pct(paid / cl.amount, 0)} recovered`}</text>
+              <rect x={250} y={y} width={cl.amount * 6.5} height={22} fill="#f4f4f5" stroke="#e4e4e7" rx={3} />
+              <rect x={250} y={y} width={paid * 6.5} height={22} fill={cl.color} rx={3} style={{ transition: "width .4s" }} />
+              <text x={258 + cl.amount * 6.5} y={y + 16} fontSize={12} fill="#18181b">{paid === cl.amount ? "paid in full" : paid === 0 ? "nothing" : `${pct(paid / cl.amount, 0)} recovered`}</text>
             </g>
           );
         })}
@@ -78,7 +78,7 @@ export function Convertible() {
   const ratio = 20, floor = 900, face = 1000;
   const conv = (p: number) => ratio * p;
   const value = (p: number) => Math.max(floor, conv(p)) + 60 * Math.exp(-((p - floor / ratio) ** 2) / 300);
-  const W = 560, H = 300, pad = 46;
+  const W = 560, H = 310, pad = 46;
   const xs = scale([10, 80], [pad, W - pad]);
   const ys = scale([0, 1700], [H - pad, pad]);
   const line = (f: (p: number) => number) => Array.from({ length: 71 }, (_, i) => `${xs(10 + i)},${ys(f(10 + i))}`).join(" ");
@@ -95,7 +95,7 @@ export function Convertible() {
         <polyline points={line(() => floor)} fill="none" stroke="#71717a" strokeDasharray="5 4" strokeWidth={1.5} />
         <text x={xs(12)} y={ys(floor) - 8} fontSize={11} fill="#52525b">Straight bond value</text>
         <polyline points={line(conv)} fill="none" stroke="#f59e0b" strokeDasharray="5 4" strokeWidth={1.5} />
-        <text x={xs(66)} y={ys(conv(66)) - 10} fontSize={11} fill="#b45309">Conversion value</text>
+        <text x={xs(56)} y={ys(conv(56)) + 18} fontSize={11} fill="#b45309">Conversion value</text>
         <polyline points={line(value)} fill="none" stroke="#0369a1" strokeWidth={2.5} />
         <text x={xs(30)} y={ys(value(30)) - 12} fontSize={11} fill="#0369a1">Convertible bond</text>
         <circle cx={xs(s)} cy={ys(value(s))} r={7} fill="#0ea5e9" style={{ transition: "all .15s" }} />

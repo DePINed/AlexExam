@@ -38,7 +38,7 @@ export function Axes({ w, h, pad, xLabel, yLabel }: { w: number; h: number; pad:
     <g stroke="#a1a1aa" strokeWidth={1}>
       <line x1={pad} y1={h - pad} x2={w - pad + 10} y2={h - pad} />
       <line x1={pad} y1={h - pad} x2={pad} y2={pad - 10} />
-      <text x={w - pad + 10} y={h - pad + 18} textAnchor="end" fontSize={12} fill="#52525b" stroke="none">{xLabel}</text>
+      <text x={(w) / 2} y={h - pad + 34} textAnchor="middle" fontSize={12} fill="#52525b" stroke="none">{xLabel}</text>
       <text x={pad - 6} y={pad - 14} textAnchor="start" fontSize={12} fill="#52525b" stroke="none">{yLabel}</text>
     </g>
   );

@@ -8,7 +8,7 @@ export function TwoStock() {
   const sA = 0.30, sB = 0.15, rA = 0.14, rB = 0.07;
   const volP = (wa: number, r: number) => Math.sqrt(wa * wa * sA * sA + (1 - wa) ** 2 * sB * sB + 2 * wa * (1 - wa) * r * sA * sB);
   const retP = (wa: number) => wa * rA + (1 - wa) * rB;
-  const W = 560, H = 300, pad = 46;
+  const W = 560, H = 310, pad = 46;
   const xs = scale([0, 0.35], [pad, W - pad]);
   const ys = scale([0.04, 0.16], [H - pad, pad]);
   const curve = (r: number) => Array.from({ length: 101 }, (_, i) => { const wa = i / 100; return `${xs(volP(wa, r))},${ys(retP(wa))}`; }).join(" ");
@@ -41,7 +41,7 @@ const NOISE = [0.03, -0.02, 0.04, -0.03, 0.02, -0.04, 0.01, 0.03, -0.02, 0.04, -
 
 export function Beta() {
   const [beta, setBeta] = useState(1.2);
-  const W = 560, H = 300, pad = 46;
+  const W = 560, H = 310, pad = 46;
   const xs = scale([-0.2, 0.25], [pad, W - pad]);
   const ys = scale([-0.4, 0.45], [H - pad, pad]);
   return (
@@ -53,7 +53,7 @@ export function Beta() {
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto">
         <line x1={pad} y1={ys(0)} x2={W - pad} y2={ys(0)} stroke="#a1a1aa" />
         <line x1={xs(0)} y1={pad} x2={xs(0)} y2={H - pad} stroke="#a1a1aa" />
-        <text x={W - pad} y={ys(0) + 16} fontSize={12} textAnchor="end" fill="#52525b">Market return</text>
+        <text x={W - pad} y={ys(0) - 8} fontSize={12} textAnchor="end" fill="#52525b">Market return</text>
         <text x={xs(0) + 6} y={pad} fontSize={12} fill="#52525b">Stock return</text>
         {[-0.1, 0.1, 0.2].map((t) => <text key={t} x={xs(t)} y={ys(0) + 14} fontSize={11} textAnchor="middle" fill="#52525b">{pct(t, 0)}</text>)}
         <line x1={xs(-0.2)} y1={ys(-0.2 * beta)} x2={xs(0.25)} y2={ys(0.25 * beta)} stroke="#0369a1" strokeWidth={2.5} style={{ transition: "all .2s" }} />
@@ -68,7 +68,7 @@ export function SML() {
   const [rf, setRf] = useState(0.03);
   const [mrp, setMrp] = useState(0.06);
   const er = rf + beta * mrp;
-  const W = 560, H = 300, pad = 46;
+  const W = 560, H = 310, pad = 46;
   const xs = scale([0, 2.2], [pad, W - pad]);
   const ys = scale([0, 0.22], [H - pad, pad]);
   return (
