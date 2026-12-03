@@ -2,7 +2,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #18181b;
 }
 
 @theme inline {
@@ -12,15 +12,50 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
 }
+
+/* Lesson typography */
+.prose { line-height: 1.7; font-size: 1.0625rem; }
+.prose > * + * { margin-top: 1em; }
+.prose h1 { font-size: 2rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 0.5em; }
+.prose h2 { font-size: 1.4rem; font-weight: 600; letter-spacing: -0.01em; margin-top: 2em; }
+.prose h3 { font-size: 1.15rem; font-weight: 600; margin-top: 1.6em; }
+.prose p { margin-top: 0.9em; }
+.prose ul, .prose ol { padding-left: 1.5rem; margin-top: 0.75em; }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li + li { margin-top: 0.35em; }
+.prose strong { font-weight: 600; }
+.prose a { text-decoration: underline; text-underline-offset: 2px; }
+.prose code { font-family: var(--font-geist-mono), monospace; font-size: 0.9em; background: #f4f4f5; padding: 0.1em 0.35em; border-radius: 4px; }
+.prose pre { background: #f4f4f5; padding: 1rem; border-radius: 8px; overflow-x: auto; }
+.prose pre code { background: none; padding: 0; }
+.prose blockquote { border-left: 3px solid #d4d4d8; padding-left: 1rem; color: #52525b; }
+.prose hr { border: 0; border-top: 1px solid #e4e4e7; margin: 2.5em 0; }
+.prose table { width: 100%; border-collapse: collapse; font-size: 0.95em; }
+.prose th, .prose td { border: 1px solid #e4e4e7; padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+.prose th { background: #fafafa; font-weight: 600; }
+.prose .katex-display { overflow-x: auto; padding: 0.25rem 0; }
+
+/* Callouts: <div class="key">, <div class="tip">, <div class="warn"> */
+.prose .key, .prose .tip, .prose .warn {
+  border-radius: 10px; padding: 0.9rem 1.1rem; border: 1px solid; margin-top: 1.25em;
+}
+.prose .key  { background: #eff6ff; border-color: #bfdbfe; }
+.prose .tip  { background: #f0fdf4; border-color: #bbf7d0; }
+.prose .warn { background: #fffbeb; border-color: #fde68a; }
+.prose .key > :first-child, .prose .tip > :first-child, .prose .warn > :first-child { margin-top: 0; }
+
+/* Practice questions: <details class="solution"><summary>Show solution</summary>…</details> */
+.prose details.solution { border: 1px solid #e4e4e7; border-radius: 10px; padding: 0 1.1rem; margin-top: 0.9em; background: #fafafa; }
+.prose details.solution summary { cursor: pointer; padding: 0.75rem 0; font-weight: 600; color: #047857; list-style: none; }
+.prose details.solution summary::before { content: "▸ "; }
+.prose details.solution[open] summary::before { content: "▾ "; }
+.prose details.solution[open] { padding-bottom: 1rem; }
+.prose details.solution[open] summary { border-bottom: 1px solid #e4e4e7; margin-bottom: 0.75rem; }
+.prose .question { margin-top: 2.25em; padding-top: 1.5em; border-top: 1px solid #e4e4e7; }
+.prose .question > :first-child { margin-top: 0; }
