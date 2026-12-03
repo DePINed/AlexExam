@@ -5,7 +5,7 @@ import { diagramNames } from "@/components/diagramNames";
 type Name = (typeof diagramNames)[number];
 
 const GROUPS: { title: string; href: string; names: Name[] }[] = [
-  { title: "Study tools: the formula sheet, decoded", href: "/chapters/formula-sheet-decoded", names: ["symbol-decoder", "formula-finder", "question-map"] },
+  { title: "Study tools: the formula sheet, decoded", href: "/chapters/formula-sheet-decoded", names: ["symbol-decoder", "formula-finder", "question-map", "financial-calculator"] },
   { title: "Chapter 11 · Risk and Return in Capital Markets", href: "/chapters/ch11-risk-and-return", names: ["growth-of-100", "return-decomposition", "distribution", "variance-steps", "risk-return-history", "insurance-risk", "news-and-returns", "diversification", "volatility-vs-return"] },
   { title: "Chapter 12 · Systematic Risk and the Equity Risk Premium", href: "/chapters/ch12-systematic-risk-capm", names: ["portfolio-weights", "two-stock", "correlation-scatter", "beta", "portfolio-beta", "capm-builder", "sml", "alpha-on-sml"] },
   { title: "Chapter 14 · Raising Equity Capital", href: "/chapters/ch14-raising-equity-capital", names: ["financing-lifecycle", "funding-rounds", "dilution", "ipo-timeline", "ipo-methods", "underpricing-pop", "winners-curse", "ipo-puzzles", "seo-types", "rights-issue"] },

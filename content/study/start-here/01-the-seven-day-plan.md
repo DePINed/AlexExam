@@ -15,6 +15,7 @@ You have not studied yet and the exam is next week. That is fine. Four chapters,
 - Print the **Exam-day summary** (black button at the top). Read it once now, even though nothing on it makes sense yet. By Day 5 every line will.
 - Get a notebook. Left page: calculations. Right page: the error log (see the memory toolkit). The site also keeps a digital one: every graded question you get wrong lands on **My misses** (header link), with a redo button.
 - If maths and calculators make you nervous, read the **maths and calculator primer** (page 4 of this chapter) before Chapter 11. Ten minutes.
+- Find out which calculator the exam allows. If it is a financial calculator such as the TI BA II Plus, do the setup in **The formula sheet, decoded → The financial calculator (1)** now, and practise each chapter's calculator examples on the day you study that chapter.
 
 ## The week
 

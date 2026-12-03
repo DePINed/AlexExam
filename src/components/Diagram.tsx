@@ -8,6 +8,7 @@ import { PortfolioWeights, CorrelationScatter, PortfolioBeta, AlphaOnSml, CapmBu
 import { FinancingLifecycle, IpoMethods, UnderpricingPop, IpoPuzzles, SeoTypes, WinnersCurse, Dilution } from "./diagrams/more14";
 import { DebtMap, BondCashflows, CallableBond, SinkingFund, BondMarkets, CovenantTradeoff, PremiumParDiscount } from "./diagrams/more15";
 import { FormulaFinder, SymbolDecoder, QuestionMap } from "./diagrams/tools";
+import FinancialCalculator from "./calc/FinancialCalculator";
 
 const REGISTRY: Record<string, React.ComponentType> = {
   "return-decomposition": ReturnDecomposition,
@@ -54,6 +55,8 @@ const REGISTRY: Record<string, React.ComponentType> = {
 
 
 export default function Diagram({ name }: { name: string }) {
+  // "financial-calculator" or "financial-calculator:<recipe id>" opens the simulator on that example
+  if (name === "financial-calculator" || name.startsWith("financial-calculator:")) return <FinancialCalculator initialRecipe={name.split(":")[1]} />;
   const C = REGISTRY[name];
   if (!C) return <div className="my-4 rounded-md border border-dashed border-rose-300 p-3 text-sm text-rose-700">Unknown diagram: {name}</div>;
   return <C />;

@@ -7,5 +7,5 @@ export const diagramNames = [
   "portfolio-weights", "correlation-scatter", "portfolio-beta", "alpha-on-sml", "capm-builder",
   "financing-lifecycle", "ipo-methods", "underpricing-pop", "ipo-puzzles", "seo-types", "winners-curse", "dilution",
   "debt-map", "bond-cashflows", "callable-bond", "sinking-fund", "bond-markets", "covenant-tradeoff", "premium-par-discount",
-  "formula-finder", "symbol-decoder", "question-map",
+  "formula-finder", "symbol-decoder", "question-map", "financial-calculator",
 ] as const;

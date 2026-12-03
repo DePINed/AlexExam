@@ -20,7 +20,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <div className="mx-auto max-w-3xl px-4 sm:px-5 py-3 flex items-center justify-between gap-3">
             <Link href="/" className="font-semibold tracking-tight whitespace-nowrap">Alex Exam Prep ❤️</Link>
             <nav className="flex items-center gap-2.5 sm:gap-3 text-xs sm:text-sm whitespace-nowrap">
-              <Link href="/diagrams" className="text-zinc-500 hover:text-zinc-900">Diagrams</Link>
+              <Link href="/diagrams" className="hidden text-zinc-500 hover:text-zinc-900 sm:inline">Diagrams</Link>
               <Link href="/review" className="text-zinc-500 hover:text-zinc-900"><span className="sm:hidden">Misses</span><span className="hidden sm:inline">My misses</span></Link>
               <Link href="/flashcards" className="text-zinc-500 hover:text-zinc-900"><span className="sm:hidden">Cards</span><span className="hidden sm:inline">Flashcards</span></Link>
               <Link href="/cheat-sheet" className="rounded-md bg-zinc-900 px-2.5 py-1 font-medium text-white hover:bg-zinc-700"><span className="sm:hidden">Summary</span><span className="hidden sm:inline">Exam-day summary</span></Link>

@@ -42,7 +42,7 @@ export const chapters: Chapter[] = [
     title: "The formula sheet, decoded",
     sessions: "Read before Chapter 11",
     summary:
-      "The official exam formula sheet line by line: what every symbol means, which question each formula answers, and a fast keyword hack to pick the right formula in seconds.",
+      "The official exam formula sheet line by line: what every symbol means, which question each formula answers, and a fast keyword hack to pick the right formula in seconds. Plus a financial-calculator simulator (TI BA II Plus) that shows the button sequence for every calculation type.",
   },
   {
     slug: "partner-quiz",

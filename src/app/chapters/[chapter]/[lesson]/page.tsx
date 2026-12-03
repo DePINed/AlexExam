@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import PageSkeleton from "@/components/PageSkeleton";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Markdown from "@/components/Markdown";
@@ -8,7 +10,7 @@ export function generateStaticParams() {
   return chapters.flatMap((c) => getLessons(c).map((l) => ({ chapter: c.slug, lesson: l.slug })));
 }
 
-export default async function LessonPage({ params }: PageProps<"/chapters/[chapter]/[lesson]">) {
+async function LessonBody({ params }: { params: PageProps<"/chapters/[chapter]/[lesson]">["params"] }) {
   const { chapter: cSlug, lesson: lSlug } = await params;
   const chapter = getChapter(cSlug);
   if (!chapter) notFound();
@@ -63,5 +65,15 @@ export default async function LessonPage({ params }: PageProps<"/chapters/[chapt
         </span>
       </nav>
     </article>
+  );
+}
+
+// Read the URL params inside <Suspense> so client-side navigation between pages stays instant
+// (Next 16 instant-navigation check; pages are still fully prerendered from generateStaticParams).
+export default function LessonPage({ params }: PageProps<"/chapters/[chapter]/[lesson]">) {
+  return (
+    <Suspense fallback={<PageSkeleton />}>
+      <LessonBody params={params} />
+    </Suspense>
   );
 }

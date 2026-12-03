@@ -66,6 +66,13 @@ export default function Home() {
               Every graded question you got wrong, with what you chose, the right answer and a redo button. Day 7 is this page.
             </p>
           </Link>
+          <Link href="/diagrams" className="block rounded-xl border border-sky-200 bg-sky-50 p-5 hover:border-sky-400 hover:shadow-sm transition">
+            <div className="text-xs uppercase tracking-wide text-sky-700">See it · then sketch it from memory</div>
+            <h3 className="mt-1 text-lg font-semibold">All diagrams and the calculator</h3>
+            <p className="mt-2 text-sm text-zinc-600">
+              Every interactive diagram, grouped by chapter, plus the formula finder and the financial-calculator simulator in one place.
+            </p>
+          </Link>
           <Link
             href="/cheat-sheet"
             className="block rounded-xl border border-zinc-900 bg-zinc-900 p-5 text-white hover:bg-zinc-800 transition sm:col-span-2"

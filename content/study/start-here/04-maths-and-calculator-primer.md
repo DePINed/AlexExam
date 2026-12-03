@@ -2,6 +2,8 @@
 
 Ten minutes, one pass, then keep it open beside the practice sets. Nothing here is harder than school arithmetic; the exam only combines these ten moves in different orders. Each skill has a one-line idea, a worked example with the exact keys to press on a scientific calculator, and one to try yourself. Key names vary a little between calculators: the power key is marked $x^y$, $y^x$, $\wedge$ or $x^{\square}$; the root key is $\sqrt{}$; the sign-change key is $(-)$ or $+/-$.
 
+If you have a **financial calculator** (the course book uses the TI BA II Plus), the two pages **The financial calculator (1) and (2)** in *The formula sheet, decoded* have a working simulator that shows the exact button sequence for every calculation type in the exam, including the TVM keys that replace the annuity-factor arithmetic below.
+
 ## 1. Percent and decimal
 
 **Idea.** A percent is a number divided by 100. Enter and compute in decimals, convert back to percent only for the final answer: $20\% = 0.20$, $3\% = 0.03$, $0.125 = 12.5\%$.
