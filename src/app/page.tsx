@@ -43,6 +43,17 @@ export default function Home() {
       </section>
 
       <section>
+        <h2 className="text-xl font-semibold">Other course chapters</h2>
+        <p className="mt-1 text-sm text-zinc-500">
+          Sessions 5 to 12: sustainable finance, reporting, ratings, predictive models and the guest lectures. Not listed
+          for the individual exam. Skim for context; the four exam chapters below are the priority.
+        </p>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {background.map((c) => <ChapterCard key={c.slug} slug={c.slug} />)}
+        </div>
+      </section>
+
+      <section>
         <h2 className="text-xl font-semibold">On the exam</h2>
         <p className="mt-1 text-sm text-zinc-500">Sessions 8, 11, 12 and 13. Session 14 is revision.</p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
@@ -60,15 +71,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section>
-        <h2 className="text-xl font-semibold">Background sessions</h2>
-        <p className="mt-1 text-sm text-zinc-500">
-          Not listed for the exam. Skim only if time is left, or if a theory question needs context.
-        </p>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {background.map((c) => <ChapterCard key={c.slug} slug={c.slug} />)}
-        </div>
-      </section>
     </div>
   );
 }

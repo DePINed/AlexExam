@@ -43,7 +43,7 @@ This is the "implied valuation" the slides compute for Facebook.
 
 <div class="key">
 
-**Worked example 1 (the slide problem).** You founded your firm two years ago, put in $100,000 and received 1.5 million shares. Since then you sold 500,000 shares to angel investors. A venture capitalist now offers to invest $6 million for 3 million newly issued shares.
+**Worked example 1 (the slide problem).** You founded your firm two years ago, put in \$100,000 and received 1.5 million shares. Since then you sold 500,000 shares to angel investors. A venture capitalist now offers to invest \$6 million for 3 million newly issued shares.
 
 *Step 1, price of the round:* $6{,}000{,}000 / 3{,}000{,}000 = \$2.00$ per share.
 
@@ -55,7 +55,7 @@ This is the "implied valuation" the slides compute for Facebook.
 
 *Step 5, values:* your shares $= 1{,}500{,}000 \times 2 = \$3{,}000{,}000$; angels' shares $= 500{,}000 \times 2 = \$1{,}000{,}000$.
 
-Notice that the $100,000 you originally paid is irrelevant: value is always measured at the *latest* round's price.
+Notice that the \$100,000 you originally paid is irrelevant: value is always measured at the *latest* round's price.
 
 </div>
 
@@ -75,7 +75,7 @@ Dilution is the price of growth. The higher the share price you negotiate, the f
 
 <div class="key">
 
-**Worked example 2 (Facebook, slide 11).** The slide shows Facebook's rounds. In mid-2004 an angel put in $500,000 for 10% of the firm; the Series B round in April 2006 raised $27.5 million for 5%; Series C (2007–08) raised $375 million for 2.5%.
+**Worked example 2 (Facebook, slide 11).** The slide shows Facebook's rounds. In mid-2004 an angel put in \$500,000 for 10% of the firm; the Series B round in April 2006 raised \$27.5 million for 5%; Series C (2007–08) raised \$375 million for 2.5%.
 
 Implied (post-money) valuations: $500{,}000 / 0.10 = \$5$ million; $27{,}500{,}000 / 0.05 = \$550$ million; $375{,}000{,}000 / 0.025 = \$15$ billion. The founder's stake fell from 100% to 90% after the angel round and kept falling with each round, yet the *value* of that stake exploded because the price per share rose so fast. Dilution is not loss when the price rises more than the percentage falls.
 
@@ -91,9 +91,9 @@ Exam questions often give a table of rounds (price and shares) and ask for the p
 
 | Round | Price | Shares issued |
 |---|---|---|
-| Series B | $0.50 | 1,000,000 |
-| Series C | $2.00 | 500,000 |
-| Series D | $4.00 | 500,000 |
+| Series B | \$0.50 | 1,000,000 |
+| Series C | \$2.00 | 500,000 |
+| Series D | \$4.00 | 500,000 |
 
 *Pre-money valuation of Series D:* shares before D $= 5{,}000{,}000 + 1{,}000{,}000 + 500{,}000 = 6{,}500{,}000$; pre-money $= 6{,}500{,}000 \times 4 = \$26{,}000{,}000$.
 
@@ -101,7 +101,7 @@ Exam questions often give a table of rounds (price and shares) and ask for the p
 
 *Ownership after D:* you $5/7 = 71.43\%$; Series B $1/7 = 14.29\%$; Series C $0.5/7 = 7.14\%$; Series D $0.5/7 = 7.14\%$.
 
-Series B paid only $0.50 per share, yet each of their shares is now worth $4.00: that is the return early investors are hoping for.
+Series B paid only \$0.50 per share, yet each of their shares is now worth \$4.00: that is the return early investors are hoping for.
 
 </div>
 
@@ -111,7 +111,7 @@ Sometimes the question fixes the *percentage* and asks for the shares or the pri
 
 <div class="key">
 
-**Worked example 4 (solution-manual problem 2).** You own all 12 million shares. A VC will invest $1 million, and after the round you want to still own 62%. How many shares does the VC get, at what price, and what is the post-money valuation?
+**Worked example 4 (solution-manual problem 2).** You own all 12 million shares. A VC will invest \$1 million, and after the round you want to still own 62%. How many shares does the VC get, at what price, and what is the post-money valuation?
 
 *Total shares after:* $12{,}000{,}000 / 0.62 = 19{,}354{,}839$ shares (rounded).
 

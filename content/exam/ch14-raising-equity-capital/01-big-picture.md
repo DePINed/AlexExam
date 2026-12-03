@@ -16,9 +16,9 @@ The mocks show exactly the style. Expect:
 - **Identify the investor type** from a description (angel vs VC vs institutional vs corporate vs "family investor").
 - **Post-money valuation** and **ownership percentages** after a VC round (mock Q4, Q7, Q8, Q9).
 - **Define primary vs secondary offering** and **firm commitment vs best-efforts vs auction** (mock Q5, Q6).
-- **IPO proceeds net of the underwriting spread** (mock Q7: "$10 × 2 million × 93.5%").
+- **IPO proceeds net of the underwriting spread** (mock Q7: "\$10 × 2 million × 93.5%").
 - **Underpricing** as a percentage and the **money left on the table**.
-- **Rights issue proceeds** ("30 million shares, 4 rights buy 1 share at $28") and the share price after the issue.
+- **Rights issue proceeds** ("30 million shares, 4 rights buy 1 share at \$28") and the share price after the issue.
 - **Short theory**: advantages and disadvantages of going public, why underpricing exists, why a rights offer protects shareholders, why the price falls on an SEO announcement (critical-thinking questions 1–11).
 
 <div class="tip">

@@ -102,6 +102,24 @@ export const chapters: Chapter[] = [
       "ESG rating agencies (MSCI, Sustainalytics, Refinitiv, FTSE Russell, Bloomberg), data problems for investors, and innovation-driven sustainable growth.",
   },
   {
+    slug: "sustainable-investment-strategies",
+    track: "background",
+    label: "Session 11",
+    title: "Sustainable Investment Strategies",
+    sessions: "Session 11 (Week 7)",
+    summary:
+      "The seven sustainable investing approaches (exclusion, best-in-class, ESG integration, engagement, thematic, impact, norms-based), green bonds, and how institutional investors apply them.",
+  },
+  {
+    slug: "guest-lectures-and-readings",
+    track: "background",
+    label: "Session 12 and readings",
+    title: "Guest Lectures and Extra Readings",
+    sessions: "Session 12 (Week 7) and course readings",
+    summary:
+      "ABN AMRO and ASN Impact Investors guest lectures, risk management (ACT chapter 17), and the background reports: RepTrak, WEF, McKinsey and the S&P Sustainability Yearbook.",
+  },
+  {
     slug: "predictive-models",
     track: "background",
     label: "Session 10",

@@ -16,11 +16,49 @@ const components: Components = {
   },
 };
 
+/**
+ * remark-math ends an inline formula at the first `$`, even when it is written as `\$`.
+ * Authors write `\$` for a literal dollar sign inside math, so swap it for `\textdollar`
+ * while inside a math span and leave it alone (a normal markdown escape) outside one.
+ * Code fences and inline code are skipped.
+ */
+export function protectDollars(src: string): string {
+  let out = "", i = 0, inMath = false, display = false, inCode = false, inFence = false;
+  while (i < src.length) {
+    const ch = src[i], next = src[i + 1];
+    if (!inMath && src.startsWith("```", i) && (i === 0 || src[i - 1] === "\n")) { inFence = !inFence; out += "```"; i += 3; continue; }
+    if (inFence) { out += ch; i++; continue; }
+    if (!inMath && ch === "`") { inCode = !inCode; out += ch; i++; continue; }
+    if (inCode) { out += ch; i++; continue; }
+    if (ch === "\\" && next === "$") { out += inMath ? "\\textdollar " : "\\$"; i += 2; continue; }
+    if (ch === "\\" && next !== undefined) { out += ch + next; i += 2; continue; }
+    if (ch === "$") {
+      if (!inMath) {
+        if (next === "$") { display = true; inMath = true; out += "$$"; i += 2; continue; }
+        // Would this `$` open a formula, or is it a currency sign in prose?
+        const lineEnd = src.indexOf("\n", i + 1);
+        const limit = lineEnd === -1 ? src.length : lineEnd;
+        let j = i + 1;
+        while (j < limit && !(src[j] === "$" && src[j - 1] !== "\\")) j++;
+        const span = src.slice(i + 1, j);
+        const closes = j < limit;
+        const looksLikeMath = closes && span.length > 0 && (/[\\{}=^_]/.test(span) || !/\s/.test(span));
+        if (!looksLikeMath) { out += "\\$"; i++; continue; }
+        display = false; inMath = true; out += "$"; i++; continue;
+      }
+      if (display) { if (next === "$") { inMath = false; out += "$$"; i += 2; continue; } out += ch; i++; continue; }
+      inMath = false; out += ch; i++; continue;
+    }
+    out += ch; i++;
+  }
+  return out;
+}
+
 export default function Markdown({ source }: { source: string }) {
   return (
     <div className="prose">
       <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeRaw, rehypeSlug, rehypeKatex]} components={components}>
-        {source}
+        {protectDollars(source)}
       </ReactMarkdown>
     </div>
   );

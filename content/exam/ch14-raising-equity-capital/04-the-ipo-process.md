@@ -32,7 +32,7 @@ Then senior management and the underwriters travel on a **road show**, presentin
 
 <div class="key">
 
-**Worked example: pricing by comparables (solution-manual problem 9).** Outdoor Recreation earned $6.5 million last year. Recent IPOs of similar firms were priced at an average P/E of 19.1. Before the IPO there are 3.6 million shares (500,000 yours, 1.1 million angels', 2.0 million VCs'). The firm will sell 6.5 million new shares.
+**Worked example: pricing by comparables (solution-manual problem 9).** Outdoor Recreation earned \$6.5 million last year. Recent IPOs of similar firms were priced at an average P/E of 19.1. Before the IPO there are 3.6 million shares (500,000 yours, 1.1 million angels', 2.0 million VCs'). The firm will sell 6.5 million new shares.
 
 *Equity value:* $19.1 \times 6.5\text{M} = \$124.15$ million.
 
@@ -59,11 +59,11 @@ Most IPOs are a mix. The split matters for ownership: if the firm sells primary 
 
 <div class="key">
 
-**Worked example (solution-manual problems 16–17).** You own 7 million of a firm's 12 million shares. The IPO sells 2 million shares at $20.
+**Worked example (solution-manual problems 16–17).** You own 7 million of a firm's 12 million shares. The IPO sells 2 million shares at \$20.
 
 *All primary:* the firm raises $2\text{M} \times 20 = \$40$ million; shares outstanding become 14 million; you own $7/14 = 50\%$.
 
-*All secondary from your holdings:* the firm raises nothing; shares stay at 12 million; you own $5/12 = 41.67\%$ and you personally receive the $40 million (before fees).
+*All secondary from your holdings:* the firm raises nothing; shares stay at 12 million; you own $5/12 = 41.67\%$ and you personally receive the \$40 million (before fees).
 
 </div>
 
@@ -83,14 +83,14 @@ Mock Q6 describes a firm commitment as "the underwriter purchases the entire iss
 
 | Price | Shares demanded at this price | Cumulative demand at this price *or higher* |
 |---|---|---|
-| $14.00 | 100,000 | 100,000 |
-| $13.80 | 200,000 | 300,000 |
-| $13.60 | 500,000 | 800,000 |
-| $13.40 | 1,000,000 | 1,800,000 |
-| $13.20 | 1,200,000 | 3,000,000 |
-| $13.00 | 800,000 | 3,800,000 |
+| \$14.00 | 100,000 | 100,000 |
+| \$13.80 | 200,000 | 300,000 |
+| \$13.60 | 500,000 | 800,000 |
+| \$13.40 | 1,000,000 | 1,800,000 |
+| \$13.20 | 1,200,000 | 3,000,000 |
+| \$13.00 | 800,000 | 3,800,000 |
 
-Walk down the price list accumulating demand. At $13.40 cumulative demand first reaches 1.8 million, so **$13.40** is the offer price: the highest price at which all 1.8 million shares can be sold. If the firm wanted to sell 2.3 million shares it would have to go down to $13.20 and would raise $13.20 \times 2.3\text{M} = \$30.36$ million.
+Walk down the price list accumulating demand. At \$13.40 cumulative demand first reaches 1.8 million, so **\$13.40** is the offer price: the highest price at which all 1.8 million shares can be sold. If the firm wanted to sell 2.3 million shares it would have to go down to \$13.20 and would raise $13.20 \times 2.3\text{M} = \$30.36$ million.
 
 </div>
 

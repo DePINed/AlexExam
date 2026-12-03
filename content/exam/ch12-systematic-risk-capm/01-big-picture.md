@@ -24,6 +24,6 @@ The lecturer's slides cover four things in depth: portfolio weights and returns 
 
 <div class="tip">
 
-**How to study this chapter.** Read lessons 02 to 06 in order with a pen. Each lesson has one worked example per formula; redo it yourself before moving on. Then do the practice sets. The formula sheet you get in the exam contains the portfolio weight, the portfolio return, the correlation/covariance relation, the CAPM and the portfolio beta, but *not* the two-stock variance formula in full. Learn that one by heart (lesson 03).
+**How to study this chapter.** Read lessons 02 to 06 in order with a pen. Each lesson has one worked example per formula; redo it yourself before moving on. Then do the practice sets. The formula sheet you get in the exam prints every formula of this chapter (portfolio weight and return, the two-stock variance, correlation = covariance ÷ product of volatilities, market capitalisation, beta = covariance ÷ market variance, portfolio beta, the CAPM), but in a cramped block with no words. Lesson 07 walks through that block line by line so you can find each formula under exam pressure; the skill you must bring is knowing *which* line answers *which* question.
 
 </div>

@@ -1,0 +1,106 @@
+# Prediction intervals, estimation error and the historical trade-off
+
+## Turning average and volatility into a forecast range
+
+If yearly returns are roughly **normally distributed** (bell-shaped around the average), two rules of thumb hold (slide 14):
+
+- about two-thirds of outcomes fall within **1** standard deviation of the average;
+- about **95%** of outcomes fall within **2** standard deviations of the average.
+
+That gives the **95% prediction interval** for next year's return (book Eq. 11.6, last row of Table 11.2):
+
+$$
+\text{95\% prediction interval} = \bar{R} \pm 2 \times \mathrm{SD}(R)
+$$
+
+The mock exam calls the same thing a "95% confidence interval for 2021's returns". Treat the two names as identical in this course: average minus two SDs to average plus two SDs.
+
+<div data-diagram="distribution"></div>
+
+*The bell curve of yearly returns. The centre is the expected return; the shaded band from mean − 2 SD to mean + 2 SD holds about 95% of outcomes. Drag the SD slider and watch the band widen.*
+
+<div class="key">
+
+**Worked example (slides, Example 11.4).** From lesson 04, the S&P 500 over 2005–2009 had an average return of 3.1% and a standard deviation of 24.1%. What is a 95% prediction interval for 2010's return?
+
+$$
+3.1\% - 2 \times 24.1\% = -45.1\% \qquad\text{to}\qquad 3.1\% + 2 \times 24.1\% = 51.3\%
+$$
+
+Even though the average was a modest 3.1%, the volatility is so high that the best we can say with 95% confidence is that 2010's return will lie between −45.1% and +51.3%.
+
+</div>
+
+<div class="key">
+
+**Worked example (mock exam question 17/30).** The S&P 500's average annual return is 15% with a standard deviation of 25%. 95% confidence interval for next year?
+
+$15\% - 2 \times 25\% = -35\%$ and $15\% + 2 \times 25\% = 65\%$. Answer A: (−35%, 65%). Option B (−17.5%, 32.5%) is the trap of using *half* an SD; option D is one SD.
+
+</div>
+
+<div class="key">
+
+**Worked example (asset classes, problem 19).** Using the 1926–2021 averages and volatilities from lesson 03:
+
+| | $\bar{R}$ | SD | $\bar{R} - 2\,\mathrm{SD}$ | $\bar{R} + 2\,\mathrm{SD}$ |
+|---|---|---|---|---|
+| Small stocks | 18.6% | 38.6% | −58.6% | 95.8% |
+| S&P 500 | 12.2% | 19.7% | −27.2% | 51.6% |
+| Corporate bonds | 6.2% | 6.3% | −6.4% | 18.8% |
+| Treasury bills | 3.3% | 3.1% | −2.9% | 9.5% |
+
+A follow-up the book asks (problem 20): "Which investments could you hold and be 95% confident of not losing more than 8% in a year?" Only those whose lower limit is above −8%: corporate bonds and Treasury bills.
+
+Another (problem 22): average 12%, SD 20%, you cannot tolerate a loss beyond 30%. Lower limit $= 12\% - 40\% = -28\%$, which is above −30%, so yes, just barely.
+
+</div>
+
+## A sharper question: how sure are we about the *average* itself?
+
+The prediction interval describes next year's **single** return. A different question is: how accurate is our estimate of the **expected return**? The historical average is only an estimate, and its accuracy is measured by the **standard error** (SE):
+
+$$
+\mathrm{SE} = \frac{\mathrm{SD}(R)}{\sqrt{\text{number of observations}}} \qquad\qquad \text{95\% confidence interval for } E[R] = \bar{R} \pm 2 \times \mathrm{SE}
+$$
+
+Averaging many independent yearly observations shrinks the error by the square root of their number. This is the same $\sqrt{N}$ you will meet again in lesson 06, where it drives diversification.
+
+<div class="key">
+
+**Worked example.** S&P 500, 96 years (1926–2021), $\bar{R} = 12.2\%$, SD $= 19.7\%$.
+
+$\mathrm{SE} = 0.197/\sqrt{96} = 0.197/9.798 = 0.0201 = 2.01\%$.
+
+95% confidence interval for the true expected return: $12.2\% \pm 2 \times 2.01\% = 8.2\%$ to $16.2\%$.
+
+Compare: next year's return is predicted between −27.2% and 51.6% (very wide), but the long-run average is pinned down to within about ±4 percentage points. Even 96 years of data leaves real uncertainty about the expected return, which is one reason estimates of the market risk premium differ between textbooks.
+
+</div>
+
+<div class="warn">
+
+**Do not mix the two intervals.** "95% prediction interval for next year's return" → $\bar{R} \pm 2\,\mathrm{SD}$. "95% confidence interval for the expected (average) return" → $\bar{R} \pm 2\,\mathrm{SE}$, with $\mathrm{SE} = \mathrm{SD}/\sqrt{T}$. The mock exam uses the words "confidence interval" but means the first one (they give you only an average and an SD, no number of years). If the question gives a number of years and asks about the *estimate* of the expected return, use the standard error.
+
+</div>
+
+## The historical trade-off between risk and return
+
+Plot each **large portfolio** (T-bills, corporate bonds, world portfolio, S&P 500, small stocks) with volatility on the horizontal axis and average return on the vertical axis. The points line up: more volatility, more average return. That is the **risk–return trade-off**, and it is why investors must be compensated with a **risk premium** (average return above the risk-free T-bill rate) for holding volatile portfolios.
+
+<div data-diagram="risk-return-history"></div>
+
+*Average annual return against volatility for the asset classes, 1926–2021 style. The large portfolios fall on a rising line; individual stocks sit scattered to the right of it.*
+
+Now add **individual stocks** to the same plot. Two things stand out (book Figure 11.6; critical-thinking question 5):
+
+1. Almost every individual stock has **higher volatility** than the S&P 500 portfolio, even though the S&P 500 is made of those stocks. Mock exam: "The volatility of an individual stock is more than the volatility of a well-diversified portfolio of stocks" → **TRUE**.
+2. Among individual stocks there is **no clear relationship** between volatility and average return. A stock with 50% volatility does not reliably earn more than one with 30%. Larger stocks tend to have lower volatility than smaller stocks, but the tidy line that works for portfolios breaks down.
+
+So volatility, by itself, is **not** the measure of risk that the market rewards for an individual stock. Something in a single stock's volatility disappears when you put it in a portfolio, and the market does not pay for what can be made to disappear. Lesson 06 explains what that something is.
+
+<div class="tip">
+
+**Exam habit.** When asked "why don't individual stocks line up on the risk–return line?", answer in two sentences: (1) part of each stock's volatility is firm-specific and is diversified away in a portfolio, so total volatility overstates the risk an investor actually has to bear; (2) only the systematic (undiversifiable) part is rewarded with a risk premium. Then name the two kinds of risk. That is a full-mark answer.
+
+</div>

@@ -1,0 +1,145 @@
+# Realized returns: dividend yield plus capital gain
+
+## The idea in plain language
+
+You buy a share today for a price $P_t$. Over the next period two things can happen: the company pays you a **dividend** $Div_{t+1}$, and the share price moves to $P_{t+1}$. Your **realized return** is everything you gained, expressed as a fraction of what you paid.
+
+The return is "realized" because it already happened. It is a historical fact, not a forecast. (Lesson 04 handles what you *expect* to happen.)
+
+## Definitions
+
+- **Realized return** $R_{t+1}$: the total return actually earned from $t$ to $t+1$.
+- **Dividend yield**: the dividend as a percentage of the price you paid, $Div_{t+1}/P_t$.
+- **Capital gain yield** (also "capital gain rate" or just "capital gain"): the price change as a percentage of the price you paid, $(P_{t+1} - P_t)/P_t$. It can be negative (a capital loss).
+
+## Formula (book Eq. 11.1; on the formula sheet as "Total return")
+
+$$
+R_{t+1} = \frac{Div_{t+1} + P_{t+1} - P_t}{P_t} = \underbrace{\frac{Div_{t+1}}{P_t}}_{\text{dividend yield}} + \underbrace{\frac{P_{t+1} - P_t}{P_t}}_{\text{capital gain yield}}
+$$
+
+Everything is divided by the **starting** price $P_t$. That is the most common slip in the exam.
+
+<div data-diagram="return-decomposition"></div>
+
+*The total return is one bar made of two pieces: the dividend yield and the capital gain yield. The second piece can be negative.*
+
+<div class="key">
+
+**Worked example (from the slides).** Microsoft paid a one-time special dividend of $3.08 on 15 November 2004. You bought the stock on 1 November 2004 for $28.08 and sold it immediately after the dividend was paid for $27.39. What was your realized return?
+
+$$
+R = \frac{3.08 + 27.39 - 28.08}{28.08} = \frac{2.39}{28.08} = 0.0851 = 8.51\%
+$$
+
+Split it:
+
+- Dividend yield $= 3.08 / 28.08 = 0.1097 = 10.97\%$
+- Capital gain yield $= (27.39 - 28.08)/28.08 = -0.69/28.08 = -0.0246 = -2.46\%$
+- Check: $10.97\% - 2.46\% = 8.51\%$ ✓
+
+The price fell (a capital loss) but the big dividend more than made up for it.
+
+</div>
+
+<div class="key">
+
+**Worked example (module-guide problems 1 to 3).** You bought a share one year ago for $50. Today it paid a $1 dividend and you sold it for $55.
+
+Realized return $= (1 + 55 - 50)/50 = 6/50 = 12\%$. Dividend yield $= 1/50 = 2\%$; capital gain yield $= 5/50 = 10\%$. Most of the return came from price appreciation.
+
+Now suppose the price had fallen to $45 instead. Capital gain yield $= (45 - 50)/50 = -10\%$, so the total return is $2\% - 10\% = -8\%$. The dividend yield is unchanged at 2% because neither the dividend nor the purchase price changed; only the capital gain part moved.
+
+</div>
+
+## Working backwards: what price do I need?
+
+The same formula can be solved for a price. Two patterns appear in the module-guide problems.
+
+<div class="key">
+
+**Required sale price (problem 5).** You just bought a share for $20. In one year it will pay a dividend of $0.50. What must the price be right after the dividend for you to earn 10%?
+
+$$
+0.10 = \frac{0.50 + P_1 - 20}{20} \;\Rightarrow\; 0.50 + P_1 - 20 = 2 \;\Rightarrow\; P_1 = 21.50
+$$
+
+Shortcut: $P_1 = P_0(1 + R) - Div_1 = 20 \times 1.10 - 0.50 = 21.50$.
+
+**Maximum purchase price (problem 6).** You expect a stock to pay a $2 dividend and to sell for $100 in one year. If you require 15%, what will you pay today?
+
+$$
+0.15 = \frac{2 + 100 - P_0}{P_0} \;\Rightarrow\; 1.15\,P_0 = 102 \;\Rightarrow\; P_0 = \frac{102}{1.15} = 88.70
+$$
+
+The logic is the same as a one-year present value: you discount what you will receive ($102) at the return you demand.
+
+</div>
+
+## Several periods: compound, do not add
+
+If you hold a stock for a year and it pays quarterly dividends, compute each quarter's return with Eq. 11.1 (using the price at the start of *that* quarter as the denominator), then **compound**:
+
+$$
+1 + R_{\text{annual}} = (1 + R_{Q1})(1 + R_{Q2})(1 + R_{Q3})(1 + R_{Q4}) \qquad \text{(book Eq. 11.2)}
+$$
+
+Compounding is right because a dividend received in March is reinvested and earns the later returns too. Adding the four quarterly returns is only an approximation.
+
+<div class="key">
+
+**Worked example (problem 7).** Prices are quoted after the dividend has been paid.
+
+| Date | Price | Dividend |
+|---|---|---|
+| 1 Jan | $10.00 | |
+| 31 Mar | $11.00 | $0.20 |
+| 30 Jun | $10.50 | $0.20 |
+| 30 Sep | $11.10 | $0.20 |
+| 31 Dec | $11.00 | $0.20 |
+
+Quarterly returns:
+
+- $R_1 = (0.20 + 11.00 - 10.00)/10.00 = 1.20/10.00 = 0.1200$
+- $R_2 = (0.20 + 10.50 - 11.00)/11.00 = -0.30/11.00 = -0.0273$
+- $R_3 = (0.20 + 11.10 - 10.50)/10.50 = 0.80/10.50 = 0.0762$
+- $R_4 = (0.20 + 11.00 - 11.10)/11.10 = 0.10/11.10 = 0.0090$
+
+Annual return: $(1.1200)(0.9727)(1.0762)(1.0090) - 1 = 1.1830 - 1 = 0.1830 = 18.30\%$ (rounded to 2 decimals from unrounded factors).
+
+Simply adding the quarterly returns gives $17.79\%$, which is close but not what you earned.
+
+</div>
+
+## The return on a portfolio of shares
+
+If you hold several stocks, the easiest route is to value the whole portfolio before and after: $R_P = V_{\text{end}}/V_{\text{start}} - 1$. The equivalent route is the weighted average of the individual returns, with weights equal to each holding's share of the starting value. Both give exactly the same answer (Chapter 12 builds on the second route).
+
+<div class="key">
+
+**Worked example (problem 4 / mock "Harley-Davidson and Yahoo").** You buy 100 shares of CSH at $20 and 50 shares of EJH at $30. CSH rises to $23, EJH falls to $29.
+
+Starting values: CSH $2{,}000$, EJH $1{,}500$, total $3{,}500$. Weights: $2000/3500 = 0.5714$ and $1500/3500 = 0.4286$.
+
+Returns: CSH $(23 - 20)/20 = 0.15$; EJH $(29 - 30)/30 = -0.0333$.
+
+Portfolio return $= 0.5714 \times 0.15 + 0.4286 \times (-0.0333) = 0.0857 - 0.0143 = 0.0714 = 7.14\%$.
+
+Check by values: $2{,}300 + 1{,}450 = 3{,}750$; $3750/3500 - 1 = 7.14\%$ ✓
+
+</div>
+
+<div class="warn">
+
+**Common mistakes.**
+- Dividing by the *ending* price. The denominator is always the price at the **start** of the period.
+- Forgetting the dividend when the question says "it paid a dividend of … today and then you sold it". The mock question (DVY: bought at $59, dividend $0.38, sold at $66) is designed to catch this: $(66 + 0.38 - 59)/59 = 7.38/59 = 12.51\%$, not $11.86\%$.
+- Adding quarterly returns instead of compounding them.
+
+</div>
+
+<div class="tip">
+
+**Exam habit.** Write the formula first, then substitute with the numbers in the same order: dividend, end price, minus start price, all over start price. Then split into the two yields and check that they add back to the total. Showing the split earns marks even when the question only asks for the total.
+
+</div>
