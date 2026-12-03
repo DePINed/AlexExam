@@ -14,7 +14,7 @@ export default async function ChapterPage({ params }: PageProps<"/chapters/[chap
   return (
     <div>
       <Link href="/" className="text-sm text-zinc-500 hover:text-zinc-800">← All chapters</Link>
-      <div className="mt-4 text-xs uppercase tracking-wide text-zinc-500">{chapter.label} · {chapter.sessions}</div>
+      <div className="mt-4 text-xs uppercase tracking-wide text-zinc-500">{chapter.track === "exam" ? `${chapter.label} · ${chapter.sessions}` : chapter.sessions}</div>
       <h1 className="mt-1 text-3xl font-semibold tracking-tight">{chapter.title}</h1>
       <p className="mt-3 text-zinc-600">{chapter.summary}</p>
       {chapter.book && <p className="mt-2 text-sm text-zinc-500">{chapter.book}</p>}

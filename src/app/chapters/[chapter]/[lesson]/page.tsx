@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Markdown from "@/components/Markdown";
+import { PracticeBar, PracticeProvider } from "@/components/Practice";
 import { chapters, getChapter, getLesson, getLessons } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -23,12 +24,21 @@ export default async function LessonPage({ params }: PageProps<"/chapters/[chapt
       </div>
       {lesson.kind === "practice" && (
         <div className="mt-4 rounded-lg bg-emerald-50 border border-emerald-200 px-4 py-3 text-sm text-emerald-900">
-          Do each question on paper first. Open the solution only after you have written an answer.
+          Do each question on paper first. For multiple-choice, click your answer to check it. Open the written solution after you have committed to an answer.
         </div>
       )}
-      <div className="mt-6">
-        <Markdown source={body} />
-      </div>
+      {lesson.kind === "practice" ? (
+        <PracticeProvider pageKey={`${chapter.slug}/${lesson.slug}`}>
+          <PracticeBar />
+          <div className="mt-6">
+            <Markdown source={body} />
+          </div>
+        </PracticeProvider>
+      ) : (
+        <div className="mt-6">
+          <Markdown source={body} />
+        </div>
+      )}
       <nav className="mt-12 flex justify-between gap-4 border-t border-zinc-200 pt-6 text-sm">
         <span>
           {prev && (

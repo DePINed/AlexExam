@@ -11,7 +11,7 @@ function ChapterCard({ slug }: { slug: string }) {
       href={`/chapters/${c.slug}`}
       className="block rounded-xl border border-zinc-200 p-5 hover:border-zinc-400 hover:shadow-sm transition"
     >
-      <div className="text-xs uppercase tracking-wide text-zinc-500">{c.label} · {c.sessions}</div>
+      <div className="text-xs uppercase tracking-wide text-zinc-500">{c.track === "exam" ? `${c.label} · ${c.sessions}` : c.sessions}</div>
       <h3 className="mt-1 text-lg font-semibold">{c.title}</h3>
       <p className="mt-2 text-sm text-zinc-600">{c.summary}</p>
       <div className="mt-3 text-xs text-zinc-500">

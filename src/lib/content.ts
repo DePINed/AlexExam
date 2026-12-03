@@ -102,6 +102,15 @@ export const chapters: Chapter[] = [
       "ESG rating agencies (MSCI, Sustainalytics, Refinitiv, FTSE Russell, Bloomberg), data problems for investors, and innovation-driven sustainable growth.",
   },
   {
+    slug: "predictive-models",
+    track: "background",
+    label: "Session 10",
+    title: "Predictive Models and Financial Metrics",
+    sessions: "Session 10",
+    summary:
+      "Financial statement analysis, Altman Z-score failure prediction, internal and sustainable growth rates, and company valuation basics.",
+  },
+  {
     slug: "sustainable-investment-strategies",
     track: "background",
     label: "Session 11",
@@ -118,15 +127,6 @@ export const chapters: Chapter[] = [
     sessions: "Session 12 (Week 7) and course readings",
     summary:
       "ABN AMRO and ASN Impact Investors guest lectures, risk management (ACT chapter 17), and the background reports: RepTrak, WEF, McKinsey and the S&P Sustainability Yearbook.",
-  },
-  {
-    slug: "predictive-models",
-    track: "background",
-    label: "Session 10",
-    title: "Predictive Models and Financial Metrics",
-    sessions: "Session 10",
-    summary:
-      "Financial statement analysis, Altman Z-score failure prediction, internal and sustainable growth rates, and company valuation basics.",
   },
 ];
 

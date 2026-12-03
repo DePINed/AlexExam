@@ -59,3 +59,8 @@ body {
 .prose details.solution[open] summary { border-bottom: 1px solid #e4e4e7; margin-bottom: 0.75rem; }
 .prose .question { margin-top: 2.25em; padding-top: 1.5em; border-top: 1px solid #e4e4e7; }
 .prose .question > :first-child { margin-top: 0; }
+
+/* Graded multiple-choice (Mcq component) */
+.prose .mcq ul { list-style: none; padding-left: 0; margin-top: 0; }
+.prose .mcq li + li { margin-top: 0.375rem; }
+.prose .mcq button p { margin: 0; }

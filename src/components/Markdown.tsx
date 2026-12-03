@@ -5,13 +5,18 @@ import rehypeKatex from "rehype-katex";
 import rehypeRaw from "rehype-raw";
 import rehypeSlug from "rehype-slug";
 import Diagram from "./Diagram";
+import { Mcq } from "./Practice";
+import { prepareQuestions } from "@/lib/questions";
 
 const components: Components = {
   div: (props) => {
     const { node, ...rest } = props;
     void node;
-    const name = (rest as Record<string, unknown>)["data-diagram"];
+    const r = rest as Record<string, unknown>;
+    const name = r["data-diagram"];
     if (typeof name === "string") return <Diagram name={name} />;
+    const answer = r["data-mcq"];
+    if (typeof answer === "string") return <Mcq answer={answer} qid={String(r["data-qid"])}>{rest.children}</Mcq>;
     return <div {...rest} />;
   },
 };
@@ -59,7 +64,7 @@ export default function Markdown({ source }: { source: string }) {
   return (
     <div className="prose">
       <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeRaw, rehypeSlug, [rehypeKatex, { strict: false }]]} components={components}>
-        {protectDollars(source)}
+        {prepareQuestions(protectDollars(source))}
       </ReactMarkdown>
     </div>
   );
