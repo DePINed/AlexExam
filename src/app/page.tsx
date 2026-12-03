@@ -26,6 +26,7 @@ function ChapterCard({ slug }: { slug: string }) {
 export default function Home() {
   const exam = chapters.filter((c) => c.track === "exam");
   const background = chapters.filter((c) => c.track === "background");
+  const mocks = chapters.filter((c) => c.track === "mock");
   return (
     <div className="space-y-12">
       <section>
@@ -46,6 +47,16 @@ export default function Home() {
         <p className="mt-1 text-sm text-zinc-500">Sessions 8, 11, 12 and 13. Session 14 is revision.</p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           {exam.map((c) => <ChapterCard key={c.slug} slug={c.slug} />)}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-xl font-semibold">Mock exams</h2>
+        <p className="mt-1 text-sm text-zinc-500">
+          Sit these under exam conditions once the four chapters are done. Paper, calculator, formula sheet.
+        </p>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          {mocks.map((c) => <ChapterCard key={c.slug} slug={c.slug} />)}
         </div>
       </section>
 

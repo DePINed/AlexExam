@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Track = "exam" | "background";
+export type Track = "exam" | "background" | "mock";
 
 export type Chapter = {
   slug: string;
@@ -75,6 +75,15 @@ export const chapters: Chapter[] = [
     problems: "1–11, 15, 20, 21, 24, 25",
   },
   {
+    slug: "mock-exams",
+    track: "mock",
+    label: "Mock exams",
+    title: "Full practice exams",
+    sessions: "Sessions 8, 11, 12, 13 and 14",
+    summary:
+      "Three complete practice exams in the format of the real one: theory and calculation questions across all four exam chapters, with full solutions after each question.",
+  },
+  {
     slug: "sustainable-finance",
     track: "background",
     label: "Sessions 5–6",
@@ -130,7 +139,7 @@ export function getLessons(chapter: Chapter): Lesson[] {
         order,
         file,
         title: h1 ? h1[1].trim() : slug,
-        kind: /practice/i.test(slug) ? "practice" : "lesson",
+        kind: /practice|mock/i.test(slug) ? "practice" : "lesson",
       };
     });
 }

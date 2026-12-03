@@ -1,0 +1,136 @@
+# Funding rounds: pre-money, post-money and dilution
+
+This is the calculation heart of the chapter. Every private funding round boils down to one price and three counts of shares.
+
+## The vocabulary
+
+- **Funding round**: one occasion on which the firm sells new shares to investors. Rounds are labelled by the class of preferred stock issued: Series A, Series B, Series C, and so on.
+- **Old shares**: shares that already exist before the round (founder's shares plus earlier investors' shares).
+- **New shares**: shares created and sold in this round.
+- **Share price of the round** (implied price): what the new investor pays per new share.
+- **Pre-money valuation**: what the company is worth *before* the new money arrives, at this round's price.
+- **Post-money valuation**: what the company is worth *after* the new money arrives.
+
+## The formulas (as written on the slides)
+
+$$
+\text{Share price} = \frac{\text{Amount invested}}{\text{New shares issued}}
+$$
+
+$$
+\text{Pre-money valuation} = \text{Old shares} \times \text{Share price}
+$$
+
+$$
+\text{Post-money valuation} = \text{Pre-money valuation} + \text{Amount invested} = (\text{Old shares} + \text{New shares}) \times \text{Share price}
+$$
+
+$$
+\text{Ownership of investor } i = \frac{\text{Shares held by } i}{\text{Total shares after the round}}
+$$
+
+$$
+\text{Value of a stake} = \text{Shares held} \times \text{Share price of the latest round}
+$$
+
+A useful shortcut that follows directly from these: **the fraction of the company the new investor buys = Amount invested ÷ Post-money valuation**, so
+
+$$
+\text{Post-money valuation} = \frac{\text{Amount invested}}{\text{Fraction of the firm sold}}
+$$
+
+This is the "implied valuation" the slides compute for Facebook.
+
+<div class="key">
+
+**Worked example 1 (the slide problem).** You founded your firm two years ago, put in $100,000 and received 1.5 million shares. Since then you sold 500,000 shares to angel investors. A venture capitalist now offers to invest $6 million for 3 million newly issued shares.
+
+*Step 1, price of the round:* $6{,}000{,}000 / 3{,}000{,}000 = \$2.00$ per share.
+
+*Step 2, share counts:* old shares $= 1{,}500{,}000 + 500{,}000 = 2{,}000{,}000$; new shares $= 3{,}000{,}000$; total after $= 5{,}000{,}000$.
+
+*Step 3, valuations:* pre-money $= 2{,}000{,}000 \times 2 = \$4{,}000{,}000$; post-money $= 5{,}000{,}000 \times 2 = \$10{,}000{,}000$ (check: $4\text{M} + 6\text{M} = 10\text{M}$ ✓).
+
+*Step 4, ownership:* VC $= 3{,}000{,}000 / 5{,}000{,}000 = 60\%$; you $= 1{,}500{,}000 / 5{,}000{,}000 = 30\%$; angels $= 500{,}000 / 5{,}000{,}000 = 10\%$.
+
+*Step 5, values:* your shares $= 1{,}500{,}000 \times 2 = \$3{,}000{,}000$; angels' shares $= 500{,}000 \times 2 = \$1{,}000{,}000$.
+
+Notice that the $100,000 you originally paid is irrelevant: value is always measured at the *latest* round's price.
+
+</div>
+
+<div data-diagram="funding-rounds"></div>
+
+*Watch the founder's slice shrink as each round adds new shares; the price per share, not the founder's original cost, sets every valuation.*
+
+## Dilution
+
+Each round adds shares, so every existing holder's percentage falls. That fall is **dilution**:
+
+$$
+\text{Dilution} = \text{Old ownership \%} - \text{New ownership \%}
+$$
+
+Dilution is the price of growth. The higher the share price you negotiate, the fewer new shares you must issue for a given amount of money, and the less you are diluted. When comparing two offers, compare the *post-money valuation* (higher is better for you) or the *dilution per dollar raised* (lower is better).
+
+<div class="key">
+
+**Worked example 2 (Facebook, slide 11).** The slide shows Facebook's rounds. In mid-2004 an angel put in $500,000 for 10% of the firm; the Series B round in April 2006 raised $27.5 million for 5%; Series C (2007–08) raised $375 million for 2.5%.
+
+Implied (post-money) valuations: $500{,}000 / 0.10 = \$5$ million; $27{,}500{,}000 / 0.05 = \$550$ million; $375{,}000{,}000 / 0.025 = \$15$ billion. The founder's stake fell from 100% to 90% after the angel round and kept falling with each round, yet the *value* of that stake exploded because the price per share rose so fast. Dilution is not loss when the price rises more than the percentage falls.
+
+</div>
+
+## Several rounds in a table
+
+Exam questions often give a table of rounds (price and shares) and ask for the pre-money and post-money valuation of the *last* round and each investor's percentage. The rule: the pre- and post-money valuations of a round use *that round's* price for *all* shares, including shares issued cheaply in earlier rounds.
+
+<div class="key">
+
+**Worked example 3 (solution-manual problem 4).** You issued yourself 5,000,000 shares. Then:
+
+| Round | Price | Shares issued |
+|---|---|---|
+| Series B | $0.50 | 1,000,000 |
+| Series C | $2.00 | 500,000 |
+| Series D | $4.00 | 500,000 |
+
+*Pre-money valuation of Series D:* shares before D $= 5{,}000{,}000 + 1{,}000{,}000 + 500{,}000 = 6{,}500{,}000$; pre-money $= 6{,}500{,}000 \times 4 = \$26{,}000{,}000$.
+
+*Post-money valuation:* $7{,}000{,}000 \times 4 = \$28{,}000{,}000$ (check: $26\text{M} + 500{,}000 \times 4 = 26\text{M} + 2\text{M}$ ✓).
+
+*Ownership after D:* you $5/7 = 71.43\%$; Series B $1/7 = 14.29\%$; Series C $0.5/7 = 7.14\%$; Series D $0.5/7 = 7.14\%$.
+
+Series B paid only $0.50 per share, yet each of their shares is now worth $4.00: that is the return early investors are hoping for.
+
+</div>
+
+## Working backwards from a target ownership
+
+Sometimes the question fixes the *percentage* and asks for the shares or the price.
+
+<div class="key">
+
+**Worked example 4 (solution-manual problem 2).** You own all 12 million shares. A VC will invest $1 million, and after the round you want to still own 62%. How many shares does the VC get, at what price, and what is the post-money valuation?
+
+*Total shares after:* $12{,}000{,}000 / 0.62 = 19{,}354{,}839$ shares (rounded).
+
+*VC's shares:* $19{,}354{,}839 - 12{,}000{,}000 = 7{,}354{,}839$ (that is 38% of the total ✓).
+
+*Price:* $1{,}000{,}000 / 7{,}354{,}839 = \$0.1360$ per share.
+
+*Post-money:* $19{,}354{,}839 \times 0.1360 \approx \$2{,}631{,}579$. Shortcut: $\$1{,}000{,}000 / 0.38 = \$2{,}631{,}579$ ✓. Pre-money $= 2{,}631{,}579 - 1{,}000{,}000 = \$1{,}631{,}579$.
+
+</div>
+
+<div class="tip">
+
+**Exam habit.** Always write the three share counts first (old, new, total) and the round price second. Every other number is one multiplication or one division away. Check your post-money two ways: *total shares × price* and *pre-money + money invested*. If they differ you have mixed up old and new shares.
+
+</div>
+
+<div class="warn">
+
+**Common mistake.** Dividing the founder's shares by the *old* total instead of the *new* total. After the round the denominator is always *old + new* shares. In mock Q7, Simone's 300,000 shares are divided by 800,000 (300,000 + 100,000 + 400,000), giving 38%, not by 400,000.
+
+</div>
