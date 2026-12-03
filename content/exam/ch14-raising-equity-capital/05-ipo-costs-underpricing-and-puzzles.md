@@ -4,7 +4,7 @@ Going public is expensive in two ways. One cost is written on the invoice (the *
 
 ## 1. The underwriting spread
 
-In a firm-commitment IPO the underwriter buys the shares from the company at a discount to the offer price and resells them at the offer price. That discount is the **underwriting spread** (also called the gross spread or underwriting fee). It is quoted as a percentage of the offer price and, remarkably, is **about 7%** for almost all US IPOs of ordinary size (the first number in the "7, 15, 180" hook from lesson 04).
+In a firm-commitment IPO the underwriter buys the shares from the company at a discount to the offer price and resells them at the offer price. That discount is the **underwriting spread** (also called the gross spread or underwriting fee). It is quoted as a percentage of the offer price and, remarkably, is **about 7%** for almost all US IPOs of ordinary size (the first number in the "7, 15, 180" hook from lesson 04). The umbrella word for everything an issue costs, the spread plus the legal, accounting and registration fees, is **flotation costs** (standard term; may not be on the slides); they are the reason a firm never receives the full offer price for its new shares.
 
 $$
 \text{Gross proceeds} = \text{Offer price} \times \text{Shares sold}

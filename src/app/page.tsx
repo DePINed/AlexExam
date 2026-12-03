@@ -52,6 +52,20 @@ export default function Home() {
         </p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           {study.map((c) => <ChapterCard key={c.slug} slug={c.slug} />)}
+          <Link href="/flashcards" className="block rounded-xl border border-violet-200 bg-violet-50 p-5 hover:border-violet-400 hover:shadow-sm transition">
+            <div className="text-xs uppercase tracking-wide text-violet-700">15 minutes a day · on your phone</div>
+            <h3 className="mt-1 text-lg font-semibold">Flashcards</h3>
+            <p className="mt-2 text-sm text-zinc-600">
+              Every term and formula from the four chapters, scheduled for you: a card you know moves out to one, three, then seven days; a card you miss comes straight back.
+            </p>
+          </Link>
+          <Link href="/review" className="block rounded-xl border border-rose-200 bg-rose-50 p-5 hover:border-rose-400 hover:shadow-sm transition">
+            <div className="text-xs uppercase tracking-wide text-rose-700">Your error log · before each mock</div>
+            <h3 className="mt-1 text-lg font-semibold">My misses</h3>
+            <p className="mt-2 text-sm text-zinc-600">
+              Every graded question you got wrong, with what you chose, the right answer and a redo button. Day 7 is this page.
+            </p>
+          </Link>
           <Link
             href="/cheat-sheet"
             className="block rounded-xl border border-zinc-900 bg-zinc-900 p-5 text-white hover:bg-zinc-800 transition sm:col-span-2"

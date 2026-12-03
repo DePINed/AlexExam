@@ -13,7 +13,8 @@ You have not studied yet and the exam is next week. That is fine. Four chapters,
 - Read the three pages of this "Start here" chapter.
 - Read "The formula sheet, decoded" lesson 1. You will get the sheet in the exam, so you must know your way around it blind.
 - Print the **Exam-day summary** (black button at the top). Read it once now, even though nothing on it makes sense yet. By Day 5 every line will.
-- Get a notebook. Left page: calculations. Right page: the error log (see the memory toolkit).
+- Get a notebook. Left page: calculations. Right page: the error log (see the memory toolkit). The site also keeps a digital one: every graded question you get wrong lands on **My misses** (header link), with a redo button.
+- If maths and calculators make you nervous, read the **maths and calculator primer** (page 4 of this chapter) before Chapter 11. Ten minutes.
 
 ## The week
 
@@ -22,12 +23,12 @@ Map Day 7 to the day before the exam and count back. If you have fewer days, dro
 | Day | Morning (2 h) | Afternoon or evening (2 h) | 15-minute recall slot |
 |---|---|---|---|
 | **1** | Chapter 11 lessons 1 to 4 (returns, averages, variance). Do every recall check. | Chapter 11 lessons 5 to 6 (prediction intervals, diversification). Then the formula and vocabulary sheet: cover the right column and say each formula in words. | Say the "ten things from memory" at the end of the Chapter 11 sheet. |
-| **2** | Chapter 11 practice: theory set, then calculations. Click your answers. Log every miss. | Chapter 11 exam drill (30 minutes timed). Fix the misses: reread only the paragraph the solution points to. | Chapter 11 ten things, without notes. |
+| **2** | Chapter 11 practice: theory set, then calculations. Click your answers. Log every miss. | Chapter 11 exam drill (30 minutes timed), then **Unlimited practice** until you get five in a row right on each generator. Fix the misses: reread only the paragraph the solution points to. | Chapter 11 ten things, without notes; Chapter 11 flashcards until none are due. |
 | **3** | Chapter 12 lessons 1 to 4 (weights, portfolio volatility, beta). | Chapter 12 lessons 5 to 6 (CAPM, security market line) and the formula sheet. | Chapter 11 ten things (day 3 of spacing), Chapter 12 ten things. |
-| **4** | Chapter 12 practice: theory, calculations, drill. | Chapter 14 lessons 1 to 7 (it is mostly vocabulary and process: angels to IPO to SEO). | Chapters 11 and 12 ten things. |
-| **5** | Chapter 14 practice: theory, calculations, drill. | Chapter 15 lessons 1 to 7 (the menu of debt, bond prices, covenants, call and convertibles). | Chapter 14 ten things. |
-| **6** | Chapter 15 practice: theory, calculations, drill. | **Mock exam 1**, timed, on paper, with the formula sheet and calculator only. Mark it. Fill the error log. | Chapter 15 ten things, then the Exam-day summary end to end. |
-| **7** | **Mock exam 2**, timed. Mark it. For every miss, find the lesson paragraph and do that lesson's recall check again. | **Mock exam 3** if you have the energy; otherwise redo the questions you missed in mocks 1 and 2 with the answers hidden (use "Reset answers"). | Exam-day summary end to end. Then stop. Sleep is part of the plan. |
+| **4** | Chapter 12 practice: theory, calculations, drill, then Unlimited practice (two-stock volatility, beta, CAPM: five in a row each). | Chapter 14 lessons 1 to 7 (it is mostly vocabulary and process: angels to IPO to SEO). | Chapters 11 and 12 ten things; flashcards due. |
+| **5** | Chapter 14 practice: theory, calculations, drill, Unlimited practice (post-money, underpricing). | Chapter 15 lessons 1 to 7 (the menu of debt, bond prices, covenants, call and convertibles). | Chapter 14 ten things; flashcards due; partner quiz, Chapter 14. |
+| **6** | Chapter 15 practice: theory, calculations, drill, Unlimited practice (bond price, conversion). | **Mock exam 1**, timed (use the timer on the page), on paper, with the formula sheet and calculator only. Mark it. Fill the error log. | Chapter 15 ten things, then the Exam-day summary end to end; partner quiz, Chapter 15. |
+| **7** | **Mock exam 2**, timed. Mark it. For every miss, find the lesson paragraph and do that lesson's recall check again. | **Mock exam 3** if you have the energy; otherwise work through **My misses** until the open list is empty, then the partner's rapid-fire round. | Exam-day summary end to end; all flashcards due. Then stop. Sleep is part of the plan. |
 | **Exam day** | No new material. Read the Exam-day summary once, slowly. Write the hooks you worry about on scrap paper in the first minute of the exam. | | |
 
 <div class="tip">
@@ -35,6 +36,19 @@ Map Day 7 to the day before the exam and count back. If you have fewer days, dro
 **If you fall behind.** Do not catch up by skipping practice. Skip the exam drills (lesson 10 of each chapter) first, then shorten Chapter 14 and 15 lessons to the big picture plus the formula and vocabulary sheet. Never skip the mocks or the recall slots: those are where the marks come from.
 
 </div>
+
+## The tools, and when each one earns its keep
+
+| Tool | Where | Use it when |
+|---|---|---|
+| Recall checks | end of every concept lesson | immediately after reading the lesson, page closed |
+| Graded practice sets and drills | lessons 8 to 10 of each chapter | the day after the lessons |
+| Unlimited practice | lesson 11 of each chapter | a formula still feels slow: new numbers every time, until five in a row |
+| Flashcards | header link | the 15-minute slot, on your phone; press "Again" honestly |
+| My misses | header link | Day 7, and before each mock |
+| Partner quiz | Start here | every evening with Julian, 15 minutes, from Day 2 |
+| Mock exams with timer | Mock exams | Days 6 and 7, paper and calculator only |
+| Exam-day summary | black button | the last read before the exam |
 
 ## Why this order
 

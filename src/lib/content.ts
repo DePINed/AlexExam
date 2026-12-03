@@ -45,6 +45,15 @@ export const chapters: Chapter[] = [
       "The official exam formula sheet line by line: what every symbol means, which question each formula answers, and a fast keyword hack to pick the right formula in seconds.",
   },
   {
+    slug: "partner-quiz",
+    track: "study",
+    label: "Partner quiz",
+    title: "Quiz her: question sheets for a study partner",
+    sessions: "15 minutes every evening",
+    summary:
+      "Twenty read-aloud questions per chapter with what a good answer sounds like, plus a 40-question rapid-fire round for the last two days. No finance knowledge needed to run it.",
+  },
+  {
     slug: "ch14-raising-equity-capital",
     track: "exam",
     label: "Chapter 14",

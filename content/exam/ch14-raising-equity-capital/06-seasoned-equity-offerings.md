@@ -1,6 +1,6 @@
 # Raising more equity later: the seasoned equity offering
 
-A firm's need for outside capital rarely ends at the IPO. When a listed company sells additional shares it is a **seasoned equity offering (SEO)**, also called a follow-on offering. The mechanics resemble an IPO (underwriters, prospectus, a spread of roughly 5%), but with one big difference: the shares already have a market price, so there is no price-discovery problem. Instead the question becomes *how* to sell, and *what the announcement does to the price*.
+A firm's need for outside capital rarely ends at the IPO. When a listed company sells additional shares it is a **seasoned equity offering (SEO)**, also called a follow-on offering. The mechanics resemble an IPO (underwriters, prospectus, a spread of roughly 5%), but with one big difference: the shares already have a market price, so there is no price-discovery problem. Instead the question becomes *how* to sell, and *what the announcement does to the price*. One piece of SEO paperwork worth a name (standard term; may not be on the slides): in the US a listed firm can file a **shelf registration** (SEC Rule 415), registering the new shares once and then "keeping them on the shelf" for up to two years, to be sold whenever market conditions are good, without a fresh registration each time.
 
 This lesson has two pairs of words to keep apart. Toggle both switches in this diagram and watch where the cash arrow ends up in each case.
 
@@ -48,7 +48,7 @@ $$
 
 **Worked example 3 (solution-manual problem 21).** A firm with 10 million shares at \$50 needs \$100 million *net*; the underwriter charges 5%.
 
-*Shares:* $100{,}000{,}000 / (0.95 \times 50) = 2{,}105{,}263$.
+*Shares:* $100{,}000{,}000 / (0.95 \times 50) = 2{,}105{,}263.2$, so 2,105,264 whole shares to clear the target (the solution manual quotes 2,105,263; either is accepted if you show the division).
 
 *If the price drops 2% on announcement* to \$49: $100{,}000{,}000 / (0.95 \times 49) = 2{,}148{,}228$ shares.
 

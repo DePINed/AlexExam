@@ -49,6 +49,7 @@
 | **Coupon rate** | Fixed annual interest rate as % of face value |
 | **Coupon (CPN)** | Cash interest paid each period |
 | **Yield to maturity (YTM)** | Discount rate equating PV of promised payments to price; the investor's return if held to maturity |
+| **Current yield** | Annual coupon ÷ current price; above YTM for a premium bond, below it for a discount bond, equal at par (standard term; may not be on the slides) |
 | **Secured debt** | Backed by specific collateral; priority claim on it; lower rate |
 | **Unsecured debt** | General promise to pay; higher rate; most corporate bonds |
 | **Note** | Unsecured corporate bond, typically shorter maturity |
@@ -57,6 +58,7 @@
 | **Asset-backed bond** | Secured by a specific asset other than real property (receivables, leases, IP) |
 | **Seniority** | Priority of a bondholder's claim on assets not securing other debt |
 | **Subordinated debenture** | Debenture ranking below the firm's other debt |
+| **Absolute priority rule** | Order of payment in liquidation: secured creditors (from collateral), senior unsecured, subordinated debt, preferred stock, common stock; each class paid in full before the next (standard term; may not be on the slides) |
 | **Tranches** | Classes of one issue with different risk and interest (Class A safest … Class D riskiest) |
 | **Bearer bond** | Owned by whoever holds the certificate |
 | **Registered bond** | Issuer records the owner and pays coupons to them |
@@ -80,9 +82,11 @@
 | **Securitisation** | Pooling loans or receivables and issuing securities backed by their cash flows via an SPV |
 | **ABS / MBS / CDO** | Asset-backed / mortgage-backed securities / collateralised debt obligations (tranched pools of debt) |
 | **LBO** | Buying a company with mostly borrowed money secured on the target's own assets |
-| **Covenant** | Indenture restriction protecting bondholders; negative (may not) or positive (must) |
+| **Covenant** | Indenture restriction protecting bondholders; negative / restrictive (may not) or positive / affirmative (must) |
 | **Callable bond** | Issuer may repurchase at the call price on/after the call date |
 | **Call price / call date / call protection** | Price paid on call / first date allowed / years before that date |
+| **Call risk / reinvestment risk** | Risk that the bond is called away when rates fall / risk of having to reinvest the proceeds at those lower rates (standard term; may not be on the slides) |
+| **Interest rate risk / default risk** | Bond prices fall when market rates rise (worse for long maturities and low coupons) / the issuer may fail to pay; the two basic risks of any bond, the second measured by credit ratings (standard term; may not be on the slides) |
 | **Puttable bond** | Holder may sell the bond back to the issuer at a set price; higher price, lower yield than a straight bond |
 | **Yield to call (YTC)** | Yield if the bond is called at the first call date |
 | **Yield to worst** | The lower of YTC and YTM |

@@ -4,7 +4,7 @@ Once a bond is sold, the issuer's managers work for the shareholders, not the bo
 
 ## Bond covenants
 
-**Covenants** are contractual restrictions in the indenture designed to protect bondholders by limiting risky actions management might take. The slides split them in two:
+**Covenants** are contractual restrictions in the indenture designed to protect bondholders by limiting risky actions management might take. The slides split them in two (other books call them *restrictive* and *affirmative* covenants; same thing):
 
 | **Negative covenants** (what the firm may **not** do) | **Positive covenants** (what the firm **must** do) |
 |---|---|
@@ -39,7 +39,7 @@ A **callable bond** gives the **issuer** the right (not the obligation) to buy t
 
 ### When does the issuer call?
 
-When market interest rates have **fallen**, the bond's market price rises above the call price. The issuer calls the bond at the (lower) call price and refinances at the new, lower rate. The issuer pockets the difference between market price and call price (Critical Thinking 7). Bondholders lose exactly that difference, and have to reinvest at lower rates.
+When market interest rates have **fallen**, the bond's market price rises above the call price. The issuer calls the bond at the (lower) call price and refinances at the new, lower rate. The issuer pockets the difference between market price and call price (Critical Thinking 7). Bondholders lose exactly that difference, and have to reinvest at lower rates. In bond-market jargon the first loss is **call risk** and the second is **reinvestment risk** (standard term; may not be on the slides); both sit alongside the two risks every bond carries, **interest rate risk** (prices fall when market rates rise) and **default risk** (the issuer may not pay).
 
 ### Price of a callable vs a non-callable bond (Critical Thinking 8)
 

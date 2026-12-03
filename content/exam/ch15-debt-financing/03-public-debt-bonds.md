@@ -56,6 +56,8 @@ Now look at who stands where when the money runs out. The diagram stacks the cla
 
 Unsecured bondholders are not all equal either. **Seniority** is a bondholder's priority, in the event of default, in claiming assets not already securing other debt. A firm that issues several debenture series over time ranks them. A **subordinated debenture** has a lower priority claim than the firm's other outstanding debt: it is paid only after senior debt is paid in full.
 
+The legal name for the whole order of payment in a liquidation is the **absolute priority rule** (standard term; may not be on the slides): secured creditors are paid from their collateral, then senior unsecured debt, then subordinated (junior) debt, then preferred stock, and common shareholders last; each class must be paid in full before the next class receives anything. (In practice bankruptcy courts sometimes bend the rule, but it is the benchmark every exam answer should quote.)
+
 <div class="key">
 
 **Why lower seniority means higher yield (Critical Thinking 3).** If the issuer defaults, senior claims are paid from the assets first. A subordinated bond is more likely to be paid partially or not at all, so it is riskier, so investors demand a higher yield to hold it.

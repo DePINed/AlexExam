@@ -5,6 +5,7 @@ import rehypeKatex from "rehype-katex";
 import rehypeRaw from "rehype-raw";
 import rehypeSlug from "rehype-slug";
 import Diagram from "./Diagram";
+import Generator from "./Generator";
 import { Mcq } from "./Practice";
 import { prepareQuestions } from "@/lib/questions";
 
@@ -15,6 +16,8 @@ const components: Components = {
     const r = rest as Record<string, unknown>;
     const name = r["data-diagram"];
     if (typeof name === "string") return <Diagram name={name} />;
+    const gen = r["data-generator"];
+    if (typeof gen === "string") return <Generator name={gen} />;
     const answer = r["data-mcq"];
     if (typeof answer === "string") return <Mcq answer={answer} qid={String(r["data-qid"])}>{rest.children}</Mcq>;
     return <div {...rest} />;
@@ -48,7 +51,13 @@ export function protectDollars(src: string): string {
         while (j < limit && !(src[j] === "$" && src[j - 1] !== "\\")) j++;
         const span = src.slice(i + 1, j);
         const closes = j < limit;
-        const looksLikeMath = closes && span.length > 0 && (/[\\{}=^_]/.test(span) || !/\s/.test(span));
+        // Math if the span carries TeX syntax or brackets, has no whitespace at all (`$x$`), is a
+        // list of numbers (`$-10, 0, +10$`), or reads as operands joined by operators (`$1 + y$`,
+        // `$R - E[R]$`). Prose like "$5 and then $10" or "$5 - $10" matches none of these.
+        const looksLikeMath = closes && span.length > 0 && (
+          /[\\{}=^_+<>\[\]]/.test(span) || !/\s/.test(span) ||
+          /^\s*[-+]?[\d.,]+(\s*,\s*[-+]?[\d.,]+)+\s*$/.test(span) ||
+          /^[A-Za-z0-9_().]+(\s[-+*/×]\s[A-Za-z0-9_().]+)+$/.test(span));
         if (!looksLikeMath) { out += "\\$"; i++; continue; }
         display = false; inMath = true; out += "$"; i++; continue;
       }

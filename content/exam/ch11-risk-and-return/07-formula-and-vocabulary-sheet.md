@@ -77,6 +77,7 @@ Ranking by return = ranking by volatility. Stocks beat bonds; small stocks beat 
 | **Standard error** | Standard deviation of the estimated average: $\mathrm{SD}/\sqrt{T}$. |
 | **Risk aversion** | Investors dislike risk; they demand a higher return for larger fluctuations. |
 | **Risk premium** | Expected return minus the risk-free rate; compensation for bearing (systematic) risk. |
+| **Excess return** | A realized return minus the risk-free rate for the same period; its historical average is the estimate of the risk premium (standard term; may not be on the slides). |
 | **Risk-free rate** $r_f$ | Return on a default-free government security (T-bill). |
 | **Risk–return trade-off** | Historically, portfolios with higher volatility earned higher average returns. |
 | **Common risk** | Risk linked across assets; all are hit at the same time. |

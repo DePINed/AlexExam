@@ -26,6 +26,8 @@ $$
 
 Multiply the growth factors $(1 + R_t)$, take the $T$-th root, subtract 1. This is the constant yearly return that would have turned your starting money into your ending money. It describes **what you actually earned per year** over the whole holding period. It is always less than or equal to the arithmetic average, and the gap grows with volatility.
 
+A handy size check for that gap (standard term; may not be on the slides): when returns are roughly normal, **geometric average ≈ arithmetic average − ½ × variance**. For the S&P 500 (12.2% average, 19.7% volatility): $0.122 - \tfrac{1}{2}(0.197)^2 = 0.122 - 0.0194 \approx 10.3\%$, which is exactly the compound figure in the history table below.
+
 <div class="memo">
 
 **"Arithmetic to forecast, geometric for the past."** The arithmetic average estimates expected return; the geometric (compound annual) return tells how money actually grew, and is always lower when returns vary. If the question says "expect", "next year" or "best estimate", add and divide. If it says "actually earned", "grew from … to …" or asks for an ending value, multiply the $(1+R)$s.

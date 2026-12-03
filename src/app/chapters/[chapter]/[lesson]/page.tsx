@@ -15,6 +15,9 @@ export default async function LessonPage({ params }: PageProps<"/chapters/[chapt
   const data = getLesson(chapter, lSlug);
   if (!data) notFound();
   const { body, prev, next, lesson } = data;
+  // Mock exams open with "… · pass mark 43 (55%)": show it in the practice bar next to the timer.
+  const passMatch = body.match(/pass mark[^*\n|]*/i);
+  const passText = passMatch ? passMatch[0].trim().replace(/^p/, "P") : undefined;
   return (
     <article>
       <div className="text-sm text-zinc-500">
@@ -29,7 +32,7 @@ export default async function LessonPage({ params }: PageProps<"/chapters/[chapt
       )}
       {lesson.kind === "practice" ? (
         <PracticeProvider pageKey={`${chapter.slug}/${lesson.slug}`}>
-          <PracticeBar />
+          <PracticeBar passText={passText} />
           <div className="mt-6">
             <Markdown source={body} />
           </div>

@@ -72,6 +72,7 @@ The sheet also repeats the Chapter 11 tools you need for problems that start fro
 | Common / market / systematic / undiversifiable risk | Risk that affects all firms through the economy; cannot be diversified away; earns a risk premium. |
 | Market portfolio | Portfolio of all risky securities held in proportion to their market values; the benchmark for systematic risk; $\beta = 1$. |
 | Value-weighted portfolio | Portfolio in which each security's weight equals its market cap divided by the total; the market portfolio is one; needs no rebalancing when prices move. |
+| Efficient portfolio | A portfolio that cannot be diversified any further: no other portfolio offers a higher expected return for the same volatility (or lower volatility for the same expected return); it carries only systematic risk. The CAPM assumes the market portfolio is efficient (standard term; may not be on the slides). |
 | Market capitalisation | Shares outstanding × share price. |
 | Market proxy | An index used to stand in for the unobservable market portfolio, e.g. the S&P 500. |
 | S&P 500 | Value-weighted index of 500 large U.S. stocks; the usual U.S. market proxy. |
@@ -84,6 +85,7 @@ The sheet also repeats the Chapter 11 tools you need for problems that start fro
 | Cost of equity capital ($r_E$) | Return equity investors require; given by the CAPM; the discount rate for equity-financed projects of the same risk. |
 | Security market line (SML) | Graph of the CAPM: expected return against beta; all fairly priced securities lie on it. |
 | Above / below the SML | Offered return exceeds / falls short of the CAPM return: underpriced (buy) / overpriced (avoid). |
+| Alpha ($\alpha$) | The gap between a stock's expected (or realised) return and the return the CAPM says it should earn: $\alpha = E[R_i] - [r_f + \beta_i(E[R_{Mkt}] - r_f)]$; positive above the SML, negative below, zero for every stock if the CAPM holds exactly (standard term; may not be on the slides). |
 | Required vs realised return | What the CAPM says investors need beforehand vs what the investment actually delivered. |
 | Negative-beta asset | Moves against the market; negative risk premium; "recession insurance". |
 

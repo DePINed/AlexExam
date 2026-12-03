@@ -73,6 +73,8 @@ Different multiples give different values; the underwriters use this only as the
 
 Most IPOs are a mix. The split matters for ownership: if the firm sells primary shares, the total share count rises and everybody is diluted; if a founder sells secondary shares, the share count is unchanged and only the seller's stake falls. In one line: **primary pays the company, secondary pays the seller** (the memo for this is in lesson 06, where the same split returns).
 
+Do not confuse this with the **primary market** and **secondary market** (standard term; may not be on the slides). The primary market is where *new* securities are sold for the first time, so an IPO or an SEO is a primary-market transaction whatever mix of primary and secondary shares it contains; the secondary market is where investors trade *existing* shares among themselves on an exchange, and none of that money reaches the firm. An active secondary market is what makes investors willing to buy in the primary market: they know they can sell later.
+
 <div class="key">
 
 **Worked example (solution-manual problems 16–17).** You own 7 million of a firm's 12 million shares. The IPO sells 2 million shares at \$20.
@@ -136,7 +138,7 @@ Walk down the price list accumulating demand. At \$13.40 cumulative demand first
 ## Newer routes to a listing (slides 14.4 and 15)
 
 - **Direct listing**: the firm lists its *existing* shares on an exchange without underwriters and without raising new money (Spotify, 2018). No dilution, no spread, but no new capital either.
-- **SPAC (Special Purpose Acquisition Company)**: a "blank cheque" company that first raises money in its own IPO and then merges with a private firm, which thereby becomes public with a *negotiated* valuation. SPACs boomed in 2020–21, offered a faster and more certain route than a traditional IPO, and have since cooled after weak performance.
+- **SPAC (Special Purpose Acquisition Company)**: a "blank cheque" company that first raises money in its own IPO and then merges with a private firm, which thereby becomes public with a *negotiated* valuation. SPACs boomed in 2020–21, offered a faster and more certain route than a traditional IPO, and have since cooled after weak performance. The general name for "a private firm merges into a company that is already listed and so becomes public without its own IPO" is a **reverse merger** (standard term; may not be on the slides); a SPAC deal is one kind of reverse merger.
 
 <div class="tip">
 

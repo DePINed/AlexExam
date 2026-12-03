@@ -18,7 +18,7 @@ How it appears here: every concept lesson ends with a **Recall check** box. Clos
 
 A memory recalled today, again in two days, again in four days, lasts for weeks. The same three recalls done in one evening last until breakfast.
 
-How it appears here: the 15-minute recall slot in the seven-day plan. Each chapter's formula and vocabulary sheet ends with **"Ten things to be able to say from memory"**. Say the ten things for every chapter you have finished, every day, out loud. Takes three minutes per chapter.
+How it appears here: the 15-minute recall slot in the seven-day plan, and the **Flashcards** page (header link), which schedules every term and formula for you: a card you get right moves out to one, three, then seven days; a card you miss comes straight back. Each chapter's formula and vocabulary sheet also ends with **"Ten things to be able to say from memory"**. Say the ten things for every chapter you have finished, every day, out loud. Takes three minutes per chapter.
 
 ## 3. The formula triad: words, symbols, numbers
 
@@ -47,15 +47,15 @@ Your brain stores pictures and words in different places; a concept stored in bo
 
 ## 6. The Feynman test: teach it
 
-Explain a lesson to Julian (or to the wall) in plain words for two minutes without notes. Where you hesitate or say "and then there is a formula for that", you have found the gap. Reread only that paragraph.
+Explain a lesson to Julian (or to the wall) in plain words for two minutes without notes. Where you hesitate or say "and then there is a formula for that", you have found the gap. Reread only that paragraph. The **Partner quiz** chapter gives Julian twenty questions per chapter with what a good answer sounds like, so he can run this without knowing any finance.
 
 ## 7. The error log: your personal exam
 
-Right-hand page of your notebook, three columns: *question*, *what I did*, *why it was wrong* (not "careless": the real reason, such as "used market return instead of market risk premium"). Before each mock and before the exam, read the log. Most people lose the same marks twice; the log makes you the exception.
+Right-hand page of your notebook, three columns: *question*, *what I did*, *why it was wrong* (not "careless": the real reason, such as "used market return instead of market risk premium"). The site keeps the digital half for you: every graded question you miss is listed on **My misses** with a redo button, and stays there until you get it right. Before each mock and before the exam, read both. Most people lose the same marks twice; the log makes you the exception.
 
 ## 8. Interleaving: mix the question types
 
-Do not practise ten CAPM questions in a row. The exam never tells you which formula a question wants, so practise the deciding. The chapter drills and the mocks are mixed on purpose; the **formula-finder** in "The formula sheet, decoded" trains the deciding step directly.
+Do not practise ten CAPM questions in a row. The exam never tells you which formula a question wants, so practise the deciding. The chapter drills and the mocks are mixed on purpose; the **formula-finder** in "The formula sheet, decoded" trains the deciding step directly. The **Unlimited practice** page of each chapter rotates what it asks for, so even the drilling is mixed.
 
 ## 9. What not to do
 

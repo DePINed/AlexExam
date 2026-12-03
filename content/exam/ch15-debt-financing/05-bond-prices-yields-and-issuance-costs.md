@@ -9,6 +9,7 @@ This is the calculation core of the chapter. Three formulas, all on your exam fo
 - **Coupon (CPN)**: the cash interest payment per period.
 - **Maturity**: the date of the last payment. **N** is the number of coupon periods left.
 - **Yield to maturity (YTM, written $y$)**: the discount rate that makes the present value of the bond's promised payments equal to its price. It is the return an investor earns by buying at today's price and holding to maturity (assuming every payment is made). It moves with market interest rates and the issuer's risk; the coupon rate does not.
+- **Current yield** (standard term; may not be on the slides): the annual coupon divided by the bond's current price, $\text{Current yield} = \text{Annual coupon} / \text{Price}$. It is a quick income measure that ignores the capital gain or loss between today's price and the face value, so for a premium bond current yield $>$ YTM and for a discount bond current yield $<$ YTM; at par all three rates (coupon rate, current yield, YTM) coincide. Example: a 7% coupon bond priced at 104 has a current yield of $7/104 = 6.73\%$.
 
 ## Formula 1: the coupon payment
 

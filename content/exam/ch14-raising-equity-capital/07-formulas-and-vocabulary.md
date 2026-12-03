@@ -71,21 +71,24 @@ The official exam formula sheet lists the heading "Raising Equity Capital & Long
 - **Road show**: management and underwriters present the firm to large (mostly institutional) investors. **Book building**: collecting their non-binding indications of how many shares they want and at what price, used to set the offer price.
 - **Offer price**: the price at which IPO shares are sold. **Price range**: the preliminary range in the red herring.
 - **Primary offering**: new shares sold to raise new capital for the firm. **Secondary offering**: existing shares sold by current shareholders ("Primary pays the company, Secondary pays the seller").
+- **Primary market / secondary market** (standard term; may not be on the slides): the market for *new* securities sold by the issuer (every IPO and SEO) versus the market where investors trade *existing* securities among themselves (stock exchanges); only primary-market sales bring cash to the firm.
 - **Best-efforts IPO**: underwriter tries to sell at the best price but does not guarantee the sale; often all-or-none; small deals ("try your best").
 - **Firm commitment IPO**: underwriter guarantees the sale, buying the whole issue at a small discount and reselling at the offer price; bears the risk of unsold shares; the most common type ("fixed buyer").
 - **Auction IPO**: investors bid price and quantity; offer price is the highest price at which the whole issue can be sold ("ask the crowd").
 - **Underwriting spread** (gross spread): the discount at which the underwriter buys from the firm, as a % of the offer price; about 7% for IPOs.
+- **Flotation costs** (standard term; may not be on the slides): all the costs of issuing securities, the spread plus legal, accounting and registration fees.
 - **Over-allotment allocation / greenshoe provision**: underwriter's option to sell up to 15% more shares at the offer price; used for price support.
 - **Lock-up**: period (usually 180 days) after the IPO during which insiders may not sell. (Together: "7, 15, 180".)
 - **Underpricing**: offer price below the first-day closing price; measured as the first-day return. **Money left on the table**: the extra proceeds forgone ("Pop × shares = the gift").
 - **Winner's curse**: uninformed investors receive full allocations of the bad IPOs and small allocations of the good ones; IPOs must be underpriced on average to keep them bidding ("If you got all the shares you asked for, you probably didn't want them").
 - **IPO puzzles** ("POP, WAVES, FEE, FADE"): (1) underpricing, (2) cyclicality / hot and cold markets, (3) high cost (7% spread), (4) long-run underperformance (3–5 years).
 - **Direct listing**: listing existing shares without underwriters or new capital (Spotify 2018).
-- **SPAC** (special purpose acquisition company): blank-cheque shell that IPOs first, then merges with a private firm to take it public at a negotiated valuation.
+- **SPAC** (special purpose acquisition company): blank-cheque shell that IPOs first, then merges with a private firm to take it public at a negotiated valuation. A **reverse merger** (standard term; may not be on the slides) is the general name for going public by merging into an already-listed company.
 
 **Seasoned equity offerings**
 
 - **Seasoned equity offering (SEO)** / follow-on offering: sale of additional shares by an already-public company.
+- **Shelf registration** (standard term; may not be on the slides): US SEC Rule 415 filing that registers new shares once and lets the firm sell them over the following two years whenever conditions suit.
 - **Cash offer**: SEO sold to investors at large through an underwriter. **Rights offer**: SEO sold only to existing shareholders via rights.
 - **Right**: entitlement to buy one new share for every $n$ rights held at the subscription price. **Subscription price**: the price paid per new share in a rights issue. **Cum-rights / ex-rights price**: share price before / after the rights are detached.
 - **Adverse selection / lemons problem**: because managers sell shares only when the price is fair or too high, investors read an SEO announcement as bad news and the price falls (a few percent on average, about 1.5% to 3%; "an issue announcement is a bad-news signal").

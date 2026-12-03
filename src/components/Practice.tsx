@@ -1,10 +1,12 @@
 "use client";
-import React, { createContext, useCallback, useContext, useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from "react";
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { getTimerStore, recordGradedAnswer, TIMER_EMPTY, useClock, useStore } from "@/lib/study-store";
 
 type Answers = Record<string, string>;
 type Keys = Record<string, string>;
 
 type Ctx = {
+  pageKey: string;
   answers: Answers;
   keys: Keys;
   choose: (qid: string, value: string) => void;
@@ -32,7 +34,29 @@ function writeAnswers(storageKey: string, next: Answers) {
   try { window.localStorage.setItem(storageKey, JSON.stringify(next)); } catch { /* ignore */ }
   listeners.forEach((l) => l());
 }
-function subscribe(l: () => void) { listeners.add(l); return () => { listeners.delete(l); }; }
+// Another tab (or the My misses page) may change an answers key: drop the cached copy and re-read it.
+function onStorage(e: StorageEvent) {
+  if (e.key === null) cache.clear();
+  else if (e.key.startsWith("alexexam:answers:")) cache.delete(e.key);
+  else return;
+  listeners.forEach((l) => l());
+}
+function subscribe(l: () => void) {
+  if (listeners.size === 0) window.addEventListener("storage", onStorage);
+  listeners.add(l);
+  return () => {
+    listeners.delete(l);
+    if (listeners.size === 0) window.removeEventListener("storage", onStorage);
+  };
+}
+
+/** Clear one graded answer on any practice page (used by the My misses page's Redo button). */
+export function clearAnswer(pageKey: string, qid: string) {
+  const storageKey = `alexexam:answers:${pageKey}`;
+  const next = { ...readAnswers(storageKey) };
+  delete next[qid];
+  writeAnswers(storageKey, next);
+}
 
 export function PracticeProvider({ pageKey, children }: { pageKey: string; children: ReactNode }) {
   const storageKey = `alexexam:answers:${pageKey}`;
@@ -44,11 +68,41 @@ export function PracticeProvider({ pageKey, children }: { pageKey: string; child
   const register = useCallback((qid: string, answer: string) => setKeys((k) => (k[qid] === answer ? k : { ...k, [qid]: answer })), []);
   const reset = useCallback(() => writeAnswers(storageKey, {}), [storageKey]);
 
-  const value = useMemo(() => ({ answers, keys, choose, clear, register, reset }), [answers, keys, choose, clear, register, reset]);
+  const value = useMemo(() => ({ pageKey, answers, keys, choose, clear, register, reset }), [pageKey, answers, keys, choose, clear, register, reset]);
   return <PracticeCtx.Provider value={value}>{children}</PracticeCtx.Provider>;
 }
 
-export function PracticeBar() {
+function formatClock(ms: number) {
+  const s = Math.max(0, Math.ceil(ms / 1000));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+}
+
+/** 90-minute countdown for the mock exams. Start time and paused remainder live in localStorage, so a reload keeps it. */
+function MockTimer({ pageKey, passText }: { pageKey: string; passText: string }) {
+  const store = getTimerStore(pageKey);
+  const state = useStore(store);
+  const running = state.endAt !== null;
+  const now = useClock(running);
+  const left = state.endAt !== null ? (now ? Math.max(0, state.endAt - now) : state.remaining) : state.remaining;
+  const over = left <= 0;
+  const tone = over ? "text-rose-700" : left <= 10 * 60 * 1000 ? "text-amber-600" : "text-zinc-800";
+  const start = () => store.write({ endAt: Date.now() + state.remaining, remaining: state.remaining });
+  const pause = () => store.write({ endAt: null, remaining: state.endAt !== null ? Math.max(0, state.endAt - Date.now()) : state.remaining });
+  const reset = () => { if (!running && left === TIMER_EMPTY.remaining) return; if (window.confirm("Reset the timer to 90 minutes?")) store.write(TIMER_EMPTY); };
+  const btn = "rounded-md border border-zinc-300 px-2.5 py-0.5 text-zinc-700 hover:bg-zinc-50";
+  return (
+    <div className="flex basis-full flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-zinc-100 pt-2" data-timer={running ? "running" : "paused"}>
+      <span className={`font-mono text-base font-semibold tabular-nums ${tone}`} aria-live="off">{over ? "Time" : formatClock(left)}</span>
+      {!over && (running
+        ? <button type="button" onClick={pause} className={btn}>Pause</button>
+        : <button type="button" onClick={start} className={btn}>{left === TIMER_EMPTY.remaining ? "Start" : "Resume"}</button>)}
+      <button type="button" onClick={reset} className={btn}>Reset</button>
+      <span className="ml-auto text-xs text-zinc-500">{passText}</span>
+    </div>
+  );
+}
+
+export function PracticeBar({ passText }: { passText?: string } = {}) {
   const ctx = useContext(PracticeCtx);
   if (!ctx) return null;
   const total = Object.keys(ctx.keys).length;
@@ -56,6 +110,7 @@ export function PracticeBar() {
   const answered = Object.keys(ctx.answers).filter((q) => q in ctx.keys).length;
   const correct = Object.entries(ctx.answers).filter(([q, v]) => ctx.keys[q] === v).length;
   const done = answered === total;
+  const isMock = ctx.pageKey.startsWith("mock-exams/mock-exam");
   return (
     <div className="sticky top-[53px] z-[5] mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 rounded-lg border border-zinc-200 bg-white/95 px-4 py-2.5 text-sm shadow-sm backdrop-blur">
       <span className="font-medium">{answered} of {total} answered</span>
@@ -68,6 +123,7 @@ export function PracticeBar() {
       >
         Reset answers
       </button>
+      {isMock && <MockTimer pageKey={ctx.pageKey} passText={passText ?? "Pass mark 55%"} />}
     </div>
   );
 }
@@ -95,13 +151,19 @@ export function Mcq({ answer, qid, children }: { answer: string; qid: string; ch
     : [];
   const register = ctx?.register;
   useEffect(() => { register?.(qid, answer); }, [register, qid, answer]);
+  const root = useRef<HTMLDivElement>(null);
 
   if (!ctx || items.length === 0) return <>{children}</>;
   const picked = ctx.answers[qid];
   const isTF = items.length === 2 && optionValue(items[0]) === "TRUE";
+  const pick = (value: string) => {
+    ctx.choose(qid, value);
+    const stem = root.current?.closest(".question")?.querySelector("p")?.textContent ?? "";
+    recordGradedAnswer(ctx.pageKey, qid, value, answer, stem.replace(/\s+/g, " ").trim());
+  };
 
   return (
-    <div className="mcq my-3">
+    <div className="mcq my-3" id={`q-${qid}`} ref={root}>
       <ul className="list-none p-0 m-0 space-y-1.5">
         {items.map((li, i) => {
           const value = optionValue(li);
@@ -119,7 +181,7 @@ export function Mcq({ answer, qid, children }: { answer: string; qid: string; ch
               <button
                 type="button"
                 disabled={!!picked}
-                onClick={() => ctx.choose(qid, value)}
+                onClick={() => pick(value)}
                 className={`flex w-full items-start gap-3 rounded-lg border px-3 py-2 text-left transition disabled:cursor-default ${cls}`}
               >
                 <span className={`mt-0.5 inline-flex h-6 min-w-6 shrink-0 items-center justify-center rounded-full px-1.5 text-xs font-semibold ${
