@@ -2,13 +2,31 @@
 
 Modelled on module-guide Problems 1, 2, 3, 5, 11, 13, 14, 15, 16 and the mock-exam bond questions, with the numbers changed. Easy first. Write CPN, $y$, $N$, FV before every bond-price question.
 
+## Which formula? Read the question's clue words
+
+Every calculation in this chapter is one of nine types. Find the clue, name the formula, write the first line, and the rest is arithmetic.
+
+| Clue words in the question | Formula to reach for | First line to write on paper |
+|---|---|---|
+| "closing fee", "fees of x% of face value", "net amount the issue provides", "how much do you receive" | Net proceeds = gross × (1 − fee) | Net $=$ gross $\times (1 - \text{fee})$; coupon rate ignored |
+| two loans with different fees **and** interest rates, "true interest rate", "which loan is cheaper" | True rate = interest on gross ÷ net proceeds | Net $=$ gross $\times (1 - \text{fee})$; interest $=$ rate $\times$ gross |
+| "coupon rate x%", "paid semiannually / annually", "what is each coupon" | CPN = rate × face ÷ payments per year | CPN $= \text{rate} \times FV / m$ |
+| "yield to maturity", "price of the bond", coupon rate and years given, "premium or discount" | Bond value = CPN × annuity factor + FV/(1+y)^N | CPN $=$ …, $y =$ …, $N =$ …, FV $=$ … (halve, halve, double if semiannual) |
+| "zero-coupon", "pays no coupons", "pure discount bond" | P = FV/(1+r)^n, or r = (FV/P)^(1/n) − 1 | $P = FV/(1+r)^n$ |
+| "TIPS", "CPI was … and is now …", "inflation-adjusted principal" | Adjusted principal = FV × CPI now ÷ CPI then; coupon = rate/2 × adjusted principal; floor at FV | Factor $= \text{CPI}_{\text{now}}/\text{CPI}_{\text{then}}$ |
+| "conversion ratio", "conversion price", "face value of \$…" | Conversion price = face ÷ ratio | Conversion price $= FV / \text{ratio}$ |
+| "share price", "should the holder convert", "transaction costs of converting", "call the bonds" | Conversion value = ratio × share price; compare with face (or face + costs, or the call price) | Conversion value $= \text{ratio} \times P_{\text{share}}$ |
+| "callable in one year at …", "yield to call", "yield to worst", price per 100 | One-period YTC = (CPN + call price)/price − 1; YTM by trial and error with the bond formula | YTC $= (\mathrm{CPN} + \text{call})/\text{price} - 1$ |
+
+*Study tip: before you start the set, cover the middle and right-hand columns and reproduce them from the clue words alone.*
+
 <div class="question">
 
 **Question 1 (loan fees, Problem 1).** You arrange a \$250,000 bank loan. The bank charges a closing fee of 1.5% of the loan amount. How much do you actually receive?
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Net proceeds = gross × (1 − fee).
+**Plan.** The question gives a loan amount and a fee percentage and asks how much you receive, so this is the net-proceeds formula: net = gross × (1 − fee).
 
 **Execute.** Fee $= 250{,}000 \times 0.015 = \$3{,}750$. Net $= 250{,}000 - 3{,}750 = \$246{,}250$ (equivalently $250{,}000 \times 0.985$).
 
@@ -23,7 +41,7 @@ Modelled on module-guide Problems 1, 2, 3, 5, 11, 13, 14, 15, 16 and the mock-ex
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Fees are on face value; the coupon rate is irrelevant to today's proceeds.
+**Plan.** "Fees of x% of face value" and "net proceeds" point to net = gross × (1 − fee). Fees are on face value; the coupon rate is irrelevant to today's proceeds.
 
 **Execute.** Fees $= 80{,}000{,}000 \times 0.0275 = \$2{,}200{,}000$. Net $= 80{,}000{,}000 - 2{,}200{,}000 = \$77{,}800{,}000$.
 
@@ -38,7 +56,7 @@ Modelled on module-guide Problems 1, 2, 3, 5, 11, 13, 14, 15, 16 and the mock-ex
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** $\mathrm{CPN} = \text{rate} \times FV / \text{payments per year}$.
+**Plan.** A coupon rate, a face value and a payment frequency, asking for "each coupon": this is the coupon-payment formula $\mathrm{CPN} = \text{rate} \times FV / \text{payments per year}$.
 
 **Execute.** (a) $0.045 \times 1{,}000 / 2 = \$22.50$ every six months. (b) $0.072 \times 5{,}000 / 1 = €360$ per year.
 
@@ -53,7 +71,7 @@ Modelled on module-guide Problems 1, 2, 3, 5, 11, 13, 14, 15, 16 and the mock-ex
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Net = gross × (1 − fee). Interest is charged on the gross \$600,000. True rate = interest ÷ net proceeds.
+**Plan.** Two loans with different fees and different interest rates, asking for the "true interest rate": net = gross × (1 − fee), then true rate = interest on the gross ÷ net proceeds. Interest is charged on the gross \$600,000.
 
 **Execute.**
 
@@ -72,7 +90,7 @@ Bank B: net $= 600{,}000 \times 0.995 = \$597{,}000$; interest $= 0.064 \times 6
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** CPN $= 50$, $y = 0.07$, $N = 4$, FV $= 1{,}000$. Bond value $= \mathrm{CPN} \times \frac{1}{y}[1 - \frac{1}{(1+y)^N}] + \frac{FV}{(1+y)^N}$.
+**Plan.** Coupon rate, years and a yield to maturity, asking for the price: this is the bond value formula. CPN $= 50$, $y = 0.07$, $N = 4$, FV $= 1{,}000$. Bond value $= \mathrm{CPN} \times \frac{1}{y}[1 - \frac{1}{(1+y)^N}] + \frac{FV}{(1+y)^N}$. Coupon 5% < yield 7%, so expect a price below par.
 
 **Execute.**
 
@@ -97,7 +115,7 @@ Price $= 169.3606 + 762.8952 = €932.26$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Convert to per-period: CPN $= 0.08 \times 1{,}000 / 2 = 40$; $y = 0.06 / 2 = 0.03$; $N = 3 \times 2 = 6$.
+**Plan.** Bond value formula again, but "semiannually" means halve, halve, double first: CPN $= 0.08 \times 1{,}000 / 2 = 40$; $y = 0.06 / 2 = 0.03$; $N = 3 \times 2 = 6$. Coupon 8% > yield 6%, so expect a premium.
 
 **Execute.**
 
@@ -122,7 +140,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** $P = FV/(1+r)^n$; rearranged, $r = (FV/P)^{1/n} - 1$.
+**Plan.** "Zero-coupon" means no annuity term: $P = FV/(1+r)^n$ to price, and rearranged $r = (FV/P)^{1/n} - 1$ to find the yield.
 
 **Execute.** (a) $1.055^3 = 1.1742$; $P = 1{,}000 / 1.1742 = \$851.61$.
 
@@ -139,7 +157,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Adjusted principal $= 1{,}000 \times \text{CPI}_{\text{end}} / \text{CPI}_{\text{start}}$. Coupon $= (3\%/2) \times$ adjusted principal. Deflation floor at \$1,000.
+**Plan.** "TIPS" and two CPI readings: adjusted principal $= 1{,}000 \times \text{CPI}_{\text{end}} / \text{CPI}_{\text{start}}$, coupon $= (3\%/2) \times$ adjusted principal, and a deflation floor of \$1,000 on the final principal.
 
 **Execute.**
 
@@ -149,7 +167,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 (c) Total $= 1{,}160 + 17.40 = \$1{,}177.40$.
 
-(d) $270 / 300 = 0.90$; adjusted principal $= \$900$. Coupons during the life would be based on \$900 (e.g. $0.01 \times 900 = \$9$ for a 2% coupon), but at maturity the final principal payment is $\max(900, 1{,}000) = \$1{,}000$.
+(d) $270 / 300 = 0.90$; adjusted principal $= \$900$. Coupons during the life would be based on \$900 ($0.015 \times 900 = \$13.50$ each), but at maturity the final principal payment is $\max(900, 1{,}000) = \$1{,}000$.
 
 **Evaluate.** The coupon *rate* is fixed; the coupon *cash* and the principal rise with inflation, which is the protection TIPS provide. Deflation reduces coupons but not the final principal.
 
@@ -162,7 +180,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Conversion price = face value ÷ conversion ratio. Compare with the share price.
+**Plan.** "Conversion ratio" and "conversion price": conversion price = face value ÷ conversion ratio. For "is conversion attractive", compare the share price with the conversion price (or conversion value = ratio × share price with the face value).
 
 **Execute.** (a) $1{,}000 / 40 = \$25.00$ per share.
 
@@ -179,7 +197,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Converting costs the \$1,000 bond plus 2% fees. The benefit is 32 shares × price. Set benefit = cost.
+**Plan.** "Transaction costs of converting" and "indifferent": set conversion value = cost of converting. Converting costs the \$1,000 bond plus 2% fees; the benefit is 32 shares × price.
 
 **Execute.** Cost $= 1{,}000 \times 1.02 = \$1{,}020$. Required price $= 1{,}020 / 32 = \$31.875 \approx \$31.88$.
 
@@ -194,7 +212,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Conversion makes sense when conversion value ≥ face value: ratio × 28 ≥ 1,000.
+**Plan.** A share price and a face value, asking for the ratio: conversion makes sense when conversion value ≥ face value, so ratio × 28 ≥ 1,000.
 
 **Execute.** Ratio $\ge 1{,}000 / 28 = 35.71$ shares. The smallest whole number is **36** (36 × 28 = \$1,008 > \$1,000; 35 × 28 = \$980 < \$1,000).
 
@@ -209,7 +227,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Conversion value = ratio × share price. Compare with the call price.
+**Plan.** "Callable" plus "conversion ratio" plus a share price: conversion value = ratio × share price, then compare it with the call price. Whichever is larger is what bondholders take.
 
 **Execute.** (a) $60 \times 18.50 = \$1{,}110$. (b) $1.02 \times 1{,}000 = \$1{,}020$. (c) \$1,110 > \$1,020, so bondholders **convert** rather than accept the call price.
 
@@ -224,7 +242,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** YTM: find $y$ such that $7 \times \frac{1}{y}[1 - \frac{1}{(1+y)^8}] + \frac{100}{(1+y)^8} = 103$. On paper, bracket it by trial and error (a financial calculator's RATE function does this directly). YTC with one year to the call is a single-period return.
+**Plan.** "Callable in one year" and "yield to call": YTC with one year to the call is a single-period return, $(\mathrm{CPN} + \text{call price})/\text{price} - 1$. The YTM is the $y$ that solves $7 \times \frac{1}{y}[1 - \frac{1}{(1+y)^8}] + \frac{100}{(1+y)^8} = 103$; on paper, bracket it by trial and error (a financial calculator's RATE function does this directly).
 
 **Execute.**
 
@@ -245,7 +263,7 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Price X with the bond formula at 4%. For Y, compare with the call price.
+**Plan.** Coupon rate, years and a yield: price X with the bond value formula at 4%. "Callable today at 102" means Y's price is capped by the call price, so compare X's price with \$1,020.
 
 **Execute.**
 

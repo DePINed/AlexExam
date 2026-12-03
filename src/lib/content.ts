@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Track = "exam" | "background" | "mock";
+export type Track = "study" | "exam" | "background" | "mock";
 
 export type Chapter = {
   slug: string;
@@ -26,6 +26,24 @@ export type Lesson = {
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
 export const chapters: Chapter[] = [
+  {
+    slug: "start-here",
+    track: "study",
+    label: "Start here",
+    title: "How to study this week: plan, memory toolkit, exam tactics",
+    sessions: "Read first (20 minutes)",
+    summary:
+      "A day-by-day plan for the week, the memory techniques used throughout the site (and how to use them), and what to do in the exam room so nothing is lost to nerves or time.",
+  },
+  {
+    slug: "formula-sheet-decoded",
+    track: "study",
+    label: "Formula sheet",
+    title: "The formula sheet, decoded",
+    sessions: "Read before Chapter 11",
+    summary:
+      "The official exam formula sheet line by line: what every symbol means, which question each formula answers, and a fast keyword hack to pick the right formula in seconds.",
+  },
   {
     slug: "ch14-raising-equity-capital",
     track: "exam",

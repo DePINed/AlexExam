@@ -6,7 +6,10 @@ Ten questions, theory and calculation mixed, as on the real paper. Set a timer f
 
 **Question 1.** A university endowment commits \$20 million to a fund that will invest in young private technology firms. In this arrangement the endowment is best described as
 
-A) an angel investor  B) a venture capitalist  C) an institutional investor acting as a limited partner  D) a corporate investor
+A) an angel investor
+B) a venture capitalist
+C) an institutional investor acting as a limited partner
+D) a corporate investor
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -21,7 +24,7 @@ A) an angel investor  B) a venture capitalist  C) an institutional investor acti
 
 <details class="solution"><summary>Show solution</summary>
 
-Price $= 3{,}000{,}000 / 500{,}000 = \$6.00$. Total shares $= 350{,}000 + 150{,}000 + 500{,}000 = 1{,}000{,}000$. Post-money $= 1{,}000{,}000 \times 6 = \$6{,}000{,}000$. Lena $= 350{,}000 / 1{,}000{,}000 = 35\%$. (Pre-money $= 500{,}000 \times 6 = \$3{,}000{,}000$; VC owns 50%.)
+Price $= 3{,}000{,}000 / 500{,}000 = \text{\$}6.00$. Total shares $= 350{,}000 + 150{,}000 + 500{,}000 = 1{,}000{,}000$. Post-money $= 1{,}000{,}000 \times 6 = \text{\$}6{,}000{,}000$. Lena $= 350{,}000 / 1{,}000{,}000 = 35\%$. (Pre-money $= 500{,}000 \times 6 = \text{\$}3{,}000{,}000$; VC owns 50%.)
 
 </details>
 </div>
@@ -30,7 +33,10 @@ Price $= 3{,}000{,}000 / 500{,}000 = \$6.00$. Total shares $= 350{,}000 + 150{,}
 
 **Question 3.** In which type of IPO does the underwriter try to sell the shares at the best possible price but give no guarantee that the issue will be sold?
 
-A) firm commitment  B) best-efforts  C) auction IPO  D) direct listing
+A) firm commitment
+B) best-efforts
+C) auction IPO
+D) direct listing
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -45,7 +51,7 @@ A) firm commitment  B) best-efforts  C) auction IPO  D) direct listing
 
 <details class="solution"><summary>Show solution</summary>
 
-Net $= 12 \times 2{,}500{,}000 \times (1 - 0.06) = 30{,}000{,}000 \times 0.94 = \$28{,}200{,}000$. (Spread $= \$1{,}800{,}000$.)
+Net $= 12 \times 2{,}500{,}000 \times (1 - 0.06) = 30{,}000{,}000 \times 0.94 = \text{\$}28{,}200{,}000$. (Spread $= \text{\$}1{,}800{,}000$.)
 
 </details>
 </div>
@@ -67,7 +73,7 @@ Net $= 12 \times 2{,}500{,}000 \times (1 - 0.06) = 30{,}000{,}000 \times 0.94 = 
 
 <details class="solution"><summary>Show solution</summary>
 
-Underpricing $= (26 - 20)/20 = 30\%$. Money left on the table $= 6 \times 5{,}000{,}000 = \$30{,}000{,}000$. The investors allocated shares at \$20 gained 30% in a day; the pre-IPO owners lost, since they sold \$30 million of value too cheaply (or gave up more ownership than they needed to).
+Underpricing $= (26 - 20)/20 = 30\%$. Money left on the table $= 6 \times 5{,}000{,}000 = \text{\$}30{,}000{,}000$. The investors allocated shares at \$20 gained 30% in a day; the pre-IPO owners lost, since they sold \$30 million of value too cheaply (or gave up more ownership than they needed to).
 
 </details>
 </div>
@@ -78,7 +84,7 @@ Underpricing $= (26 - 20)/20 = 30\%$. Money left on the table $= 6 \times 5{,}00
 
 <details class="solution"><summary>Show solution</summary>
 
-Adverse selection (the lemons problem). Managers acting for existing shareholders prefer to sell new shares when the stock is fairly valued or overvalued, not when it is cheap. Investors infer from the decision to sell that the shares are probably overvalued, so the price drops on the announcement, by about 1.5% on average.
+Adverse selection (the lemons problem). Managers acting for existing shareholders prefer to sell new shares when the stock is fairly valued or overvalued, not when it is cheap. Investors infer from the decision to sell that the shares are probably overvalued, so the price drops on the announcement, by a few percent on average (about 1.5% to 3%).
 
 </details>
 </div>
@@ -89,7 +95,7 @@ Adverse selection (the lemons problem). Managers acting for existing shareholder
 
 <details class="solution"><summary>Show solution</summary>
 
-New shares $= 18{,}000{,}000 / 3 = 6{,}000{,}000$. Raised $= 6{,}000{,}000 \times 35 = \$210{,}000{,}000$. Ex-rights price $= (3 \times 35 + 35)/4 = \$35.00$: the subscription price equals the market price, so the price is unchanged and each right is worth \$0.
+New shares $= 18{,}000{,}000 / 3 = 6{,}000{,}000$. Raised $= 6{,}000{,}000 \times 35 = \text{\$}210{,}000{,}000$. Ex-rights price $= (3 \times 35 + 35)/4 = \text{\$}35.00$: the subscription price equals the market price, so the price is unchanged and each right is worth \$0.
 
 </details>
 </div>
@@ -116,7 +122,7 @@ D) guarantees the issuing firm the offer price on all shares.
 
 <details class="solution"><summary>Show solution</summary>
 
-Total shares after D $= 200{,}000 + 600{,}000 + 400{,}000 + 800{,}000 = 2{,}000{,}000$. Series D ownership $= 800{,}000 / 2{,}000{,}000 = 40\%$. Post-money $= 2{,}000{,}000 \times 2.00 = \$4{,}000{,}000$. Pre-money $= 1{,}200{,}000 \times 2.00 = \$2{,}400{,}000$ (check: $2.4\text{M} + 800{,}000 \times 2 = 4\text{M}$ ✓). Jonas is down to $200{,}000 / 2{,}000{,}000 = 10\%$, but his 200,000 shares are now worth \$400,000.
+Total shares after D $= 200{,}000 + 600{,}000 + 400{,}000 + 800{,}000 = 2{,}000{,}000$. Series D ownership $= 800{,}000 / 2{,}000{,}000 = 40\%$. Post-money $= 2{,}000{,}000 \times 2.00 = \text{\$}4{,}000{,}000$. Pre-money $= 1{,}200{,}000 \times 2.00 = \text{\$}2{,}400{,}000$ (check: $2.4\text{M} + 800{,}000 \times 2 = 4\text{M}$ ✓). Jonas is down to $200{,}000 / 2{,}000{,}000 = 10\%$, but his 200,000 shares are now worth \$400,000.
 
 </details>
 </div>

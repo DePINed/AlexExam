@@ -99,7 +99,7 @@ If the **probability distribution of returns does not change over time** (the pa
 
 <details class="solution"><summary>Show solution</summary>
 
-The standard deviation is the square root of the variance, so it is in the **same units as the return** (percent); the variance is in percent squared, which has no intuitive meaning. Finance calls the standard deviation of returns the **volatility**. We divide by $T-1$ because the mean used in the deviations was itself estimated from the same $T$ observations; the sample deviations are slightly too small, and $T-1$ corrects the bias. The mock exam's Ford question says "calculated from this sample" and gives the $T$-divisor answer (5.00%) as a wrong option; the right answer is 5.77%.
+The standard deviation is the square root of the variance, so it is in the **same units as the return** (percent); the variance is in percent squared, which has no intuitive meaning. Finance calls the standard deviation of returns the **volatility**. We divide by $T-1$ because the mean used in the deviations was itself estimated from the same $T$ observations; the sample deviations are slightly too small, and $T-1$ corrects the bias. The mock exam's Ford question says "calculated from this sample" for exactly this reason: the right answer is 5.77% (divisor 3); the $T$-divisor result, 5.00%, is not even among the options, so if your number is missing from the list, check the divisor first.
 
 </details>
 </div>

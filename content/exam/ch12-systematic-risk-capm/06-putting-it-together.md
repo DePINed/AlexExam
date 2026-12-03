@@ -9,6 +9,18 @@ Because both the CAPM and the portfolio beta are linear, you can go either way:
 - **Route A:** CAPM for each stock (Eq. 12.6), then weighted average of the expected returns (Eq. 12.3).
 - **Route B:** weighted average of the betas (Eq. 12.7), then CAPM once for the portfolio (Eq. 12.6).
 
+Watch Route B happen below: slide the weight, read off the portfolio beta, and see the CAPM return it implies.
+
+<div data-diagram="portfolio-beta"></div>
+
+Because the portfolio beta is a straight weighted average and the CAPM is a straight line, the portfolio's expected return is also exactly the weighted average of the two stocks' CAPM returns; that is why Route A and Route B can never disagree.
+
+<div class="memo">
+
+**Two roads up the same hill.** Average the returns (Route A) or average the betas (Route B): because both the CAPM and the portfolio beta are straight-line (linear) formulas, the order does not matter and the answers must match to the last decimal. If they differ, one route has an arithmetic slip; this is a free self-check.
+
+</div>
+
 <div class="key">
 
 **Worked example (Example 12.8 from the slides).** Pfizer $\beta = 0.7$, Mastercard $\beta = 1.2$, $r_f = 3\%$, market risk premium 6%. Equally weighted portfolio.
@@ -37,6 +49,8 @@ Market risk premium $= 10\% - 4\% = 6\%$.
 
 </div>
 
+*Study tip: redo Example 12.8 by Route B only, then problem 32 by Route A only, without looking; if either answer is off, you can see which route you still get wrong.*
+
 ## 2. Solving the CAPM backwards
 
 The CAPM has four quantities: $E[R_i]$, $r_f$, $\beta_i$ and the market risk premium. Given any three, you can find the fourth by rearranging:
@@ -49,11 +63,19 @@ $$
 
 In words: a stock's risk premium divided by the market risk premium is its beta; a stock's risk premium divided by its beta is the market risk premium.
 
+<div class="memo">
+
+**Premium over premium is beta; premium over beta is the market premium.** First strip $r_f$ off the stock's return to get the stock's premium. Then: divide by the market premium to get $\beta$, or divide by $\beta$ to get the market premium. You never divide anything by a total return.
+
+</div>
+
 <div class="key">
 
-**Implied beta (textbook problem 33).** A share costs \$100 today and you expect it to be worth \$117 in one year with no dividend, so its expected return is $117/100 - 1 = 17\%$. [The textbook's version uses 18%.] With $r_f = 4.5\%$ and a market risk premium of 6%, what beta would make 17% the CAPM-consistent return?
+**Implied beta (textbook problem 33).** A share costs \$100 today. You expect it to pay a \$1 dividend and be worth \$117 in one year, so its expected return is $(117 + 1)/100 - 1 = 18\%$ (capital gain 17% plus dividend yield 1%). With $r_f = 4.5\%$ and a market risk premium of 6%, what beta would make 18% the CAPM-consistent return?
 
-$\beta = (17\% - 4.5\%) / 6\% = 12.5\% / 6\% = 2.0833 \approx 2.08$.
+$\beta = (18\% - 4.5\%) / 6\% = 13.5\% / 6\% = 2.25$.
+
+A beta of 2.25 is consistent with an 18% expected return. (Had there been no dividend, the return would be 17% and the implied beta $12.5\%/6\% = 2.08$.)
 
 </div>
 
@@ -75,19 +97,31 @@ $$
 \beta_{target} = x\,\beta_1 + (1 - x)\,\beta_2 \quad\Rightarrow\quad x = \frac{\beta_{target} - \beta_2}{\beta_1 - \beta_2}
 $$
 
+<div class="memo">
+
+**Target beta is a lever: distance to the far end over the whole length.** $x$ (the weight in stock 1) $=$ (target $-\ \beta_2$) ÷ ($\beta_1 - \beta_2$). Sanity check: a target *between* the two betas gives weights between 0 and 1, and the target closer to stock 1's beta gets the bigger weight on stock 1. Then verify by plugging back in.
+
+</div>
+
 <div class="key">
 
 **Worked example (problem 37 continued).** You want $\beta_P = 1.4$ using Bay Corp ($\beta = 1.2$) and City Inc ($\beta = 1.8$).
 
 $1.4 = 1.2x + 1.8(1 - x) = 1.8 - 0.6x \;\Rightarrow\; 0.6x = 0.4 \;\Rightarrow\; x = 2/3$.
 
-Put two thirds of your money in Bay Corp and one third in City Inc. Check: $\tfrac{2}{3}(1.2) + \tfrac{1}{3}(1.8) = 0.8 + 0.6 = 1.4$.
+Put two thirds of your money in Bay Corp and one third in City Inc. Check: $\tfrac{2}{3}(1.2) + \tfrac{1}{3}(1.8) = 0.8 + 0.6 = 1.4$. (Lever check: 1.4 is closer to 1.2 than to 1.8, so Bay Corp gets the bigger weight.)
 
 </div>
 
 ## 4. Expected (required) return versus realised return
 
 The CAPM gives the return investors *require* in advance. The *realised* return is what actually happened. Comparing the two tells you whether a stock (or a manager) beat the market's expectations for its level of risk.
+
+<div class="memo">
+
+**Required is before, realised is after.** Required (expected) return comes from the CAPM and is set by beta before the year starts; realised return comes from prices and dividends after the year ends: $(P_1 - P_0 + \text{Div})/P_0$. A question that gives you a beta *and* two prices wants both numbers and one sentence comparing them.
+
+</div>
 
 <div class="key">
 
@@ -116,8 +150,29 @@ Apple's managers delivered far more than the 12.9% investors required for its sy
 | $E[R]$, $r_f$ and one of $\beta$ / premium | The missing one | Rearranged CAPM |
 | An offered return and a beta | Buy or not | Compare with CAPM return (above/below SML) |
 
+*Study tip: cover the "Use" column and fill it in from the first two columns, out loud; repeat on two different days until every row is instant.*
+
 <div class="tip">
 
 **Exam habit.** Underline the *nouns* in the question (volatility, correlation, covariance, beta, market risk premium, expected return on the market) before touching the calculator. Each noun points to one row of the table above. Then write the formula from the sheet, substitute, compute, and end with one sentence of meaning.
 
+</div>
+
+<div class="recall">
+
+1. Name the two routes to a portfolio's expected return under the CAPM, and say why they must agree.
+2. $r_f = 4\%$, MRP $= 5\%$; a stock is expected to return 14%. What beta does the CAPM imply?
+3. A stock with $\beta = 1.5$ has an expected return of 13% when $r_f = 4\%$. What market risk premium is being used?
+4. You want $\beta_P = 1.0$ from a stock with $\beta = 0.5$ and one with $\beta = 1.5$. Weights?
+5. A stock went from \$50 to \$56 and paid \$1; its beta is 1.1, $r_f = 3\%$, MRP $= 6\%$. Realised versus required?
+
+<details class="solution"><summary>Show answers</summary>
+
+1. Route A: CAPM per stock, then weighted average of returns. Route B: weighted average of betas, then CAPM once. Both formulas are linear, so the order cannot change the result.
+2. $\beta = (14\% - 4\%)/5\% = 2.0$.
+3. $\text{MRP} = (13\% - 4\%)/1.5 = 6\%$.
+4. $x = (1.0 - 1.5)/(0.5 - 1.5) = 0.5$: half in each (check: $0.5 \times 0.5 + 0.5 \times 1.5 = 1.0$).
+5. Realised $= (56 - 50 + 1)/50 = 14\%$; required $= 3\% + 1.1 \times 6\% = 9.6\%$; it beat its CAPM requirement by 4.4 points.
+
+</details>
 </div>

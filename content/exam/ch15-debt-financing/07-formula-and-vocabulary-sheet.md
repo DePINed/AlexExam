@@ -2,35 +2,43 @@
 
 ## Formulas (as written on the official exam formula sheet)
 
-| Formula | Symbols |
-|---|---|
-| $\mathrm{CPN} = \dfrac{\text{Coupon rate} \times \text{Face value}}{\text{number of payments per year}}$ | CPN = coupon payment per period |
-| $\text{Bond value} = \mathrm{CPN} \times \dfrac{1}{y}\left[1 - \dfrac{1}{(1+y)^N}\right] + \dfrac{FV}{(1+y)^N}$ | $y$ = yield to maturity **per period**; $N$ = number of **periods**; FV = face value |
-| $P = \dfrac{\text{Face value}}{(1+r)^n}$ ("YTM zero coupon bond") | Price a zero; rearrange to $r = (FV/P)^{1/n} - 1$ to find its yield |
-| Annuity: $PV = C\left[\dfrac{1 - \frac{1}{(1+r)^T}}{r}\right]$ | The coupon part of the bond formula |
+| Formula | Symbols | How to remember it |
+|---|---|---|
+| $\mathrm{CPN} = \dfrac{\text{Coupon rate} \times \text{Face value}}{\text{number of payments per year}}$ | CPN = coupon payment per period | "Rate times face, shared out over the year": the rate is always annual, so divide by the number of payments |
+| $\text{Bond value} = \mathrm{CPN} \times \dfrac{1}{y}\left[1 - \dfrac{1}{(1+y)^N}\right] + \dfrac{FV}{(1+y)^N}$ | $y$ = yield to maturity **per period**; $N$ = number of **periods**; FV = face value | "Annuity of coupons plus a lump at the end"; see-saw: yield up, price down; coupon under yield, discount |
+| $P = \dfrac{\text{Face value}}{(1+r)^n}$ ("YTM zero coupon bond") | Price a zero; rearrange to $r = (FV/P)^{1/n} - 1$ to find its yield | "A zero has no annuity": only the lump survives; flip it (face over price, n-th root, minus 1) for the yield |
+| Annuity: $PV = C\left[\dfrac{1 - \frac{1}{(1+r)^T}}{r}\right]$ | The coupon part of the bond formula | Same bracket as the bond formula with $C = \mathrm{CPN}$, $r = y$, $T = N$ |
 
 ## Formulas not on the sheet but needed for this chapter
 
-| Formula | Use |
-|---|---|
-| Semiannual conversion: $\mathrm{CPN} = \frac{\text{rate} \times FV}{2}$, $y = \frac{\text{YTM}}{2}$, $N = 2 \times \text{years}$ | Before any semiannual bond price |
-| $\text{Net proceeds} = \text{Gross} \times (1 - \text{fee\%})$ | Loan closing fees, bond underwriting fees |
-| $\text{True rate} = \dfrac{\text{Interest on gross loan}}{\text{Net proceeds}}$ | Comparing loans with different fees |
-| $\text{Interest tax shield} = \text{Interest} \times \text{Tax rate}$ | Tax advantage of debt |
-| One-period YTC: $\text{YTC} = \dfrac{\mathrm{CPN} + \text{Call price}}{\text{Price}} - 1$ | Bond callable at the next coupon date |
-| $\text{Conversion price} = \dfrac{\text{Face value}}{\text{Conversion ratio}}$ | Convertible bonds |
-| $\text{Conversion value} = \text{Conversion ratio} \times \text{Share price}$ | Convert if this exceeds the bond's value (or the call price) |
-| TIPS: adjusted principal $= FV \times \dfrac{\text{CPI}_{\text{now}}}{\text{CPI}_{\text{issue}}}$; coupon $= \frac{\text{rate}}{2} \times$ adjusted principal | Final repayment never below original FV |
+| Formula | Use | How to remember it |
+|---|---|---|
+| Semiannual conversion: $\mathrm{CPN} = \frac{\text{rate} \times FV}{2}$, $y = \frac{\text{YTM}}{2}$, $N = 2 \times \text{years}$ | Before any semiannual bond price | "Halve, Halve, Double": all three or none |
+| $\text{Net proceeds} = \text{Gross} \times (1 - \text{fee\%})$ | Loan closing fees, bond underwriting fees | "Fees eat the face"; the coupon rate is a distractor |
+| $\text{True rate} = \dfrac{\text{Interest on gross loan}}{\text{Net proceeds}}$ | Comparing loans with different fees | "Interest on the gross, divided by what you actually got": always above the quoted rate |
+| $\text{Interest tax shield} = \text{Interest} \times \text{Tax rate}$ | Tax advantage of debt | "The taxman pays his share of your interest"; EBIT is scenery |
+| One-period YTC: $\text{YTC} = \dfrac{\mathrm{CPN} + \text{Call price}}{\text{Price}} - 1$ | Bond callable at the next coupon date | "What you get back over what you paid, minus 1"; premium bond → YTC is the worst |
+| $\text{Conversion price} = \dfrac{\text{Face value}}{\text{Conversion ratio}}$ | Convertible bonds | "Price = Face ÷ Ratio" |
+| $\text{Conversion value} = \text{Conversion ratio} \times \text{Share price}$ | Convert if this exceeds the bond's value (or the call price) | "Value = Ratio × share price"; convert when the share price is above the conversion price |
+| TIPS: adjusted principal $= FV \times \dfrac{\text{CPI}_{\text{now}}}{\text{CPI}_{\text{issue}}}$; coupon $= \frac{\text{rate}}{2} \times$ adjusted principal | Final repayment never below original FV | "Rate fixed, base floats, floor is face" |
 
 ## Quick rules
 
 - Coupon rate = YTM → par; coupon > YTM → premium; coupon < YTM → discount.
 - Price and yield move in opposite directions.
 - Premium bond → YTC < YTM (call likely). Discount bond → YTC > YTM (call unlikely). Yield to worst = the lower one.
-- Callable bond: lower price, higher yield than non-callable. Convertible bond: higher price, lower yield than non-convertible.
+- Callable bond: lower price, higher yield than non-callable. Convertible or puttable bond: higher price, lower yield than a straight bond. Ask who holds the option.
 - Lower seniority → higher yield. Secured → lower yield than unsecured.
 
+<div class="memo">
+
+**The hooks in one breath.** Naked notes and debentures, married mortgage and asset-backed bonds; senior gets served first; Lump, Line, Lots, Limited for private debt; Bills before Notes before Bonds; Yankee, Samurai, Bulldog; covenants are handcuffs for a cheaper loan; Callable = Company's choice, Convertible = Creditor's choice, Puttable = pushed back; a LYON has four claws; pay it down before it sinks you; yield up, price down.
+
+</div>
+
 ## Vocabulary
+
+*Study tip: cover the right-hand column, define each term aloud in one sentence, then uncover. Mark the ones you missed and come back to them tomorrow.*
 
 | Term | One-line definition |
 |---|---|
@@ -64,9 +72,10 @@
 | **Revolving line of credit** | Commitment to lend up to a limit; draw, repay, redraw |
 | **Private placement** | Bond sold directly to a few institutional investors without public registration |
 | **Sovereign debt** | Bonds of national governments; benchmark risk-free rate |
-| **T-bills / T-notes / T-bonds** | Treasury securities: under 1 year zero-coupon / 2–10 years / 20–30 years, both coupon-bearing semiannually |
+| **T-bills / T-notes / T-bonds** | Treasury securities: under 1 year zero-coupon / 2–10 years / 20–30 years, both coupon-bearing semiannually (book: 1–10 / over 10) |
 | **TIPS** | Treasury bonds whose principal and coupons adjust with the CPI; principal floored at face value |
-| **Municipal bond** | Issued by local governments; interest exempt from federal tax |
+| **STRIPS** | Zero-coupon bonds created by selling each coupon and the principal of a Treasury separately |
+| **Municipal bond** | Issued by local governments; interest exempt from federal tax; revenue bonds (project revenues) vs general obligation bonds (taxing power) |
 | **Agency securities** | Issued by government agencies / GSEs, mostly mortgage-backed; prepayment risk |
 | **Securitisation** | Pooling loans or receivables and issuing securities backed by their cash flows via an SPV |
 | **ABS / MBS / CDO** | Asset-backed / mortgage-backed securities / collateralised debt obligations (tranched pools of debt) |
@@ -74,6 +83,7 @@
 | **Covenant** | Indenture restriction protecting bondholders; negative (may not) or positive (must) |
 | **Callable bond** | Issuer may repurchase at the call price on/after the call date |
 | **Call price / call date / call protection** | Price paid on call / first date allowed / years before that date |
+| **Puttable bond** | Holder may sell the bond back to the issuer at a set price; higher price, lower yield than a straight bond |
 | **Yield to call (YTC)** | Yield if the bond is called at the first call date |
 | **Yield to worst** | The lower of YTC and YTM |
 | **Sinking fund** | Issuer retires part of the issue each period via open-market purchases or par calls by lottery |
@@ -82,7 +92,21 @@
 | **Conversion ratio / price / value** | Shares per bond / face ÷ ratio / ratio × share price |
 | **Straight bond value** | Value of the convertible without the conversion option (its floor) |
 | **Forced conversion** | Calling a convertible when conversion value exceeds the call price, so holders convert |
+| **LYON** | Liquid yield option note: zero-coupon, callable, puttable and convertible |
 | **Warrant** | Company-issued call option to buy new shares at a set price |
 | **Interest tax shield** | Tax saved because interest is deductible: Interest × tax rate |
 | **Financial distress costs** | Direct (legal, fire sales), indirect (lost customers, staff), agency, covenant restrictions |
 | **Investment grade / high yield** | BBB− and above / BB+ and below ("junk") |
+
+## Ten things to be able to say from memory
+
+1. The chief advantage of debt is that it does not dilute the owners; the second is the interest tax shield (Interest × tax rate); the cost is financial distress.
+2. Notes and debentures are unsecured; mortgage bonds are secured by real property; asset-backed bonds by any other specific asset.
+3. Lower seniority means higher risk in default, so a higher yield; tranches rank Class A (safest, lowest rate) to Class D.
+4. A foreign bond is a foreign issuer in a local market in the local currency (Yankee, Samurai, Bulldog); a Eurobond is denominated in a currency other than that of the market where it is sold; a global bond is sold in several markets at once.
+5. Private debt (term loan, revolving line, syndicated loan, private placement) avoids registration costs but is illiquid; a private placement is still a bond.
+6. T-bills (under 1 year, zero coupon), T-notes, T-bonds, TIPS (principal moves with the CPI, floored at face at maturity); municipal interest is tax-exempt.
+7. Bond price = PV of the coupon annuity + PV of the face value; coupon under yield means discount, over means premium, equal means par; yield up, price down.
+8. Net proceeds = gross × (1 − fee); the true rate of a loan with fees is interest on the gross divided by the net received.
+9. Covenants lower the bondholders' risk and so the yield, which is why issuers accept them; a callable bond sells for less and yields more because the issuer holds the option; a convertible or puttable bond sells for more and yields less because the holder holds the option.
+10. Conversion price = face ÷ ratio, conversion value = ratio × share price; a premium callable bond has YTC < YTM and its yield to worst is the YTC; a sinking fund raises the company's yearly outflows and shrinks the final one.

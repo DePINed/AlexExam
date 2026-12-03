@@ -20,9 +20,17 @@ $$
 
 Everything is divided by the **starting** price $P_t$. That is the most common slip in the exam.
 
+Look at the bar below and find the two pieces it is made of.
+
 <div data-diagram="return-decomposition"></div>
 
-*The total return is one bar made of two pieces: the dividend yield and the capital gain yield. The second piece can be negative.*
+*The total return is one bar made of two pieces: the dividend yield and the capital gain yield. The second piece can be negative, and then the dividend has to carry the total.*
+
+<div class="memo">
+
+**Total return = "what it PAYS plus what it GAINS".** Dividend yield + capital gain rate. Both pieces sit on the same bottom: the price you paid at the start. If you catch yourself dividing by the selling price, stop and restart.
+
+</div>
 
 <div class="key">
 
@@ -52,6 +60,8 @@ Now suppose the price had fallen to \$45 instead. Capital gain yield $= (45 - 50
 
 </div>
 
+*Study tip: redo the Microsoft example now with the numbers covered. If your split does not add back to 8.51%, you divided by the wrong price.*
+
 ## Working backwards: what price do I need?
 
 The same formula can be solved for a price. Two patterns appear in the module-guide problems.
@@ -76,6 +86,12 @@ The logic is the same as a one-year present value: you discount what you will re
 
 </div>
 
+<div class="memo">
+
+**"Grow the start, drop the dividend" / "Discount what you will get".** Sale price needed: $P_1 = P_0(1+R) - Div_1$ (grow what you paid by the return, then the dividend has already delivered part of it). Price to pay today: $P_0 = (Div_1 + P_1)/(1+R)$ (everything you will receive, discounted once). Both are Eq. 11.1 rearranged, so you never need to memorise them separately.
+
+</div>
+
 ## Several periods: compound, do not add
 
 If you hold a stock for a year and it pays quarterly dividends, compute each quarter's return with Eq. 11.1 (using the price at the start of *that* quarter as the denominator), then **compound**:
@@ -85,6 +101,12 @@ $$
 $$
 
 Compounding is right because a dividend received in March is reinvested and earns the later returns too. Adding the four quarterly returns is only an approximation.
+
+<div class="memo">
+
+**"Multiply the (1 + R)s, then take the 1 back."** Several periods in a row: turn each return into a growth factor $1 + R$, multiply the factors, subtract 1. Adding returns is the trap; it ignores that earlier gains (and reinvested dividends) earn the later returns.
+
+</div>
 
 <div class="key">
 
@@ -129,6 +151,12 @@ Check by values: $2{,}300 + 1{,}450 = 3{,}750$; $3750/3500 - 1 = 7.14\%$ ✓
 
 </div>
 
+<div class="memo">
+
+**"Value it before, value it after."** For a portfolio, the fastest exam route is total ending value ÷ total starting value − 1. The weighted average of returns (weights = starting value of each holding ÷ total) must give the same number; use it as the check. The mock's HOG/YHOO question is exactly this: \$9,600 / \$9,750 − 1 = −1.54%.
+
+</div>
+
 <div class="warn">
 
 **Common mistakes.**
@@ -142,4 +170,25 @@ Check by values: $2{,}300 + 1{,}450 = 3{,}750$; $3750/3500 - 1 = 7.14\%$ ✓
 
 **Exam habit.** Write the formula first, then substitute with the numbers in the same order: dividend, end price, minus start price, all over start price. Then split into the two yields and check that they add back to the total. Showing the split earns marks even when the question only asks for the total.
 
+</div>
+
+<div class="recall">
+
+Answer on paper, from memory, before opening the answers.
+
+1. Write the realized-return formula and name its two pieces.
+2. You bought at €20, received a €0.50 dividend and sold at €22. Total return, dividend yield, capital gain yield?
+3. Half-year returns of +10% and −5%: what is the return for the whole year?
+4. A share costs €50 today and will pay a €1 dividend in a year. What price after the dividend gives you 8%?
+5. The trap: what goes in the denominator, and what is the second most common slip?
+
+<details class="solution"><summary>Show answers</summary>
+
+1. $R_{t+1} = (Div_{t+1} + P_{t+1} - P_t)/P_t$ = dividend yield $Div_{t+1}/P_t$ + capital gain yield $(P_{t+1} - P_t)/P_t$.
+2. $(0.50 + 22 - 20)/20 = 2.50/20 = 12.5\%$; dividend yield $0.50/20 = 2.5\%$; capital gain yield $2/20 = 10\%$.
+3. $(1.10)(0.95) - 1 = 1.045 - 1 = 4.5\%$ (not 5%: compound, do not add).
+4. $P_1 = 50 \times 1.08 - 1 = 54 - 1 = €53$.
+5. The **starting** price. The second slip is forgetting the dividend when the question mentions it in passing (DVY: 12.51%, not 11.86%).
+
+</details>
 </div>

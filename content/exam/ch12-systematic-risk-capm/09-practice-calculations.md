@@ -2,13 +2,38 @@
 
 Twelve problems modelled on the module-guide set (Chapter 12 problems 1–11, 15, 20, 21, 24, 25) and the mock exam, ordered easy to hard. Numbers have been changed from the book. Work each one fully on paper (Plan → Execute → Evaluate) before opening the solution. Intermediate results are shown to 4 decimals, final answers to 2 decimals.
 
+## Which formula? Read the question's clue words
+
+Every calculation in this chapter announces itself in its wording. Find the clue, name the formula, write the first line. Each solution below starts its Plan with the clue that identified the formula; do the same on paper.
+
+| Clue words in the question | Formula to reach for | First line to write on paper |
+|---|---|---|
+| "… shares at €… per share … what are the **weights**" | Portfolio weight, Eq. 12.1 | $\text{value}_i = \text{shares} \times \text{price}$; total $= \dots$; $w_i = \text{value}_i/\text{total}$ |
+| "x% in A (expected return …), y% in B … **expected return of the portfolio**" | Expected return of a portfolio, Eq. 12.3 | $E[R_P] = w_1 E[R_1] + w_2 E[R_2] + \dots$ |
+| "€… in X, 20% in Y, **the rest / the remainder** in Z" | Weights sum to 1, then Eq. 12.3 | $w_Z = 1 - w_X - w_Y$ |
+| "prices **rise to / fall to** … **return on your portfolio**, **new weights**" | Portfolio return, Eq. 12.2 or new ÷ old − 1 | Old value $= \dots$; New value $= \dots$; $R_P = \text{new}/\text{old} - 1$ |
+| "the **last five years of returns** for two stocks … volatility" | Chapter 11 mean and sample variance first ($\div (T-1)$) | $\overline{R} = \sum R_t / T$; $\mathrm{Var} = \sum (R_t - \overline{R})^2/(T-1)$ |
+| "volatility … volatility … **correlation** (or **covariance**) … **volatility / standard deviation of the portfolio**" | Two-stock variance, Eq. 12.4, then square root | $\mathrm{Var}(R_P) = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\rho\sigma_1\sigma_2$ |
+| "correlation is **+1 / 0 / −1**" | Eq. 12.4 special cases | $\rho = +1$: $\mathrm{SD} = w_1\sigma_1 + w_2\sigma_2$; $\rho = 0$: no cross term; $\rho = -1$: $\lvert w_1\sigma_1 - w_2\sigma_2 \rvert$ |
+| "price and **shares outstanding** of each firm … **market portfolio / value-weighted** … how much in each" | Market cap and value weights | $\text{cap}_i = \text{shares} \times \text{price}$; $w_i = \text{cap}_i / \sum \text{cap}$; amount $= w_i \times$ money |
+| "the **market falls/rises by y%** … stock with **beta** …" | Beta as a multiplier | stock move $= \beta \times y\%$ |
+| "**covariance with the market** … **market variance / volatility**" | Beta from covariance | $\beta = \mathrm{Cov}(R_i,R_{Mkt})/\mathrm{Var}(R_{Mkt})$, with $\mathrm{Var} = \mathrm{SD}^2$ |
+| "volatility of the stock, volatility of the market, **correlation with the market**" | Beta from correlation | $\beta = \sigma_i \,\mathrm{Corr}(R_i,R_{Mkt}) / \sigma_{Mkt}$ |
+| "**expected excess return** on the market … excess return on the stock" | CAPM in excess-return form | $E[R_i] - r_f = \beta \times (E[R_{Mkt}] - r_f)$ |
+| "**risk-free rate** …, **beta** …, **market risk premium** (or **expected return on the market**) … expected return / **cost of equity**" | CAPM, Eq. 12.6 | $\text{MRP} = E[R_{Mkt}] - r_f$ (if a market *return* is given); $E[R] = r_f + \beta \times \text{MRP}$ |
+| "expected to return X% … **what beta is consistent**" / "**what market risk premium** is being used" | CAPM rearranged | $\beta = (E[R] - r_f)/\text{MRP}$ or $\text{MRP} = (E[R] - r_f)/\beta$ |
+| "weights … **betas** … portfolio beta / portfolio expected return" | Portfolio beta, Eq. 12.7, then Eq. 12.6 | $\beta_P = w_1\beta_1 + w_2\beta_2 + \dots$ |
+| "what **weights give a beta of exactly** …" | Target-beta lever | $x\,\beta_1 + (1-x)\,\beta_2 = \beta_{target}$ |
+| "will return X% … **should you buy / fairly priced / above or below the SML**" | CAPM required return, then compare | required $= r_f + \beta \times \text{MRP}$; offered vs required |
+| "price went from … to … ; beta … **realised** vs **required** return" | Realised return and CAPM side by side | realised $= (P_1 - P_0 + \text{Div})/P_0$; required $= r_f + \beta \times \text{MRP}$ |
+
 <div class="question">
 
 **Question 1 (weights).** You buy 150 shares of Tidepool Co at €32 per share and 300 shares of Madfish Inc at €12 per share. What are the portfolio weights?
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Weight = value of holding ÷ total value (Eq. 12.1). Value = shares × price.
+**Plan.** The question gives share counts and prices and asks for *weights*, so this is the portfolio-weight formula (Eq. 12.1): weight = value of holding ÷ total value, with value = shares × price.
 
 **Execute.**
 Tidepool: $150 \times 32 = €4{,}800$. Madfish: $300 \times 12 = €3{,}600$. Total: $€8{,}400$.
@@ -26,7 +51,7 @@ $w_{Madfish} = 3{,}600/8{,}400 = 0.4286 = 42.86\%$. Check: $0.5714 + 0.4286 = 1$
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Eq. 12.3: weighted average of expected returns.
+**Plan.** The question gives weights and expected returns and asks for the portfolio's *expected return*, so this is Eq. 12.3: the weighted average of the expected returns.
 
 **Execute.** $E[R_P] = 0.65 \times 14\% + 0.35 \times 9\% = 9.10\% + 3.15\% = 12.25\%$.
 
@@ -41,7 +66,7 @@ $w_{Madfish} = 3{,}600/8{,}400 = 0.4286 = 42.86\%$. Check: $0.5714 + 0.4286 = 1$
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** First build the weights from values, then apply Eq. 12.3.
+**Plan.** Shares, prices and expected returns, asking for the portfolio's expected return: first build the weights from values (Eq. 12.1), then apply Eq. 12.3.
 
 **Execute.**
 Stock fund: $250 \times 140 = \$35{,}000$. Bond fund: $150 \times 90 = \$13{,}500$. Total: $\$48{,}500$.
@@ -60,7 +85,7 @@ $E[R_P] = 0.7216 \times 12\% + 0.2784 \times 7\% = 8.6598\% + 1.9485\% = 10.6082
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Shares = (weight × money) ÷ price. New value = shares × new price. Return = new/old − 1, and separately $\sum w_i R_i$. New weights = new value$_i$ ÷ new total.
+**Plan.** Prices before and after, and the words "return" and "new weights": this is the portfolio-return question (Eq. 12.2, or new ÷ old − 1). Shares = (weight × money) ÷ price. New value = shares × new price. Return = new/old − 1, and separately $\sum w_i R_i$. New weights = new value$_i$ ÷ new total.
 
 **Execute.**
 (a) A: $0.50 \times 50{,}000 / 25 = 1{,}000$ shares. B: $0.30 \times 50{,}000 / 60 = 250$ shares. C: $0.20 \times 50{,}000 / 8 = 1{,}250$ shares.
@@ -84,7 +109,7 @@ $R_P = 0.5 \times 20\% + 0.3 \times (-10\%) + 0.2 \times 25\% = 10\% - 3\% + 5\%
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Convert every holding into a weight; use "weights sum to 1" for the last one; then Eq. 12.3.
+**Plan.** Holdings given as a mix of a percentage, a euro amount and "the remainder", and the question asks for the expected return: convert every holding into a weight, use "weights sum to 1" for the last one, then Eq. 12.3.
 
 **Execute.**
 $w_X = 0.20$. $w_Y = 10{,}000/20{,}000 = 0.50$. $w_Z = 1 - 0.20 - 0.50 = 0.30$.
@@ -112,7 +137,7 @@ $E[R_P] = 0.20 \times 12\% + 0.50 \times 15\% + 0.30 \times 20\% = 2.4\% + 7.5\%
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Chapter 11 tools for (a): mean, then variance $= \frac{1}{T-1}\sum (R_t - \overline{R})^2$, then square root. For (b): Eq. 12.3 for the return, Eq. 12.4 and the square root for the volatility.
+**Plan.** A table of past annual returns means Chapter 11 tools first for (a): mean, then sample variance $= \frac{1}{T-1}\sum (R_t - \overline{R})^2$, then square root. In (b), "correlation" together with "volatility of a portfolio" points to Eq. 12.4 and the square root; the expected return is Eq. 12.3.
 
 **Execute.**
 (a) Stock A: $\overline{R}_A = (8 - 4 + 15 + 3 + 10)/5 = 32/5 = 6.4\%$.
@@ -140,7 +165,7 @@ $\mathrm{SD}(R_P) = \sqrt{0.004631} = 0.0681 = 6.81\%$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Eq. 12.4 then square root.
+**Plan.** Two volatilities, two weights and a correlation, asking for the volatility of the portfolio: Eq. 12.4 then square root.
 
 **Execute.**
 Term 1: $(0.40)^2 (0.28)^2 = 0.16 \times 0.0784 = 0.012544$.
@@ -160,7 +185,7 @@ $\mathrm{SD}(R_P) = \sqrt{0.038838} = 0.1971 = 19.71\%$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** With equal weights and equal volatilities, terms 1 and 2 are each $(0.5)^2(0.4)^2 = 0.04$, total $0.08$. Term 3 is $2(0.5)(0.5)\rho(0.4)(0.4) = 0.08\rho$. So $\mathrm{Var}(R_P) = 0.08 + 0.08\rho = 0.08(1 + \rho)$.
+**Plan.** The same inputs with the correlation varied means Eq. 12.4 with only the cross term changing. With equal weights and equal volatilities, terms 1 and 2 are each $(0.5)^2(0.4)^2 = 0.04$, total $0.08$. Term 3 is $2(0.5)(0.5)\rho(0.4)(0.4) = 0.08\rho$. So $\mathrm{Var}(R_P) = 0.08 + 0.08\rho = 0.08(1 + \rho)$.
 
 **Execute.**
 
@@ -192,7 +217,7 @@ $\mathrm{SD}(R_P) = \sqrt{0.038838} = 0.1971 = 19.71\%$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Market cap = price × shares. Weight = cap ÷ total cap. Amount = weight × €200,000.
+**Plan.** Prices and shares *outstanding* for every firm in a market, with the words "market portfolio" and "value-weighted": market cap = price × shares. Weight = cap ÷ total cap. Amount = weight × €200,000.
 
 **Execute.**
 (a) Caps (€ millions): A $25 \times 40 = 1{,}000$; B $8 \times 150 = 1{,}200$; C $120 \times 5 = 600$; D $40 \times 30 = 1{,}200$. Total $= €4{,}000$ million.
@@ -215,7 +240,7 @@ Weights: A $1{,}000/4{,}000 = 25\%$; B $1{,}200/4{,}000 = 30\%$; C $600/4{,}000 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** (a) stock move $= \beta \times$ market move. (b) $\beta = \mathrm{Cov}/\mathrm{Var}_{Mkt}$, with $\mathrm{Var}_{Mkt} = \mathrm{SD}_{Mkt}^2$. (c) $\beta = \sigma_i \mathrm{Corr}/\sigma_{Mkt}$. (d) excess return $= \beta \times$ market excess return.
+**Plan.** Every part is about beta; the clue decides which form. (a) "market falls by 3%" with a beta: stock move $= \beta \times$ market move. (b) "covariance with the market" and "market volatility": $\beta = \mathrm{Cov}/\mathrm{Var}_{Mkt}$, with $\mathrm{Var}_{Mkt} = \mathrm{SD}_{Mkt}^2$. (c) "volatility, market volatility, correlation with the market": $\beta = \sigma_i \mathrm{Corr}/\sigma_{Mkt}$. (d) "expected excess return on the market": excess return $= \beta \times$ market excess return.
 
 **Execute.**
 (a) $1.4 \times (-3\%) = -4.20\%$; $\quad 0.5 \times (-3\%) = -1.50\%$.
@@ -238,7 +263,7 @@ Weights: A $1{,}000/4{,}000 = 25\%$; B $1{,}200/4{,}000 = 30\%$; C $600/4{,}000 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** (a) $E[R_{Mkt}] - r_f$. (b) Eq. 12.6. (c) $\beta = (E[R] - r_f)/\text{MRP}$. (d) $\text{MRP} = (E[R] - r_f)/\beta$.
+**Plan.** A risk-free rate, an expected *market return* and betas: CAPM territory, premium first. (a) "market risk premium" $= E[R_{Mkt}] - r_f$. (b) "cost of equity" is Eq. 12.6. (c) "what beta is consistent" is the CAPM solved for beta: $\beta = (E[R] - r_f)/\text{MRP}$. (d) "what market risk premium" is the CAPM solved for the premium: $\text{MRP} = (E[R] - r_f)/\beta$.
 
 **Execute.**
 (a) $9.5\% - 3.5\% = 6\%$.
@@ -261,7 +286,7 @@ Weights: A $1{,}000/4{,}000 = 25\%$; B $1{,}200/4{,}000 = 30\%$; C $600/4{,}000 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** (a) Eq. 12.6 three times. (b) Eq. 12.3. (c) Eq. 12.7 then Eq. 12.6. (d) solve $x\,\beta_L + (1-x)\,\beta_H = 1$.
+**Plan.** Weights and betas with a risk-free rate and a market risk premium: a portfolio inside the CAPM. (a) Eq. 12.6 three times. (b) Eq. 12.3. (c) Eq. 12.7 then Eq. 12.6. (d) "weights that give a beta of exactly 1.0" is the target-beta lever: solve $x\,\beta_L + (1-x)\,\beta_H = 1$.
 
 **Execute.**
 (a) $E[R_L] = 2\% + 0.6 \times 5.5\% = 2\% + 3.3\% = 5.30\%$.

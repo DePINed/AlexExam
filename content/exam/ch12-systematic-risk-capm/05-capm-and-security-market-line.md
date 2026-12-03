@@ -26,6 +26,18 @@ $$
 E[R_i] = r_f + \beta_i \times \underbrace{\left(E[R_{Mkt}] - r_f\right)}_{\text{market risk premium}} \qquad (12.6)
 $$
 
+<div class="memo">
+
+**Base + Beta × Bonus.** $E[R] = r_f + \beta \times (E[R_{Mkt}] - r_f)$: the risk-free *base*, plus the stock's *beta*, times the market's *bonus* for risk (the market risk premium). **Premium, not return:** subtract $r_f$ before multiplying. If the question gives the market *return*, the bonus is the premium, never the whole return.
+
+</div>
+
+Build the formula piece by piece below: set the base, the bonus and the beta, and watch the bar for the expected return grow or shrink.
+
+<div data-diagram="capm-builder"></div>
+
+The grey base never changes with beta; only the second block does, and it is beta × premium, so a stock with $\beta = 2$ gets twice the market's bonus on top of the same base.
+
 The part $\beta_i \times (E[R_{Mkt}] - r_f)$ is the **risk premium for security $i$**: its systematic risk times the price of systematic risk. The formula sheet writes the same thing as $R_E = R_f + \beta_E \times (R_m - R_f)$ under "Cost of equity (CAPM)", and in words: *Expected return for investment $i$ = risk-free rate + $\beta_i$ × risk premium per unit of systematic risk.*
 
 What the CAPM claims (Critical Thinking question 5): **systematic risk drives expected returns**. Nothing else about the stock, not its total volatility, not its firm-specific risk, enters the formula.
@@ -35,6 +47,12 @@ Three sanity checks built into the formula:
 - $\beta = 0 \Rightarrow E[R] = r_f$. No systematic risk, no premium (the risk-free asset).
 - $\beta = 1 \Rightarrow E[R] = E[R_{Mkt}]$. Average systematic risk earns the market return.
 - $\beta < 0 \Rightarrow E[R] < r_f$. A negative-beta stock has a *negative* risk premium: it pays off when the market falls, so it acts as recession insurance and investors accept a return below the risk-free rate to hold it (textbook problem 29).
+
+<div class="memo">
+
+**Zero earns the base, one earns the market, minus earns less than the base.** Use the three checks to catch arithmetic slips: a $\beta = 1$ stock must come out at exactly $E[R_{Mkt}]$; a $\beta$ between 0 and 1 must land between $r_f$ and $E[R_{Mkt}]$; a $\beta > 1$ above the market. If your answer breaks one of these, recompute.
+
+</div>
 
 <div class="key">
 
@@ -58,9 +76,17 @@ Step 2: $E[R] = 4\% + 0.73 \times 6\% = 4\% + 4.38\% = 8.38\%$.
 
 </div>
 
+*Study tip: redo both examples with the page covered, and before each one say aloud which of the three inputs is the "bonus" and whether it still needs $r_f$ subtracted.*
+
 ## 3. The CAPM as the cost of equity capital
 
 Turn the sentence around. If investors *expect* (demand) 8.38% from PepsiCo's shares, then PepsiCo must earn at least 8.38% on equity-financed investments to satisfy them. The CAPM expected return is therefore the firm's **cost of equity capital**, and for a project it is the **cost of capital** to use as the discount rate (the $r$ in NPV), *provided the project has the same risk (beta) as the firm*.
+
+<div class="memo">
+
+**What investors demand is what the firm must deliver.** The CAPM expected return is the cost of equity capital. Same number, two names: to the investor it is the return required for the stock's beta; to the firm it is the hurdle rate for equity-financed projects of that risk.
+
+</div>
 
 Two rules:
 
@@ -87,13 +113,29 @@ Plot the CAPM on a graph with beta on the horizontal axis and expected return on
 
 This line is the **security market line (SML)**. It describes the relation between systematic risk and expected return (Critical Thinking question 6). According to the CAPM, **every** security and every portfolio should plot on it, because the only thing that differs between them, as far as expected return is concerned, is beta.
 
+<div class="memo">
+
+**Beta on the floor, return up the wall.** The SML has $\beta$ on the x-axis, $E[R]$ on the y-axis, intercept $r_f$, slope = market risk premium, and passes through $(1, E[R_{Mkt}])$. Above the line = underpriced (buy, positive alpha); below = overpriced.
+
+</div>
+
+Look at the line below, then move the risk-free rate and the market risk premium separately: one lifts the whole line, the other tilts it.
+
 <div data-diagram="sml"></div>
 
-*The security market line: expected return against beta. The line starts at the risk-free rate and rises with slope equal to the market risk premium; the market sits at $\beta = 1$. Slide the beta to read the CAPM return for any stock.*
+Raising $r_f$ shifts the intercept (every stock's return rises by the same amount); raising the premium steepens the slope (high-beta stocks gain most); the market always sits at $\beta = 1$.
+
+*Study tip: draw the SML freehand from memory, labelling the intercept, the slope, the point $(1, E[R_{Mkt}])$, one dot above the line and one below; repeat until it takes under a minute.*
 
 ### Using the SML to judge an investment
 
 If a stock's *expected* return (from your own forecast, an analyst's target, or a price projection) is **above** the SML, it offers more than its systematic risk requires: it is underpriced, a buy. If it is **below** the line, it does not compensate you for its risk: do not buy (you can get the same return with less risk elsewhere on the line).
+
+Click each stock in the picture below to see the gap between what it offers and what the line says it should offer.
+
+<div data-diagram="alpha-on-sml"></div>
+
+That gap is the stock's alpha: positive above the line (underpriced, buy), negative below it (overpriced, avoid); if the CAPM held exactly, every stock would sit on the line and every alpha would be zero.
 
 <div class="key">
 
@@ -109,4 +151,23 @@ The stock offers only 11% $<$ 12.2%: it plots **below** the SML. Do not buy; it 
 
 **Exam habit.** For every CAPM question write the three inputs on one line, $r_f = \ldots,\; \beta = \ldots,\; \text{MRP} = \ldots$, converting a market return into a premium first. Then one line of arithmetic, then the answer in percent to two decimals. If the question is "should you invest / is the stock fairly priced", end with the comparison sentence: "offered X% vs required Y%, so above/below the SML, so buy/do not buy".
 
+</div>
+
+<div class="recall">
+
+1. Write the CAPM from memory and say it in the "Base + Beta × Bonus" words.
+2. $r_f = 3\%$, expected market return 9%, $\beta = 1.5$. Expected return? (Watch the trap.)
+3. What does the CAPM say determines a stock's expected return, and what does it say does *not*?
+4. Describe the SML: axes, intercept, slope, one point it always passes through.
+5. A stock with $\beta = 0.8$ is offered at 8%; $r_f = 4\%$, MRP $= 6\%$. Above or below the line, and what do you do?
+
+<details class="solution"><summary>Show answers</summary>
+
+1. $E[R_i] = r_f + \beta_i (E[R_{Mkt}] - r_f)$: base (risk-free rate) plus beta times the market's bonus (risk premium).
+2. Premium first: $9\% - 3\% = 6\%$. Then $3\% + 1.5 \times 6\% = 12\%$ (not $3\% + 1.5 \times 9\% = 16.5\%$).
+3. Systematic risk (beta) alone determines it; total volatility and firm-specific risk do not.
+4. Beta on the horizontal axis, expected return on the vertical; intercept $r_f$; slope = market risk premium; passes through $(1, E[R_{Mkt}])$.
+5. Required $= 4\% + 0.8 \times 6\% = 8.8\%$; offered 8% is below the line: overpriced, do not buy.
+
+</details>
 </div>

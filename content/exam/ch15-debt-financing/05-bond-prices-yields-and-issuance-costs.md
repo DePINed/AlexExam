@@ -8,7 +8,7 @@ This is the calculation core of the chapter. Three formulas, all on your exam fo
 - **Coupon rate**: the annual interest rate printed on the bond, as a % of face value. It never changes.
 - **Coupon (CPN)**: the cash interest payment per period.
 - **Maturity**: the date of the last payment. **N** is the number of coupon periods left.
-- **Yield to maturity (YTM, written $y$)**: the discount rate that makes the present value of the bond's promised payments equal to its price. It is the return an investor earns by buying at today's price and holding to maturity. It moves with market interest rates and the issuer's risk; the coupon rate does not.
+- **Yield to maturity (YTM, written $y$)**: the discount rate that makes the present value of the bond's promised payments equal to its price. It is the return an investor earns by buying at today's price and holding to maturity (assuming every payment is made). It moves with market interest rates and the issuer's risk; the coupon rate does not.
 
 ## Formula 1: the coupon payment
 
@@ -38,9 +38,27 @@ $$
 
 The first bracket is the annuity factor from the top of the formula sheet; the second term is a plain present value.
 
+Watch the formula work on a timeline. Move the yield slider and look at how the faded present-value bars shrink while the coupon and face bars stay fixed.
+
+<div data-diagram="bond-cashflows"></div>
+
+*The price is the sum of the faded bars: the PV of the coupon annuity plus the PV of the face value. Raising the yield shrinks every faded bar, so the price falls; the promised payments never move.*
+
+<div class="memo">
+
+**Bond price see-saw: "Yield up, price down."** "Coupon under yield, discount; coupon over yield, premium; equal, par." Price = PV of the coupon annuity + PV of the face value; coupon = coupon rate × face ÷ payments per year.
+
+</div>
+
 <div class="warn">
 
 **Semiannual bonds: convert everything to per-period numbers before you start.** Halve the coupon rate (that gives CPN), halve the quoted YTM (that gives $y$), double the years (that gives $N$). Mixing an annual yield with semiannual coupons is the most common error in this chapter.
+
+</div>
+
+<div class="memo">
+
+**Semiannual: Halve, Halve, Double.** Halve the annual coupon (CPN per period), halve the quoted yield ($y$ per period), double the years ($N$ periods). All three or none: a bond priced with a halved coupon and an unhalved yield comes out far too cheap.
 
 </div>
 
@@ -80,6 +98,8 @@ Meaning: the bond pays 6% but the market only requires 5%, so investors bid the 
 
 </div>
 
+*Study tip: write the bond value formula from memory three times, symbols defined, before you open the practice set. In the exam you copy it from the formula sheet, but you must recognise it instantly.*
+
 ### Par, premium, discount
 
 | Relationship | Price | Name |
@@ -89,6 +109,12 @@ Meaning: the bond pays 6% but the market only requires 5%, so investors bid the 
 | Coupon rate < YTM | < face value | Trades at a **discount** |
 
 Check with example A: 6% coupon, 6% yield, 5 years gives exactly \$1,000. Price and yield move in **opposite directions**: when market rates rise, existing bonds (with their fixed coupons) are worth less.
+
+Slide the yield past the 5% coupon rate in the gauge below and watch the price cross \$1,000.
+
+<div data-diagram="premium-par-discount"></div>
+
+*Yield below the coupon rate: premium. Yield equal: par. Yield above: discount. Decide this before you compute anything, and use it to check your answer.*
 
 <div data-diagram="bond-price-yield"></div>
 
@@ -111,6 +137,12 @@ The formula sheet labels this "YTM zero coupon bond". Use the left form to price
 **Worked example.** (a) A 5-year zero, \$1,000 face, YTM 4%: $P = 1{,}000 / 1.04^5 = 1{,}000 / 1.2167 = \$821.93$.
 
 (b) A 5-year zero sells for \$820. Its YTM is $(1{,}000/820)^{1/5} - 1 = 1.2195^{0.2} - 1 = 1.0405 - 1 = 4.05\%$.
+
+</div>
+
+<div class="memo">
+
+**A zero has no annuity: face over (1 + r) to the n.** No coupons, so the first half of the bond formula vanishes and only the PV of the face value is left. To get the yield, flip it: face over price, take the n-th root, subtract 1.
 
 </div>
 
@@ -152,8 +184,33 @@ Bank A is cheaper even though its fee is higher.
 
 </div>
 
+<div class="memo">
+
+**Fees eat the face, interest is charged on the face.** Net proceeds = gross × (1 − fee), and the coupon rate in a proceeds question is a distractor. For the true cost of a loan, interest is computed on the gross amount but divided by the net you actually received, so the true rate is always above the quoted rate.
+
+</div>
+
 <div class="tip">
 
 Exam habit for every bond-price question: write the four inputs in a row before touching the calculator: **CPN, $y$, $N$, FV**. If the word "semiannual" appears anywhere, adjust all three of the first ones. Then compute the annuity factor and the PV factor separately, write each to 4 decimals, and add.
 
+</div>
+
+<div class="recall">
+
+1. Write the bond value formula and define every symbol.
+2. A \$1,000 bond, 5% coupon paid semiannually, 4 years, YTM 6%. Write CPN, $y$, $N$ (do not price it).
+3. A 3-year €1,000 bond pays a 5% annual coupon and yields 4%. Premium or discount? Then price it.
+4. A 2-year zero-coupon bond, \$1,000 face, yield 6%. Price?
+5. A firm issues €150 million of bonds at par with a 3% fee. Net proceeds?
+
+<details class="solution"><summary>Show answers</summary>
+
+1. $\text{Bond value} = \mathrm{CPN} \times \frac{1}{y}[1 - \frac{1}{(1+y)^N}] + \frac{FV}{(1+y)^N}$: CPN coupon per period, $y$ yield per period, $N$ number of periods, FV face value.
+2. CPN $= 0.05 \times 1{,}000/2 = 25$; $y = 0.03$; $N = 8$.
+3. Coupon 5% > yield 4% → premium. $1/1.04^3 = 0.8890$; annuity factor $= (1 - 0.8890)/0.04 = 2.7751$; price $= 50 \times 2.7751 + 1{,}000 \times 0.8890 = 138.75 + 889.00 = €1{,}027.75$.
+4. $P = 1{,}000 / 1.06^2 = 1{,}000 / 1.1236 = \$890.00$.
+5. $150 \times (1 - 0.03) = €145.5$ million.
+
+</details>
 </div>

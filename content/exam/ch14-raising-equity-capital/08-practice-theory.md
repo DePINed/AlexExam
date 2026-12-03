@@ -6,7 +6,10 @@ Eighteen questions in the mock-exam style. Mock questions are reused where the r
 
 **Question 1.** Which of the following is LEAST likely to be a source of funds to finance a growing business?
 
-A) angel investors  B) venture capital firms  C) institutional investors  D) family investors
+A) angel investors
+B) venture capital firms
+C) institutional investors
+D) family investors
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -19,7 +22,10 @@ A) angel investors  B) venture capital firms  C) institutional investors  D) fam
 
 **Question 2.** Nature's Bounty, an organic seed company, wants to expand from local markets to several states. The money comes from a wealthy individual who uses his inherited wealth to fund a variety of eco-friendly businesses. Which best describes his relationship with Nature's Bounty?
 
-A) an angel investor  B) a venture capitalist  C) an institutional investor  D) a corporate investor
+A) an angel investor
+B) a venture capitalist
+C) an institutional investor
+D) a corporate investor
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -32,7 +38,10 @@ A) an angel investor  B) a venture capitalist  C) an institutional investor  D) 
 
 **Question 3.** Which best describes a limited partnership that specialises in raising money to invest in the private equity of young firms?
 
-A) venture capital firm  B) institutional investor  C) corporate investor  D) family investor
+A) venture capital firm
+B) institutional investor
+C) corporate investor
+D) family investor
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -45,7 +54,10 @@ A) venture capital firm  B) institutional investor  C) corporate investor  D) fa
 
 **Question 4.** The Ontario Teachers' Pension Plan has a large, diversified portfolio of investments in Canada and abroad. Which best describes it?
 
-A) an angel investor  B) a venture capitalist  C) an institutional investor  D) a family investor
+A) an angel investor
+B) a venture capitalist
+C) an institutional investor
+D) a family investor
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -109,7 +121,10 @@ D) Most entrepreneurs do not have relationships with individuals who have substa
 
 **Question 9.** Which best describes those shares sold when a company goes public which raise new capital?
 
-A) primary offering  B) secondary offering  C) tertiary offering  D) preliminary offering
+A) primary offering
+B) secondary offering
+C) tertiary offering
+D) preliminary offering
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -206,7 +221,7 @@ A **rights offer** has lower costs (little or no underwriting) and **protects ex
 
 <details class="solution"><summary>Show solution</summary>
 
-**Adverse selection**, the "lemons problem". Managers who protect their existing shareholders will sell new shares only at a price that correctly values or **overvalues** the firm. Investors understand this, so they infer from the decision to sell that the firm is likely overvalued, and the price drops on the announcement (about 1.5% on average). Critical thinking Q11.
+**Adverse selection**, the "lemons problem". Managers who protect their existing shareholders will sell new shares only at a price that correctly values or **overvalues** the firm. Investors understand this, so they infer from the decision to sell that the firm is likely overvalued, and the price drops on the announcement (a few percent on average, about 1.5% to 3%). Critical thinking Q11.
 
 </details>
 </div>

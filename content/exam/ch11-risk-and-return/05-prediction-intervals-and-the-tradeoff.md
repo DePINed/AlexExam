@@ -15,9 +15,17 @@ $$
 
 The mock exam calls the same thing a "95% confidence interval for 2021's returns". Treat the two names as identical in this course: average minus two SDs to average plus two SDs.
 
+Look at the shaded band under the bell curve below and count how many standard deviations wide it is on each side of the centre.
+
 <div data-diagram="distribution"></div>
 
 *The bell curve of yearly returns. The centre is the expected return; the shaded band from mean − 2 SD to mean + 2 SD holds about 95% of outcomes. Drag the SD slider and watch the band widen.*
+
+<div class="memo">
+
+**"Two SDs cover 95."** The 95% prediction interval is average ± 2 × SD. Write the lower limit first (average minus twice the SD), then the upper; the examiner's distractors use one SD or half an SD.
+
+</div>
 
 <div class="key">
 
@@ -56,6 +64,12 @@ Another (problem 22): average 12%, SD 20%, you cannot tolerate a loss beyond 30%
 
 </div>
 
+<div class="memo">
+
+**"Lower limit versus pain limit."** When a question gives a loss you can tolerate, compute only the bottom of the interval, $\bar{R} - 2\,\mathrm{SD}$, and compare it with the loss: above the pain limit means you can hold it with 95% confidence; below means you cannot. Nothing else is needed.
+
+</div>
+
 ## A sharper question: how sure are we about the *average* itself?
 
 The prediction interval describes next year's **single** return. A different question is: how accurate is our estimate of the **expected return**? The historical average is only an estimate, and its accuracy is measured by the **standard error** (SE):
@@ -65,6 +79,12 @@ $$
 $$
 
 Averaging many independent yearly observations shrinks the error by the square root of their number. This is the same $\sqrt{N}$ you will meet again in lesson 06, where it drives diversification.
+
+<div class="memo">
+
+**"SD for one year, SE for the average."** Standard error = SD/√T, and the 95% confidence interval for the true expected return is average ± 2 × SE. If the question gives a number of years and asks how precise the *estimate* is, the √T has to appear in your working.
+
+</div>
 
 <div class="key">
 
@@ -78,6 +98,8 @@ Compare: next year's return is predicted between −27.2% and 51.6% (very wide),
 
 </div>
 
+*Study tip: say the distinction aloud until it is automatic: "prediction interval, next year's return, two SDs; confidence interval for the average, two SEs, SE is SD over root T."*
+
 <div class="warn">
 
 **Do not mix the two intervals.** "95% prediction interval for next year's return" → $\bar{R} \pm 2\,\mathrm{SD}$. "95% confidence interval for the expected (average) return" → $\bar{R} \pm 2\,\mathrm{SE}$, with $\mathrm{SE} = \mathrm{SD}/\sqrt{T}$. The mock exam uses the words "confidence interval" but means the first one (they give you only an average and an SD, no number of years). If the question gives a number of years and asks about the *estimate* of the expected return, use the standard error.
@@ -88,14 +110,28 @@ Compare: next year's return is predicted between −27.2% and 51.6% (very wide),
 
 Plot each **large portfolio** (T-bills, corporate bonds, world portfolio, S&P 500, small stocks) with volatility on the horizontal axis and average return on the vertical axis. The points line up: more volatility, more average return. That is the **risk–return trade-off**, and it is why investors must be compensated with a **risk premium** (average return above the risk-free T-bill rate) for holding volatile portfolios.
 
+Look at where the four asset classes sit and check that they climb from bottom-left to top-right.
+
 <div data-diagram="risk-return-history"></div>
 
-*Average annual return against volatility for the asset classes, 1926–2021 style. The large portfolios fall on a rising line; individual stocks sit scattered to the right of it.*
+*Average annual return against volatility for the asset classes, 1926–2021 style. The large portfolios fall on a rising line: the historical risk–return trade-off.*
 
 Now add **individual stocks** to the same plot. Two things stand out (book Figure 11.6; critical-thinking question 5):
 
 1. Almost every individual stock has **higher volatility** than the S&P 500 portfolio, even though the S&P 500 is made of those stocks. Mock exam: "The volatility of an individual stock is more than the volatility of a well-diversified portfolio of stocks" → **TRUE**.
 2. Among individual stocks there is **no clear relationship** between volatility and average return. A stock with 50% volatility does not reliably earn more than one with 30%. Larger stocks tend to have lower volatility than smaller stocks, but the tidy line that works for portfolios breaks down.
+
+Look at the cloud of single stocks below and try to draw a line through it; you cannot.
+
+<div data-diagram="volatility-vs-return"></div>
+
+*Individual stocks: a scatter with no relation between volatility and average return, all of them to the right of the S&P 500. Portfolios: a line. Whatever the market pays for, it is not total volatility.*
+
+<div class="memo">
+
+**"Volatility is not the price tag; beta is."** For individual stocks there is no clear link between volatility and average return. Part of a single stock's volatility can be diversified away, and the market does not pay for what can be made to disappear; Chapter 12 prices the part that stays, with beta.
+
+</div>
 
 So volatility, by itself, is **not** the measure of risk that the market rewards for an individual stock. Something in a single stock's volatility disappears when you put it in a portfolio, and the market does not pay for what can be made to disappear. Lesson 06 explains what that something is.
 
@@ -103,4 +139,25 @@ So volatility, by itself, is **not** the measure of risk that the market rewards
 
 **Exam habit.** When asked "why don't individual stocks line up on the risk–return line?", answer in two sentences: (1) part of each stock's volatility is firm-specific and is diversified away in a portfolio, so total volatility overstates the risk an investor actually has to bear; (2) only the systematic (undiversifiable) part is rewarded with a risk premium. Then name the two kinds of risk. That is a full-mark answer.
 
+</div>
+
+<div class="recall">
+
+Answer on paper, from memory, before opening the answers.
+
+1. Write the 95% prediction interval formula and say what fraction of outcomes falls within one SD.
+2. Average 8%, SD 20%: 95% prediction interval for next year?
+3. Same fund, 25 years of data: standard error, and 95% confidence interval for the expected return?
+4. True or false: an individual stock is more volatile than a well-diversified portfolio.
+5. Do individual stocks line up on the risk–return line? One sentence on why.
+
+<details class="solution"><summary>Show answers</summary>
+
+1. $\bar{R} \pm 2 \times \mathrm{SD}(R)$; about two-thirds within one SD, about 95% within two.
+2. $8\% - 40\% = -32\%$ to $8\% + 40\% = 48\%$.
+3. $\mathrm{SE} = 20\%/\sqrt{25} = 4\%$; $8\% \pm 8\% = 0\%$ to $16\%$.
+4. True: it carries the common risk plus its own independent risk; the portfolio has averaged the independent part away.
+5. No. Part of each stock's volatility is diversifiable and earns no premium, so total volatility does not predict its average return; only systematic risk does.
+
+</details>
 </div>

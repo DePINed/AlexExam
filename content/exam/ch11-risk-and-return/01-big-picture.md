@@ -1,13 +1,26 @@
 # Big picture: risk and return in capital markets
 
+Look at the five lines below and notice two things: which line ends highest, and which line is smoothest.
+
+<div data-diagram="growth-of-100"></div>
+
+*\$100 invested at the end of 1925: the lines that climbed highest (small stocks, then the S&P 500) are also the ones that lurch the most; the Treasury-bill line is almost flat and ends near the bottom. (The chart is stylised; the exact slide figures are in step 2 below.) The whole chapter is an explanation of that picture.*
+
 Chapter 11 answers one question: **when you invest in stocks, what do you get, and what do you risk?** Everything else in the chapter is a tool for measuring those two things from data, plus one big idea about which risks actually earn you a reward.
 
 ## The story in four steps
 
 1. **Measure what you earned.** A stock pays you in two ways: the dividend and the change in price. Add them, divide by what you paid, and you have the **realized return**. Over several periods you compound the returns; over several years you average them.
-2. **Look at history.** From 1926 to 2021, \$100 in small US stocks grew to about \$10 million, \$100 in the S&P 500 to about \$1.3 million, and \$100 in Treasury bills to only about \$2,100. But the stock lines on the chart are wild and the T-bill line is almost flat. Higher average return came with far bigger swings.
+2. **Look at history.** From 1926 to 2021, \$100 in small US stocks grew to about \$10.3 million, \$100 in the S&P 500 to about \$1.27 million, and \$100 in Treasury bills to only about \$2,150. But the stock lines on the chart are wild and the T-bill line is almost flat. Higher average return came with far bigger swings.
 3. **Put a number on the swings.** The spread of returns around their average is the **variance**; its square root is the **standard deviation**, which finance calls **volatility**. Once you have an average and a volatility you can say "95% of years will fall within average ± 2 SD" (the **95% prediction interval**).
 4. **Ask which risk gets paid.** Large diversified portfolios of stocks line up neatly: more volatility, more return. Individual stocks do not. The reason is **diversification**: risk that is specific to one firm (independent, idiosyncratic, unsystematic) averages out in a portfolio, so the market does not pay you a premium for carrying it. Only **common (systematic, market) risk**, which no amount of diversification removes, earns a risk premium. Chapter 12 then measures that systematic risk with beta.
+
+<div class="memo">
+
+**The chapter in five lines.** Say them from memory before every study session:
+(1) Return = what it PAYS plus what it GAINS. (2) Arithmetic to forecast, geometric for the past. (3) Risk = volatility: Spread, Square, Share, Square-root. (4) Two SDs cover 95. (5) No pay for risk you can throw away: only common (systematic) risk earns a premium.
+
+</div>
 
 ## Why it matters for the rest of the course
 
@@ -25,6 +38,6 @@ The cost of equity in the CAPM (Chapter 12), the WACC, and every discount rate y
 
 <div class="tip">
 
-**How to study this chapter.** Read lessons 02 to 06 in order with a pen. Each one has a worked example that uses exactly the arithmetic the exam asks for. Then do the theory set (08), the calculation set (09) and finally the 30-minute drill (10) under exam conditions, with only the formula sheet (lesson 07 shows you how it is laid out).
+**How to study this chapter.** Read lessons 02 to 06 in order with a pen. Each one has a worked example that uses exactly the arithmetic the exam asks for, violet "Remember it" boxes to anchor each idea, and a recall check at the end that you must do on paper before moving on. Then do the theory set (08), the calculation set (09) and finally the 30-minute drill (10) under exam conditions, with only the formula sheet (lesson 07 shows you how it is laid out).
 
 </div>

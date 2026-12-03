@@ -24,30 +24,36 @@ The sheet also repeats the Chapter 11 tools you need for problems that start fro
 
 **Not on the sheet** (know them): $R_P = \text{new value}/\text{old value} - 1$; the rearrangements $\beta = (E[R_i]-r_f)/\text{MRP}$ and $\text{MRP} = (E[R_i]-r_f)/\beta$; and the target-beta weight $x = (\beta_{target}-\beta_2)/(\beta_1-\beta_2)$. All are one line of algebra from the printed formulas.
 
+<div class="tip">
+
+**How to use this page.** Day one: read it. Day two onwards: cover the "How to remember it" column of table B, write every formula from the hook alone, then cover the formula column and say the hook for each formula. Finish each session by reciting the ten sentences in section D without looking.
+
+</div>
+
 ## B. All formulas with symbols
 
-| # | Formula | Symbols |
-|---|---|---|
-| 12.1 | $w_i = \dfrac{\text{Value}_i}{\text{Total value}}$ | $w_i$ weight of investment $i$; value $=$ shares × price |
-| 12.2 | $R_P = \sum_i w_i R_i$ | $R_i$ realised return of $i$; weights at the start of the period |
-| | $R_P = \dfrac{V_{\text{end}}}{V_{\text{start}}} - 1$ | $V$ total portfolio value (no dividends; add dividends to $V_{\text{end}}$ if any) |
-| 12.3 | $E[R_P] = \sum_i w_i E[R_i]$ | $E[R_i]$ expected return of $i$ |
-| | $\mathrm{Cov}(R_i,R_j) = \mathrm{Corr}(R_i,R_j)\,\mathrm{SD}(R_i)\,\mathrm{SD}(R_j)$ | $\mathrm{Corr} = \rho \in [-1, 1]$ |
-| 12.4 | $\mathrm{Var}(R_P) = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1 w_2\rho\,\sigma_1\sigma_2$ | $\sigma_i = \mathrm{SD}(R_i)$ volatility of $i$; last term $= 2 w_1 w_2 \mathrm{Cov}(R_1,R_2)$ |
-| 12.5 | $\mathrm{SD}(R_P) = \sqrt{\mathrm{Var}(R_P)}$ | portfolio volatility |
-| | $\rho = +1$: $\mathrm{SD}(R_P) = w_1\sigma_1 + w_2\sigma_2$ | weighted average, no diversification |
-| | $\rho = 0$: $\mathrm{Var}(R_P) = w_1^2\sigma_1^2 + w_2^2\sigma_2^2$ | cross term vanishes |
-| | $\rho = -1$: $\mathrm{SD}(R_P) = \lvert w_1\sigma_1 - w_2\sigma_2 \rvert$ | can be zero |
-| | $n$ independent stocks, equal weights, same $\sigma$: $\mathrm{SD}(R_P) = \sigma/\sqrt{n}$ | from Chapter 11 |
-| | Market cap$_i$ = shares$_i$ × price$_i$; $w_i^{Mkt} = \text{cap}_i / \sum_j \text{cap}_j$ | value-weighted (market) portfolio |
-| | $\beta_i = \dfrac{\mathrm{Cov}(R_i,R_{Mkt})}{\mathrm{Var}(R_{Mkt})} = \dfrac{\sigma_i\,\mathrm{Corr}(R_i,R_{Mkt})}{\sigma_{Mkt}}$ | $\sigma_{Mkt}$ volatility of the market |
-| | $\Delta R_i \approx \beta_i \times \Delta R_{Mkt}$ | "stock moves $\beta$ times the market"; $\beta = \Delta R_i / \Delta R_{Mkt}$ |
-| | Market risk premium $= E[R_{Mkt}] - r_f$ | $r_f$ risk-free rate; also called the equity risk premium |
-| 12.6 | $E[R_i] = r_f + \beta_i\,(E[R_{Mkt}] - r_f)$ | CAPM; $E[R_i]$ is also the cost of equity $r_E$ |
-| | $\beta_i = \dfrac{E[R_i] - r_f}{E[R_{Mkt}] - r_f}$; $\quad E[R_{Mkt}] - r_f = \dfrac{E[R_i]-r_f}{\beta_i}$ | CAPM solved for beta / for the premium |
-| 12.7 | $\beta_P = \sum_i w_i \beta_i$ | portfolio beta |
-| | $x = \dfrac{\beta_{target} - \beta_2}{\beta_1 - \beta_2}$ | weight in stock 1 to reach a target beta with two stocks |
-| | SML: $E[R] = r_f + \beta\,(E[R_{Mkt}] - r_f)$ as a line in $(\beta, E[R])$ | intercept $r_f$, slope $=$ market risk premium, passes through $(1, E[R_{Mkt}])$ |
+| # | Formula | Symbols | How to remember it |
+|---|---|---|---|
+| 12.1 | $w_i = \dfrac{\text{Value}_i}{\text{Total value}}$ | $w_i$ weight of investment $i$; value $=$ shares × price | **The pie must close:** weights sum to 1. Weights follow money, not share counts. |
+| 12.2 | $R_P = \sum_i w_i R_i$ | $R_i$ realised return of $i$; weights at the start of the period | **Two roads, one return** (road 2): start weights × returns. |
+| | $R_P = \dfrac{V_{\text{end}}}{V_{\text{start}}} - 1$ | $V$ total portfolio value (no dividends; add dividends to $V_{\text{end}}$ if any) | Road 1: new total over old total, minus one. |
+| 12.3 | $E[R_P] = \sum_i w_i E[R_i]$ | $E[R_i]$ expected return of $i$ | **Returns average** (risk does not). Two ingredients, not four. |
+| | $\mathrm{Cov}(R_i,R_j) = \mathrm{Corr}(R_i,R_j)\,\mathrm{SD}(R_i)\,\mathrm{SD}(R_j)$ | $\mathrm{Corr} = \rho \in [-1, 1]$ | Correlation is covariance with the units stripped: divide by both SDs. |
+| 12.4 | $\mathrm{Var}(R_P) = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1 w_2\rho\,\sigma_1\sigma_2$ | $\sigma_i = \mathrm{SD}(R_i)$ volatility of $i$; last term $= 2 w_1 w_2 \mathrm{Cov}(R_1,R_2)$ | **(a + b)² with a correlation knob**, $a = w_1\sigma_1$, $b = w_2\sigma_2$. Square the weights, double the cross. |
+| 12.5 | $\mathrm{SD}(R_P) = \sqrt{\mathrm{Var}(R_P)}$ | portfolio volatility | …root at the end. The question wants volatility, not variance. |
+| | $\rho = +1$: $\mathrm{SD}(R_P) = w_1\sigma_1 + w_2\sigma_2$ | weighted average, no diversification | Knob fully up: exactly $(a+b)^2$, no discount. |
+| | $\rho = 0$: $\mathrm{Var}(R_P) = w_1^2\sigma_1^2 + w_2^2\sigma_2^2$ | cross term vanishes | Knob off: the cross term dies. |
+| | $\rho = -1$: $\mathrm{SD}(R_P) = \lvert w_1\sigma_1 - w_2\sigma_2 \rvert$ | can be zero | Knob fully down: $(a-b)^2$, risk can reach zero. |
+| | $n$ independent stocks, equal weights, same $\sigma$: $\mathrm{SD}(R_P) = \sigma/\sqrt{n}$ | from Chapter 11 | **Ten stocks, a third of the risk** ($\sqrt{10} \approx 3.2$). |
+| | Market cap$_i$ = shares$_i$ × price$_i$; $w_i^{Mkt} = \text{cap}_i / \sum_j \text{cap}_j$ | value-weighted (market) portfolio | **Cap, not count.** Value-weighted needs no rebalancing. |
+| | $\beta_i = \dfrac{\mathrm{Cov}(R_i,R_{Mkt})}{\mathrm{Var}(R_{Mkt})} = \dfrac{\sigma_i\,\mathrm{Corr}(R_i,R_{Mkt})}{\sigma_{Mkt}}$ | $\sigma_{Mkt}$ volatility of the market | **Beta is how much it Bends with the market:** the slope of stock on market. Market $\beta = 1$, T-bills 0. |
+| | $\Delta R_i \approx \beta_i \times \Delta R_{Mkt}$ | "stock moves $\beta$ times the market"; $\beta = \Delta R_i / \Delta R_{Mkt}$ | Beta is a multiplier: stock move over market move. |
+| | Market risk premium $= E[R_{Mkt}] - r_f$ | $r_f$ risk-free rate; also called the equity risk premium | The **bonus**: premium, not return. Subtract $r_f$ first. |
+| 12.6 | $E[R_i] = r_f + \beta_i\,(E[R_{Mkt}] - r_f)$ | CAPM; $E[R_i]$ is also the cost of equity $r_E$ | **Base + Beta × Bonus.** What investors demand is what the firm must deliver. |
+| | $\beta_i = \dfrac{E[R_i] - r_f}{E[R_{Mkt}] - r_f}$; $\quad E[R_{Mkt}] - r_f = \dfrac{E[R_i]-r_f}{\beta_i}$ | CAPM solved for beta / for the premium | Premium over premium is beta; premium over beta is the market premium. |
+| 12.7 | $\beta_P = \sum_i w_i \beta_i$ | portfolio beta | **Beta averages like returns do** (no correlation knob). |
+| | $x = \dfrac{\beta_{target} - \beta_2}{\beta_1 - \beta_2}$ | weight in stock 1 to reach a target beta with two stocks | Lever: distance to the far end over the whole length. |
+| | SML: $E[R] = r_f + \beta\,(E[R_{Mkt}] - r_f)$ as a line in $(\beta, E[R])$ | intercept $r_f$, slope $=$ market risk premium, passes through $(1, E[R_{Mkt}])$ | **Beta on the floor, return up the wall.** Above the line = buy. |
 
 ## C. Vocabulary
 
@@ -80,3 +86,16 @@ The sheet also repeats the Chapter 11 tools you need for problems that start fro
 | Above / below the SML | Offered return exceeds / falls short of the CAPM return: underpriced (buy) / overpriced (avoid). |
 | Required vs realised return | What the CAPM says investors need beforehand vs what the investment actually delivered. |
 | Negative-beta asset | Moves against the market; negative risk premium; "recession insurance". |
+
+## D. Ten things to be able to say from memory
+
+1. A portfolio weight is the value of a holding divided by the total value of the portfolio; value is shares × price; the weights sum to 1.
+2. The expected return of a portfolio is the weighted average of the expected returns of the securities in it; you need only the weights and the expected returns.
+3. The volatility of a portfolio is **not** the weighted average of the volatilities: diversification eliminates the independent risks, so the portfolio's volatility is lower whenever the correlation is below 1 and equal to the weighted average only when the correlation is +1.
+4. Correlation is covariance divided by the product of the two volatilities; it lies between −1 and +1 and measures how much two returns share common risk; the lower the correlation, the greater the diversification benefit.
+5. The variance of a two-stock portfolio is $w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\rho\sigma_1\sigma_2$, and the volatility is its square root; at $\rho = +1$ there is no benefit, at $\rho = 0$ the cross term vanishes, at $\rho = -1$ risk can be eliminated.
+6. The market portfolio holds all risky securities in proportion to their market capitalisations (value-weighted); it is proxied by an index such as the S&P 500, needs no rebalancing, and has a beta of 1.
+7. Beta measures the sensitivity of a security's return to the market's return, $\beta = \mathrm{Cov}(R_i,R_{Mkt})/\mathrm{Var}(R_{Mkt})$, the slope of the stock on the market; it measures systematic risk only, whereas volatility measures total risk, and only systematic risk earns a risk premium.
+8. The CAPM says $E[R_i] = r_f + \beta_i(E[R_{Mkt}] - r_f)$: systematic risk drives expected returns; the market risk premium is $E[R_{Mkt}] - r_f$, and this expected return is the firm's cost of equity capital.
+9. The beta of a portfolio is the weighted average of the betas of its securities, so a portfolio's CAPM expected return can be found either by averaging the stocks' CAPM returns or by applying the CAPM to the portfolio beta; both give the same answer.
+10. The security market line plots expected return against beta with intercept $r_f$ and slope equal to the market risk premium, passing through the market at $(1, E[R_{Mkt}])$; a stock above the line is underpriced (buy), a stock below it is overpriced.

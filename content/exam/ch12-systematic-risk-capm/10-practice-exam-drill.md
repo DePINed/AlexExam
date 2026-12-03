@@ -19,7 +19,7 @@ Set a timer for 30 minutes. Theory questions should take 1–2 minutes each, cal
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** New value ÷ old value − 1.
+**Plan.** Shares bought at one price and now at another, asking for the return on the portfolio: new value ÷ old value − 1 (check with Eq. 12.2).
 
 **Execute.** Old: $80 \times 50 + 120 \times 30 = 4{,}000 + 3{,}600 = \$7{,}600$. New: $80 \times 56 + 120 \times 27 = 4{,}480 + 3{,}240 = \$7{,}720$. Return $= 7{,}720/7{,}600 - 1 = 0.0158 = 1.58\%$.
 
@@ -52,7 +52,7 @@ D) The volatility of the market portfolio
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Eq. 12.4, then square root.
+**Plan.** Two volatilities, two weights and a correlation, asking for the portfolio's volatility: Eq. 12.4, then square root.
 
 **Execute.**
 $(0.3)^2(0.25)^2 = 0.09 \times 0.0625 = 0.005625$
@@ -87,7 +87,7 @@ D) The stock has negative systematic risk.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** $\beta = \mathrm{Cov}/\mathrm{Var}_{Mkt}$; move $= \beta \times$ market move.
+**Plan.** "Covariance with the market" and "market variance" means beta: $\beta = \mathrm{Cov}/\mathrm{Var}_{Mkt}$. Then "market rises 5%" means move $= \beta \times$ market move.
 
 **Execute.** (a) $\beta_Z = 0.0288/0.0225 = 1.28$. (b) $1.28 \times 5\% = 6.40\%$.
 
@@ -102,7 +102,7 @@ D) The stock has negative systematic risk.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Premium first: $8.5\% - 2.5\% = 6\%$. Then Eq. 12.6.
+**Plan.** "Cost of equity" with a beta, a risk-free rate and the market *return*: CAPM, premium first: $8.5\% - 2.5\% = 6\%$. Then Eq. 12.6.
 
 **Execute.** (a) $2.5\% + 1.3 \times 6\% = 2.5\% + 7.8\% = 10.30\%$. (b) $2.5\% + 0.9 \times 6\% = 2.5\% + 5.4\% = 7.90\%$.
 
@@ -128,7 +128,7 @@ D) The stock has negative systematic risk.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Eq. 12.7 then Eq. 12.6.
+**Plan.** Weights and betas, asking for the portfolio beta and its expected return: Eq. 12.7 then Eq. 12.6.
 
 **Execute.** $\beta_P = 0.4 \times 0.8 + 0.6 \times 1.5 = 0.32 + 0.90 = 1.22$.
 $E[R_P] = 2.5\% + 1.22 \times 6\% = 2.5\% + 7.32\% = 9.82\%$.
@@ -146,7 +146,7 @@ Check by the other route: $E[R_1] = 2.5 + 0.8 \times 6 = 7.3\%$, $E[R_2] = 2.5 +
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** CAPM required return, then compare with the offered 7%.
+**Plan.** "Will return 7%" plus a beta and "should you buy": compute the CAPM required return, then compare it with the offered 7% (above or below the SML).
 
 **Execute.** Required: $3\% + 0.75 \times 6\% = 3\% + 4.5\% = 7.50\%$. Offered: $7\% < 7.50\%$.
 

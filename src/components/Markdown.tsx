@@ -23,7 +23,7 @@ const components: Components = {
 
 /**
  * remark-math ends an inline formula at the first `$`, even when it is written as `\$`.
- * Authors write `\$` for a literal dollar sign inside math, so swap it for `\textdollar`
+ * Authors write `\$` for a literal dollar sign inside math, so swap it for `\text{\textdollar}` (KaTeX only knows \textdollar in text mode)
  * while inside a math span and leave it alone (a normal markdown escape) outside one.
  * Code fences and inline code are skipped.
  */
@@ -36,7 +36,7 @@ export function protectDollars(src: string): string {
     if (!inMath && ch === "`") { inCode = !inCode; out += ch; i++; continue; }
     if (inCode) { out += ch; i++; continue; }
     if (inMath && ch === "€") { out += "\\text{€}"; i++; continue; }
-    if (ch === "\\" && next === "$") { out += inMath ? "\\textdollar " : "\\$"; i += 2; continue; }
+    if (ch === "\\" && next === "$") { out += inMath ? "\\text{\\textdollar}" : "\\$"; i += 2; continue; }
     if (ch === "\\" && next !== undefined) { out += ch + next; i += 2; continue; }
     if (ch === "$") {
       if (!inMath) {

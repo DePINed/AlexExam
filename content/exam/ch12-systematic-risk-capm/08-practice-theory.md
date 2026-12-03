@@ -183,7 +183,7 @@ D) a portfolio of government bonds
 
 <details class="solution"><summary>Show solution</summary>
 
-**B.** Weights are market cap ÷ total market cap, which is why an index such as the S&P 500 (value-weighted) is used as its proxy. Not equally weighted (A); not minimum-variance (C); bonds are risk-free, $\beta = 0$ (D).
+**B.** Weights are market cap ÷ total market cap, which is why an index such as the S&P 500 (value-weighted) is used as its proxy. Not equally weighted (A); not minimum-variance (C); government bonds are not the market at all: short-term government bills are the risk-free asset with $\beta = 0$ (D).
 
 </details>
 </div>

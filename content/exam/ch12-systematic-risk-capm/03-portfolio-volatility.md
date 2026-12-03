@@ -2,6 +2,12 @@
 
 The return of a portfolio is a weighted average. Its risk is **not**. When you combine stocks, part of their risk cancels out, and how much cancels depends on how the stocks move together. This lesson builds that idea step by step, ending with the formula the slides use in Example 12.3.
 
+<div class="memo">
+
+**Returns average, risk does not.** The portfolio's expected return is the weighted average of expected returns; its volatility is *below* the weighted average unless the correlation is +1. Whenever an answer for portfolio volatility comes out at or above the weighted average of the two volatilities, you have made a slip.
+
+</div>
+
 ## 1. The idea: diversification depends on co-movement
 
 Table 12.2 in the slides shows three hypothetical stocks (North Air, West Air, Texas Oil) with the **same** average return (10%) and the **same** volatility. Yet:
@@ -15,6 +21,12 @@ Two lessons the slides state explicitly:
 2. The amount of risk eliminated depends on the degree to which the stocks move together.
 
 So the **volatility of a portfolio** (its total risk, measured as standard deviation) depends on three things: the risk of each stock, the weights, and the co-movement of the stocks.
+
+Slide the correlation in the picture below from +1 down to −1 and watch the scatter of the two stocks' monthly returns and, on the right, the bar for the portfolio's volatility.
+
+<div data-diagram="correlation-scatter"></div>
+
+The two stocks' own volatilities never change; only how they move together changes, and that alone decides how far the portfolio bar drops below the weighted-average bar.
 
 ## 2. Measuring co-movement: covariance and correlation
 
@@ -39,6 +51,12 @@ Correlation always lies between $-1$ and $+1$ and measures the degree to which t
 | $-1$ | Perfectly negatively correlated: when A goes up, B always goes down. With the right weights, risk can be eliminated completely. |
 
 The symbol $\rho$ (rho) is just shorthand for $\mathrm{Corr}(R_1, R_2)$. Stocks in the same industry tend to have more highly correlated returns than stocks in different industries, because they are hit by the same economic events.
+
+<div class="memo">
+
+**Lower correlation, bigger diversification discount.** The "discount" is the gap between the weighted average of the two volatilities and the portfolio's actual volatility. Same industry (airline + airline) means high $\rho$ and a small discount; different industries (airline + oil) means low $\rho$ and a large one. If a question asks "which pair diversifies better", the answer is the pair with the lower correlation, whatever their volatilities.
+
+</div>
 
 <div class="key">
 
@@ -66,6 +84,12 @@ Read the three terms as the slides do:
 - term 2: accounts for the risk of stock 2;
 - term 3: the adjustment for how much the two stocks move together. Because $\mathrm{Corr} \times \mathrm{SD}_1 \times \mathrm{SD}_2 = \mathrm{Cov}(R_1,R_2)$, this term can also be written $2 w_1 w_2 \mathrm{Cov}(R_1, R_2)$. If a question gives you the covariance instead of the correlation, use it directly there.
 
+<div class="memo">
+
+**(a + b)² with a correlation knob.** With $a = w_1\sigma_1$ and $b = w_2\sigma_2$, portfolio variance $= a^2 + b^2 + 2ab \times \rho$. $\rho = +1$ gives exactly $(a + b)^2$, so SD $= a + b$. $\rho = 0$ kills the cross term. $\rho = -1$ gives $(a - b)^2$, so risk can reach zero. Write $a$ and $b$ first and the formula becomes school algebra.
+
+</div>
+
 The formula sheet prints this with $x$ instead of $w$ for the weights ($x_1, x_2$) and also in the general form $\sum_i \sum_j w_i w_j \mathrm{Corr}(R_i,R_j)\mathrm{SD}(R_i)\mathrm{SD}(R_j)$; for two stocks the double sum expands to exactly Equation 12.4.
 
 <div class="key">
@@ -87,9 +111,17 @@ $\mathrm{SD}(R_P) = \sqrt{0.0691} = 0.263 = 26.3\%$.
 
 </div>
 
+*Study tip: write Equation 12.4 from memory three times before the practice set, saying "a squared, b squared, two a b rho, then root" as you write each piece.*
+
+<div class="memo">
+
+**Square the weights, double the cross, root at the end.** The three slips that lose the most marks, as one rule: weights get squared in the own-risk terms, the cross term carries a factor 2, and the answer is the square root (the question wants volatility, not variance).
+
+</div>
+
 <div class="warn">
 
-**Three classic slips.** (1) Forgetting to square the weights in the first two terms. (2) Forgetting the factor 2 in the third term. (3) Reporting the variance as the answer; the question almost always wants the standard deviation, so take the square root. Also: Example 12.3 appears in the mock exam as "equal amounts in Microsoft and Alaska Air" with answer options 27.8 / 25.4 / 24.2 / 26.3%. Computed from the slide table the answer is **26.3%**; the mock's printed key says 27.8%, so trust your calculation, not a memorised letter.
+**Three classic slips.** (1) Forgetting to square the weights in the first two terms. (2) Forgetting the factor 2 in the third term. (3) Reporting the variance as the answer; the question almost always wants the standard deviation, so take the square root. Also: Example 12.3 appears in the mock exam as "equal amounts in Microsoft and Alaska Air" with answer options 27.8 / 25.4 / 24.2 / 26.3%. Computed from the slide table (and stated on the slides themselves) the answer is **26.3%**; the mock's printed key says 27.8%, which cannot be reproduced from any numbers in the slides. If this question appears, compute, answer 26.3%, and show your working.
 
 </div>
 
@@ -105,7 +137,9 @@ The correlation only touches the third term, so you can see the whole story by h
 | $-0.5$ | $-0.0462$ | $0.0462$ | $21.50\%$ |
 | $-1$ | $-0.0925$ | $0$ | $0.00\%$ |
 
-(First two terms together: $0.25 \times 0.1849 + 0.25 \times 0.1849 = 0.0925$.)
+(First two terms together: $0.25 \times 0.1849 + 0.25 \times 0.1849 = 0.0925$, so here $\mathrm{Var}(R_P) = 0.0925\,(1 + \rho)$.)
+
+*Study tip: cover the right-hand two columns and reproduce them from $0.0925\,(1 + \rho)$; then explain to yourself in one sentence why the $\rho = +1$ row gives exactly 43%.*
 
 Three facts to remember:
 
@@ -113,9 +147,11 @@ Three facts to remember:
 - **$\rho = 0$:** the cross term vanishes; $\mathrm{Var}(R_P) = w_1^2 \mathrm{SD}_1^2 + w_2^2 \mathrm{SD}_2^2$. (This is the mock-exam IBM/Microsoft question.)
 - **$\rho = -1$:** the two stocks are perfect hedges. With equal volatilities and equal weights the variance is exactly zero: a risk-free portfolio built from two risky stocks. (With unequal volatilities you need unequal weights to get to zero, but some reduction is always possible.)
 
+Now look at the same story drawn as a curve: every point is one mix of stock A and stock B, with the portfolio's volatility along the bottom and its expected return up the side.
+
 <div data-diagram="two-stock"></div>
 
-*Portfolio volatility against the weight in stock A. Move the correlation slider: at $\rho = +1$ the curve is a straight line (no benefit); as $\rho$ falls the curve bows downward, and at $\rho = -1$ it touches zero.*
+At $\rho = +1$ the mixes form a straight line between A and B (volatility is then a plain weighted average); as $\rho$ falls the curve bows to the left, delivering the same return with less risk, and at $\rho = -1$ it touches zero volatility.
 
 ## 5. Large portfolios and the role of average correlation
 
@@ -129,4 +165,23 @@ Add a third, fourth, … stock and the same logic continues: the variance of an 
 
 **Exam habit for any two-stock volatility question.** Write the five inputs first: $w_1, w_2, \mathrm{SD}_1, \mathrm{SD}_2, \rho$ (convert covariance to correlation or just use $2 w_1 w_2 \mathrm{Cov}$). Compute the three terms on separate lines, add, take the square root, and finish with one sentence comparing the result with the weighted average of the two volatilities. That sentence is where the "evaluate" marks are.
 
+</div>
+
+<div class="recall">
+
+1. Write Equation 12.4 from memory, then say it in the "(a + b)² with a correlation knob" form.
+2. Two stocks each have volatility 20%; you hold them 50/50 with $\rho = 0$. Portfolio volatility? And with $\rho = +1$?
+3. Covariance between two stocks is 0.024; their volatilities are 20% and 30%. What is the correlation?
+4. In one sentence: why is the volatility of a portfolio *not* the weighted average of the volatilities?
+5. Name the three classic slips in the two-stock formula.
+
+<details class="solution"><summary>Show answers</summary>
+
+1. $\mathrm{Var}(R_P) = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\rho\sigma_1\sigma_2$; with $a = w_1\sigma_1$, $b = w_2\sigma_2$: $a^2 + b^2 + 2ab\rho$; volatility is the square root.
+2. $\rho = 0$: $\sqrt{0.25 \times 0.04 + 0.25 \times 0.04} = \sqrt{0.02} = 14.14\%$. $\rho = +1$: $0.5 \times 20\% + 0.5 \times 20\% = 20\%$ (the weighted average).
+3. $\rho = 0.024/(0.20 \times 0.30) = 0.024/0.06 = 0.40$.
+4. Because diversification eliminates the independent (firm-specific) risks, so the portfolio's risk is below the weighted average whenever $\rho < 1$ (Critical Thinking 3).
+5. Not squaring the weights; dropping the factor 2 on the cross term; reporting the variance instead of its square root.
+
+</details>
 </div>

@@ -3,6 +3,11 @@ import { Distribution, Diversification, ReturnDecomposition, RiskReturnHistory }
 import { Beta, SML, TwoStock } from "./diagrams/ch12";
 import { FundingRounds, IpoTimeline, RightsIssue } from "./diagrams/ch14";
 import { BondPriceYield, Convertible, Seniority } from "./diagrams/ch15";
+import { GrowthOf100, VarianceSteps, InsuranceRisk, VolatilityVsReturn, NewsAndReturns } from "./diagrams/more11";
+import { PortfolioWeights, CorrelationScatter, PortfolioBeta, AlphaOnSml, CapmBuilder } from "./diagrams/more12";
+import { FinancingLifecycle, IpoMethods, UnderpricingPop, IpoPuzzles, SeoTypes, WinnersCurse, Dilution } from "./diagrams/more14";
+import { DebtMap, BondCashflows, CallableBond, SinkingFund, BondMarkets, CovenantTradeoff, PremiumParDiscount } from "./diagrams/more15";
+import { FormulaFinder, SymbolDecoder, QuestionMap } from "./diagrams/tools";
 
 const REGISTRY: Record<string, React.ComponentType> = {
   "return-decomposition": ReturnDecomposition,
@@ -18,6 +23,33 @@ const REGISTRY: Record<string, React.ComponentType> = {
   "bond-price-yield": BondPriceYield,
   seniority: Seniority,
   convertible: Convertible,
+  "growth-of-100": GrowthOf100,
+  "variance-steps": VarianceSteps,
+  "insurance-risk": InsuranceRisk,
+  "volatility-vs-return": VolatilityVsReturn,
+  "news-and-returns": NewsAndReturns,
+  "portfolio-weights": PortfolioWeights,
+  "correlation-scatter": CorrelationScatter,
+  "portfolio-beta": PortfolioBeta,
+  "alpha-on-sml": AlphaOnSml,
+  "capm-builder": CapmBuilder,
+  "financing-lifecycle": FinancingLifecycle,
+  "ipo-methods": IpoMethods,
+  "underpricing-pop": UnderpricingPop,
+  "ipo-puzzles": IpoPuzzles,
+  "seo-types": SeoTypes,
+  "winners-curse": WinnersCurse,
+  "dilution": Dilution,
+  "debt-map": DebtMap,
+  "bond-cashflows": BondCashflows,
+  "callable-bond": CallableBond,
+  "sinking-fund": SinkingFund,
+  "bond-markets": BondMarkets,
+  "covenant-tradeoff": CovenantTradeoff,
+  "premium-par-discount": PremiumParDiscount,
+  "formula-finder": FormulaFinder,
+  "symbol-decoder": SymbolDecoder,
+  "question-map": QuestionMap,
 };
 
 

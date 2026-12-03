@@ -2,23 +2,51 @@
 
 Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 15, 20–24, 26) and the mock exam, with changed numbers. Ordered easy to hard. Work on paper; show every step the way the solutions do. Intermediate results to 4 decimals, finals to 2 decimals or a percentage.
 
+## Which formula? Read the question's clue words
+
+Every calculation in this chapter is multiplication and division; the only skill is recognising *which* one from the words in the question. Find the clue, name the formula, write the first line, then compute.
+
+| Clue words in the question | Formula to reach for | First line to write on paper |
+|---|---|---|
+| "invests \$X for N newly issued shares", "post-money valuation", "pre-money valuation" | Round price = money ÷ new shares; Post = (old + new) × price = Pre + New | Old shares = …, New shares = …, Total = … ; Price = money ÷ new |
+| "what percentage does … own", "fraction of the firm" | Ownership = shares held ÷ total shares *after* the round | Total after = old + new = … (box it) |
+| "value of your shares", "what are the shares worth" | Value = shares held × latest round price | Price of the latest round = … |
+| "invests for X% of the firm", "implied valuation" | Post-money = money ÷ fraction sold | Post = money ÷ fraction |
+| "wants to still own X% after the round" | Total shares = your shares ÷ target fraction | Total = yours ÷ X% |
+| "two offers … which dilutes you less", "dilution per dollar" | Dilution = 1 − yours ÷ total; dilution per \$ = dilution ÷ money | Price and total for each offer |
+| "P/E of comparable IPOs", "earnings last year", "IPO price" | Equity value = P/E × earnings; price = value ÷ shares *after* the IPO | Value = P/E × E; shares after = existing + new |
+| "offer price", "spread of X%", "what does the firm receive" | Net proceeds = offer × shares × (1 − spread) | Gross = offer × shares; × (1 − s) |
+| "two underwriters: price A with spread a, price B with spread b" | Net price per share = offer × (1 − spread), compare | Net A = …, Net B = … |
+| "at what auction price are you indifferent", "break-even price" | Net (firm commitment) = X × (1 − auction fee) × shares, solve X | Net FC = …; X = Net FC ÷ [(1 − fee) × shares] |
+| "closed its first day at", "first-day return", "underpricing" | Underpricing = (close − offer) ÷ offer | (close − offer) ÷ offer |
+| "money left on the table", "how much more could it have raised" | Money left = (close − offer) × shares sold | Pop per share × shares sold |
+| "total cost of going public" | Spread (money) + money left on the table | Spread = s × offer × shares; + pop × shares |
+| "bids at various prices", "auction IPO", "offer price that sells all shares" | Highest price at which cumulative demand ≥ shares offered | Cumulative column from the top bid down |
+| "primary shares … secondary shares", "how much does the firm receive … the VCs receive" | Each seller: own shares × price × (1 − fee); firm gets primary only | Firm: primary × price × (1 − fee) |
+| "needs \$X net", "how many shares must it sell", "price falls Y% on announcement" | Shares = net target ÷ [price × (1 − fee)]; new price = old × (1 − Y%) | Shares = T ÷ [P (1 − s)], round up |
+| "rights issue", "n rights buy one share at \$S", "how much is raised" | New shares = old ÷ n; raised = new × S | New = old ÷ n |
+| "share price after the rights issue", "ex-rights", "value of a right" | P_ex = (n P_cum + S) ÷ (n + 1); right = (P_cum − S) ÷ (n + 1) | (n × P_cum + S) ÷ (n + 1) |
+| "sell as many shares as possible while keeping X% of the votes", "secondary sale" | Keep = X% × total (total unchanged); sell = yours − keep | Keep = X% × total |
+
+*Study tip: before you start the set, read each question below and write only the clue and the formula name for all fourteen (two minutes). Then solve. Recognition is what the exam actually tests; the arithmetic is the easy part.*
+
 <div class="question">
 
 **Question 1 (post-money valuation and ownership).** An entrepreneur founded her company with \$200,000 of her own money and issued herself 250,000 shares. An angel then bought 100,000 shares for \$150,000. She now sells 400,000 new shares to a venture capitalist for \$2,400,000. Find (a) the price of this round, (b) the post-money and pre-money valuation, (c) each party's ownership, (d) the value of the founder's shares.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Price = investment ÷ new shares; total shares = old + new; post-money = total × price; pre-money = old × price; ownership = shares ÷ total.
+**Plan.** The question gives money invested for a number of *newly issued* shares and asks for the post-money valuation and percentages, so this is the funding-round set: price = investment ÷ new shares; total shares = old + new; post-money = total × price; pre-money = old × price; ownership = shares ÷ total.
 
 **Execute.**
 
-(a) Price $= 2{,}400{,}000 / 400{,}000 = \$6.00$.
+(a) Price $= 2{,}400{,}000 / 400{,}000 = \text{\$}6.00$.
 
-(b) Old shares $= 250{,}000 + 100{,}000 = 350{,}000$; total $= 750{,}000$. Post-money $= 750{,}000 \times 6 = \$4{,}500{,}000$. Pre-money $= 350{,}000 \times 6 = \$2{,}100{,}000$ (check: $2.1\text{M} + 2.4\text{M} = 4.5\text{M}$ ✓).
+(b) Old shares $= 250{,}000 + 100{,}000 = 350{,}000$; total $= 750{,}000$. Post-money $= 750{,}000 \times 6 = \text{\$}4{,}500{,}000$. Pre-money $= 350{,}000 \times 6 = \text{\$}2{,}100{,}000$ (check: $2.1\text{M} + 2.4\text{M} = 4.5\text{M}$ ✓).
 
 (c) VC $= 400/750 = 53.33\%$; founder $= 250/750 = 33.33\%$; angel $= 100/750 = 13.33\%$.
 
-(d) Founder's value $= 250{,}000 \times 6 = \$1{,}500{,}000$.
+(d) Founder's value $= 250{,}000 \times 6 = \text{\$}1{,}500{,}000$.
 
 **Evaluate.** The founder now owns a third of a \$4.5 million company; her \$200,000 has become \$1.5 million even though the VC holds the majority of the shares.
 
@@ -31,9 +59,9 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Price = investment ÷ new shares; post-money = (old + new) × price; your ownership = your shares ÷ total.
+**Plan.** "Offers \$X for N newly issued shares" plus "post-money" and "your ownership after" is the single-round formula set: price = investment ÷ new shares; post-money = (old + new) × price; your ownership = your shares ÷ total.
 
-**Execute.** Price $= 1{,}350{,}000 / 900{,}000 = \$1.50$. Total shares $= 4{,}800{,}000 + 900{,}000 = 5{,}700{,}000$. Post-money $= 5{,}700{,}000 \times 1.50 = \$8{,}550{,}000$ (pre-money $= 4{,}800{,}000 \times 1.50 = \$7{,}200{,}000$). Your ownership $= 4{,}800{,}000 / 5{,}700{,}000 = 0.8421 = 84.21\%$. You gave up $100\% - 84.21\% = 15.79\%$ (equivalently $900{,}000/5{,}700{,}000$).
+**Execute.** Price $= 1{,}350{,}000 / 900{,}000 = \text{\$}1.50$. Total shares $= 4{,}800{,}000 + 900{,}000 = 5{,}700{,}000$. Post-money $= 5{,}700{,}000 \times 1.50 = \text{\$}8{,}550{,}000$ (pre-money $= 4{,}800{,}000 \times 1.50 = \text{\$}7{,}200{,}000$). Your ownership $= 4{,}800{,}000 / 5{,}700{,}000 = 0.8421 = 84.21\%$. You gave up $100\% - 84.21\% = 15.79\%$ (equivalently $900{,}000/5{,}700{,}000$).
 
 **Evaluate.** You gave up 15.79% of the company for \$1.35 million. The higher the price per share you negotiate, the smaller the slice you must give up for the same money.
 
@@ -54,17 +82,17 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Pre-money of D = all shares existing before D × D's price; post-money = all shares after D × D's price; ownership = shares ÷ total after D.
+**Plan.** A table of rounds with prices and share counts, asking about the *last* round, means every valuation uses the last round's price on all shares: pre-money of D = all shares existing before D × D's price; post-money = all shares after D × D's price; ownership = shares ÷ total after D.
 
 **Execute.**
 
-(a) Shares before D $= 4{,}000{,}000 + 800{,}000 + 600{,}000 = 5{,}400{,}000$. Pre-money $= 5{,}400{,}000 \times 5 = \$27{,}000{,}000$.
+(a) Shares before D $= 4{,}000{,}000 + 800{,}000 + 600{,}000 = 5{,}400{,}000$. Pre-money $= 5{,}400{,}000 \times 5 = \text{\$}27{,}000{,}000$.
 
-(b) Shares after D $= 5{,}800{,}000$. Post-money $= 5{,}800{,}000 \times 5 = \$29{,}000{,}000$ (check: $27\text{M} + 400{,}000 \times 5 = 29\text{M}$ ✓).
+(b) Shares after D $= 5{,}800{,}000$. Post-money $= 5{,}800{,}000 \times 5 = \text{\$}29{,}000{,}000$ (check: $27\text{M} + 400{,}000 \times 5 = 29\text{M}$ ✓).
 
 (c) You $= 4.0/5.8 = 68.97\%$; Series B $= 0.8/5.8 = 13.79\%$; Series C $= 0.6/5.8 = 10.34\%$; Series D $= 0.4/5.8 = 6.90\%$. (Sum $= 100\%$ ✓.)
 
-(d) Your shares $= 4{,}000{,}000 \times 5 = \$20{,}000{,}000$. Series B paid $800{,}000 \times 0.75 = \$600{,}000$; their shares are now worth $800{,}000 \times 5 = \$4{,}000{,}000$, a paper gain of \$3.4 million.
+(d) Your shares $= 4{,}000{,}000 \times 5 = \text{\$}20{,}000{,}000$. Series B paid $800{,}000 \times 0.75 = \text{\$}600{,}000$; their shares are now worth $800{,}000 \times 5 = \text{\$}4{,}000{,}000$, a paper gain of \$3.4 million.
 
 **Evaluate.** Earlier rounds are cheaper; the price rising from \$0.75 to \$5.00 across three rounds is what rewards early risk-takers, and all valuations use the *latest* price.
 
@@ -77,13 +105,13 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Total shares after = your shares ÷ your target fraction; VC shares = total − yours; price = investment ÷ VC shares; post-money = total × price (check with investment ÷ fraction sold).
+**Plan.** "You insist on still owning 64%" fixes a *target percentage*, so work backwards: total shares after = your shares ÷ your target fraction; VC shares = total − yours; price = investment ÷ VC shares; post-money = total × price (check with investment ÷ fraction sold).
 
 **Execute.**
 
-(a) Total $= 8{,}000{,}000 / 0.64 = 12{,}500{,}000$ shares. VC shares $= 12{,}500{,}000 - 8{,}000{,}000 = 4{,}500{,}000$ (that is 36% ✓). Price $= 2{,}000{,}000 / 4{,}500{,}000 = \$0.4444$ per share.
+(a) Total $= 8{,}000{,}000 / 0.64 = 12{,}500{,}000$ shares. VC shares $= 12{,}500{,}000 - 8{,}000{,}000 = 4{,}500{,}000$ (that is 36% ✓). Price $= 2{,}000{,}000 / 4{,}500{,}000 = \text{\$}0.4444$ per share.
 
-(b) Post-money $= 12{,}500{,}000 \times 0.4444 = \$5{,}555{,}556$. Shortcut: $2{,}000{,}000 / 0.36 = \$5{,}555{,}556$ ✓. Pre-money $= 8{,}000{,}000 \times 0.4444 = \$3{,}555{,}556$.
+(b) Post-money $= 12{,}500{,}000 \times 0.4444 = \text{\$}5{,}555{,}556$. Shortcut: $2{,}000{,}000 / 0.36 = \text{\$}5{,}555{,}556$ ✓. Pre-money $= 8{,}000{,}000 \times 0.4444 = \text{\$}3{,}555{,}556$.
 
 **Evaluate.** Fixing your ownership at 64% fixes the price: the VC must accept paying about \$0.44 per share. If the VC thinks the firm is worth less, it will demand more shares and your 64% is not achievable.
 
@@ -96,13 +124,13 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Price = investment ÷ new shares; post-money = total × price; dilution = 1 − (your shares ÷ total); dilution per \$ = dilution ÷ money raised.
+**Plan.** Two offers and the words "dilution per \$1 million" call for the comparison set: price = investment ÷ new shares; post-money = total × price; dilution = 1 − (your shares ÷ total); dilution per \$ = dilution ÷ money raised.
 
 **Execute.**
 
-*Offer A:* price $= 3{,}600{,}000 / 1{,}200{,}000 = \$3.00$; total $= 7{,}200{,}000$; post-money $= 7{,}200{,}000 \times 3 = \$21{,}600{,}000$; your fraction $= 6.0/7.2 = 0.8333$; dilution $= 16.67\%$; per \$1M $= 16.67\%/3.6 = 4.63\%$ per million.
+*Offer A:* price $= 3{,}600{,}000 / 1{,}200{,}000 = \text{\$}3.00$; total $= 7{,}200{,}000$; post-money $= 7{,}200{,}000 \times 3 = \text{\$}21{,}600{,}000$; your fraction $= 6.0/7.2 = 0.8333$; dilution $= 16.67\%$; per \$1M $= 16.67\%/3.6 = 4.63\%$ per million.
 
-*Offer B:* price $= 2{,}400{,}000 / 600{,}000 = \$4.00$; total $= 6{,}600{,}000$; post-money $= 6{,}600{,}000 \times 4 = \$26{,}400{,}000$; your fraction $= 6.0/6.6 = 0.9091$; dilution $= 9.09\%$; per \$1M $= 9.09\%/2.4 = 3.79\%$ per million.
+*Offer B:* price $= 2{,}400{,}000 / 600{,}000 = \text{\$}4.00$; total $= 6{,}600{,}000$; post-money $= 6{,}600{,}000 \times 4 = \text{\$}26{,}400{,}000$; your fraction $= 6.0/6.6 = 0.9091$; dilution $= 9.09\%$; per \$1M $= 9.09\%/2.4 = 3.79\%$ per million.
 
 **Evaluate.** Offer B values the company higher (\$4 vs \$3 a share), so it costs you less ownership per dollar raised (3.79% vs 4.63% per million). Offer A brings in more money in total, so the choice also depends on how much cash you actually need.
 
@@ -115,15 +143,15 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Equity value = average P/E × earnings; price = equity value ÷ shares *after* the IPO; your fraction = your shares ÷ shares after; gross proceeds = new shares × price.
+**Plan.** "P/E ratios of similar IPOs" and "earnings last year" signal pricing by comparables: equity value = average P/E × earnings; price = equity value ÷ shares *after* the IPO; your fraction = your shares ÷ shares after; gross proceeds = new shares × price.
 
 **Execute.**
 
-(a) Average P/E $= (18 + 22 + 20)/3 = 20.0$. Equity value $= 20 \times 4{,}200{,}000 = \$84{,}000{,}000$. Shares after $= 6{,}000{,}000 + 4{,}500{,}000 = 10{,}500{,}000$. Price $= 84{,}000{,}000 / 10{,}500{,}000 = \$8.00$.
+(a) Average P/E $= (18 + 22 + 20)/3 = 20.0$. Equity value $= 20 \times 4{,}200{,}000 = \text{\$}84{,}000{,}000$. Shares after $= 6{,}000{,}000 + 4{,}500{,}000 = 10{,}500{,}000$. Price $= 84{,}000{,}000 / 10{,}500{,}000 = \text{\$}8.00$.
 
 (b) Your stake $= 2{,}400{,}000 / 10{,}500{,}000 = 22.86\%$ (down from $2.4/6 = 40\%$).
 
-(c) Gross proceeds $= 4{,}500{,}000 \times 8 = \$36{,}000{,}000$.
+(c) Gross proceeds $= 4{,}500{,}000 \times 8 = \text{\$}36{,}000{,}000$.
 
 **Evaluate.** A comparables valuation only gives the underwriters a starting price range; the road show and book building determine the final offer price.
 
@@ -136,13 +164,13 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Gross = price × shares; spread = s × gross; net = gross × (1 − s). Compare net price per share.
+**Plan.** "Offer price" with a "spread" and "what are the net proceeds" is the net-proceeds formula, and two underwriters means compare the net price per share: gross = price × shares; spread = s × gross; net = gross × (1 − s).
 
 **Execute.**
 
-(a) Gross $= 16 \times 3{,}500{,}000 = \$56{,}000{,}000$. Spread $= 0.07 \times 56\text{M} = \$3{,}920{,}000$. Net $= 56\text{M} \times 0.93 = \$52{,}080{,}000$.
+(a) Gross $= 16 \times 3{,}500{,}000 = \text{\$}56{,}000{,}000$. Spread $= 0.07 \times 56\text{M} = \text{\$}3{,}920{,}000$. Net $= 56\text{M} \times 0.93 = \text{\$}52{,}080{,}000$.
 
-(b) Net price A $= 16.00 \times 0.93 = \$14.88$. Net price B $= 15.40 \times 0.96 = \$14.784$. A is better by \$0.096 per share, i.e. $52{,}080{,}000 - 51{,}744{,}000 = \$336{,}000$ in total.
+(b) Net price A $= 16.00 \times 0.93 = \text{\$}14.88$. Net price B $= 15.40 \times 0.96 = \text{\$}14.784$. A is better by \$0.096 per share, i.e. $52{,}080{,}000 - 51{,}744{,}000 = \text{\$}336{,}000$ in total.
 
 **Evaluate.** Unlike lesson 05's example, here the higher headline price wins despite the bigger spread. Never decide from the fee alone: compute the net price.
 
@@ -155,9 +183,9 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Compute firm-commitment net proceeds; set auction net proceeds equal and solve for the price.
+**Plan.** "Below what auction price would you prefer the firm commitment" is a break-even question: compute firm-commitment net proceeds; set auction net proceeds equal and solve for the price.
 
-**Execute.** Net (firm commitment) $= 22 \times 0.93 \times 4{,}000{,}000 = \$81{,}840{,}000$. Auction: $X \times 0.95 \times 4{,}000{,}000 = 81{,}840{,}000 \Rightarrow X = 81{,}840{,}000 / 3{,}800{,}000 = \$21.5368 \approx \$21.54$.
+**Execute.** Net (firm commitment) $= 22 \times 0.93 \times 4{,}000{,}000 = \text{\$}81{,}840{,}000$. Auction: $X \times 0.95 \times 4{,}000{,}000 = 81{,}840{,}000 \Rightarrow X = 81{,}840{,}000 / 3{,}800{,}000 = \text{\$}21.5368 \approx \text{\$}21.54$.
 
 **Evaluate.** If you expect the auction to clear above \$21.54 the lower fee wins; below it, pay the 7% and take the guaranteed \$22.00. The firm commitment also removes the risk of a failed sale.
 
@@ -170,19 +198,19 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Underpricing = (close − offer) ÷ offer; money left = (close − offer) × shares sold; spread = 0.07 × offer × shares; net = offer × primary shares × 0.93; total cost = spread + money left on the table.
+**Plan.** "Closed its first day at" is the underpricing clue and "total cost of going public" means spread plus money left on the table: underpricing = (close − offer) ÷ offer; money left = (close − offer) × shares sold; spread = 0.07 × offer × shares; net = offer × primary shares × 0.93; total cost = spread + money left on the table.
 
 **Execute.**
 
 (a) Underpricing $= (23.40 - 18.00)/18.00 = 5.40/18 = 30.00\%$.
 
-(b) Money left on the table $= 5.40 \times 8{,}000{,}000 = \$43{,}200{,}000$; the firm's part $= 5.40 \times 6{,}000{,}000 = \$32{,}400{,}000$ (the selling investors' part is $\$10{,}800{,}000$).
+(b) Money left on the table $= 5.40 \times 8{,}000{,}000 = \text{\$}43{,}200{,}000$; the firm's part $= 5.40 \times 6{,}000{,}000 = \text{\$}32{,}400{,}000$ (the selling investors' part is $\text{\$}10{,}800{,}000$).
 
-(c) Spread $= 0.07 \times 18 \times 8{,}000{,}000 = \$10{,}080{,}000$ (of which $0.07 \times 18 \times 6\text{M} = \$7{,}560{,}000$ falls on the firm).
+(c) Spread $= 0.07 \times 18 \times 8{,}000{,}000 = \text{\$}10{,}080{,}000$ (of which $0.07 \times 18 \times 6\text{M} = \text{\$}7{,}560{,}000$ falls on the firm).
 
-(d) Firm's net $= 18 \times 6{,}000{,}000 \times 0.93 = \$100{,}440{,}000$ (gross $108{,}000{,}000$).
+(d) Firm's net $= 18 \times 6{,}000{,}000 \times 0.93 = \text{\$}100{,}440{,}000$ (gross $108{,}000{,}000$).
 
-(e) Total cost $= 10{,}080{,}000 + 43{,}200{,}000 = \$53{,}280{,}000$.
+(e) Total cost $= 10{,}080{,}000 + 43{,}200{,}000 = \text{\$}53{,}280{,}000$.
 
 **Evaluate.** The visible fee is \$10 million; the invisible underpricing cost is four times larger. Priced at \$23.40 the firm could have raised \$32.4 million more from the same 6 million shares, or sold fewer shares for the same money.
 
@@ -206,13 +234,13 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Accumulate demand from the top price down; the offer price is the highest price at which cumulative demand ≥ shares offered.
+**Plan.** A table of bids at different prices means an auction IPO: accumulate demand from the top price down; the offer price is the highest price at which cumulative demand ≥ shares offered.
 
 **Execute.** Cumulative demand: \$20.00 → 150,000; \$19.50 → 550,000; \$19.00 → 1,200,000; \$18.50 → 2,100,000; \$18.00 → 3,300,000; \$17.50 → 4,800,000.
 
-(a) 2,000,000 shares are first covered at **\$18.50** (cumulative 2,100,000). Proceeds $= 18.50 \times 2{,}000{,}000 = \$37{,}000{,}000$ (before any fee). All winning bidders pay \$18.50, including those who bid \$20.
+(a) 2,000,000 shares are first covered at **\$18.50** (cumulative 2,100,000). Proceeds $= 18.50 \times 2{,}000{,}000 = \text{\$}37{,}000{,}000$ (before any fee). All winning bidders pay \$18.50, including those who bid \$20.
 
-(b) 2,500,000 shares require going down to **\$18.00** (cumulative 3,300,000). Proceeds $= 18 \times 2{,}500{,}000 = \$45{,}000{,}000$.
+(b) 2,500,000 shares require going down to **\$18.00** (cumulative 3,300,000). Proceeds $= 18 \times 2{,}500{,}000 = \text{\$}45{,}000{,}000$.
 
 **Evaluate.** Selling more shares forces a lower clearing price: the extra 500,000 shares cost \$0.50 on every share sold.
 
@@ -225,7 +253,7 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Net = price × shares × (1 − fee) for each seller; new price = €36 × (1 − 0.025).
+**Plan.** "Primary shares plus secondary shares" with a fee asks who receives what: net = price × shares × (1 − fee) for each seller, the firm getting only the primary part; a price fall on announcement gives a new price = €36 × (1 − 0.025).
 
 **Execute.**
 
@@ -248,7 +276,7 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Shares = net target ÷ [price × (1 − fee)], rounded up; new price = 40 × 0.97; ownership = 8M ÷ (8M + new shares).
+**Plan.** "Needs €60 million *net*" and "how many shares must it sell" turn the net-proceeds formula around: shares = net target ÷ [price × (1 − fee)], rounded up; new price = 40 × 0.97; ownership = 8M ÷ (8M + new shares).
 
 **Execute.**
 
@@ -269,7 +297,7 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** New shares = old ÷ 6; raised = new × €24; $P_{\text{ex}} = (n P_{\text{cum}} + S)/(n+1)$; right $= (P_{\text{cum}} - S)/(n+1)$; wealth check.
+**Plan.** "Six rights plus €24 buy one new share" is a rights issue: new shares = old ÷ 6; raised = new × €24; the ex-rights price $P_{\text{ex}} = (n P_{\text{cum}} + S)/(n+1)$; right $= (P_{\text{cum}} - S)/(n+1)$; wealth check.
 
 **Execute.**
 
@@ -292,9 +320,9 @@ Fourteen problems modelled on the module-guide set (problems 1, 2, 3, 4, 9, 14, 
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Shares you must keep = 0.501 × total shares (the total does not change in a secondary sale); sellable = your shares − shares kept.
+**Plan.** "Secondary offering" and "keep at least 50.1% of the votes" mean the share count is fixed and only your holding changes: shares you must keep = 0.501 × total shares; sellable = your shares − shares kept.
 
-**Execute.** Keep $0.501 \times 15{,}000{,}000 = 7{,}515{,}000$ shares. Sellable $= 9{,}000{,}000 - 7{,}515{,}000 = 1{,}485{,}000$ shares. Proceeds $= 1{,}485{,}000 \times 20 = \$29{,}700{,}000$ to you. The firm receives **nothing**: no new shares are created.
+**Execute.** Keep $0.501 \times 15{,}000{,}000 = 7{,}515{,}000$ shares. Sellable $= 9{,}000{,}000 - 7{,}515{,}000 = 1{,}485{,}000$ shares. Proceeds $= 1{,}485{,}000 \times 20 = \text{\$}29{,}700{,}000$ to you. The firm receives **nothing**: no new shares are created.
 
 **Evaluate.** Because the sale is secondary, the share count stays at 15 million and only your stake falls (from 60% to 50.1%). Had the firm issued primary shares instead, the total would have grown and your 50.1% test would have required a different calculation.
 

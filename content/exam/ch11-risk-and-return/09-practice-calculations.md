@@ -2,13 +2,32 @@
 
 Twelve problems modelled on module-guide problems 1–7, 9, 12–16, 18 and 25 and on the mock exams, with new numbers. Work each one on paper before opening the solution. Order is easy to hard. Intermediate results to 4 decimals, final answers to 2 decimals or as a percentage.
 
+## Which formula? Read the question's clue words
+
+Before you compute anything, find the clue in the question, name the formula, and write its first line. Every calculation in this chapter is one of these.
+
+| Clue words in the question | Formula to reach for | First line to write on paper |
+|---|---|---|
+| "bought at … paid a dividend of … sold at …", "return on the investment" | Realized return, Eq. 11.1 | $R = (Div + P_1 - P_0)/P_0$ |
+| "dividend yield", "capital gain (yield)", "split the return" | The two pieces of Eq. 11.1 | $Div/P_0$ and $(P_1 - P_0)/P_0$; check they add to $R$ |
+| "what price … to earn a return of X%", "most you should pay" | Eq. 11.1 solved for a price | $P_1 = P_0(1+R) - Div$ or $P_0 = (Div + P_1)/(1+R)$ |
+| "… shares of A at … and … shares of B at …", "return on your portfolio" | Portfolio return | $V_{\text{start}} = \sum(\text{shares} \times \text{price})$, then $V_{\text{end}}/V_{\text{start}} - 1$ |
+| a table of quarterly prices and dividends, "return for the year" | Compound the period returns, Eq. 11.2 | $1 + R = (1+R_1)(1+R_2)(1+R_3)(1+R_4)$ |
+| a list of past yearly returns, "average", "variance", "standard deviation", "from this sample" | Eq. 11.3 to 11.5 with $T-1$ | $\bar{R} = \frac{1}{T}\sum R_t$, then the deviation table |
+| "arithmetic and geometric average", "what did €100 grow to", "actually earned per year" | Arithmetic average and the formula-sheet geometric average | $\prod(1+R_t)$, then $[\;]^{1/T} - 1$ |
+| "X% probability of a return of …", "type S / type I firms" | Probability-weighted $E[R]$ and $\mathrm{Var}(R)$, then the $\sqrt{N}$ rule | $E[R] = \sum p_R R$; type I: $\mathrm{SD}/\sqrt{N}$; type S: unchanged |
+| "95% prediction (confidence) interval for next year", "95% confident of not losing more than …" | Eq. 11.6 | $\bar{R} \pm 2 \times \mathrm{SD}$; compare the lower limit with the loss limit |
+| "how accurate is the estimate of the expected return", "… years of data", "standard error" | Standard error | $\mathrm{SE} = \mathrm{SD}/\sqrt{T}$, then $\bar{R} \pm 2 \times \mathrm{SE}$ |
+| "N independent loans of … each versus one loan of …", "which bank" | Expected payoff and $\sqrt{N}$ scaling of independent risks | one loan: $\mathrm{SD} = L\sqrt{p(1-p)}$; $N$ loans: $\sqrt{N} \times$ that |
+| two stocks' yearly returns and "a portfolio with 50% in each" | Build the portfolio's return year by year, then Eq. 11.3 to 11.5 | $R_{P,t} = 0.5 R_{A,t} + 0.5 R_{B,t}$ for every year |
+
 <div class="question">
 
 **Question 1 (realized return and its two parts; problems 1–2).** One year ago you bought a share for €42. Today it paid a dividend of €1.20 and you sold it for €45.30. What was your realized return? How much of it was dividend yield and how much capital gain yield?
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Use Eq. 11.1 with $P_t = 42$, $Div_{t+1} = 1.20$, $P_{t+1} = 45.30$; then split.
+**Plan.** The question gives a purchase price, a dividend and a sale price and asks for the return, so this is the total-return formula, Eq. 11.1, with $P_t = 42$, $Div_{t+1} = 1.20$, $P_{t+1} = 45.30$; then split it into the two yields.
 
 **Execute.**
 
@@ -27,9 +46,9 @@ Dividend yield $= 1.20/42 = 0.0286 = 2.86\%$. Capital gain yield $= (45.30 - 42)
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Recompute only the piece that depends on the sale price.
+**Plan.** Same clue words as Question 1 (purchase price, dividend, sale price), so it is Eq. 11.1 again; only the sale price changed, so recompute only the piece that depends on it.
 
-**Execute.** (a) Capital gain yield $= (39.50 - 42)/42 = -2.50/42 = -0.0595 = -5.95\%$. It changed because the end price changed. (b) Dividend yield $= 1.20/42 = 2.86\%$, unchanged: the dividend and the purchase price are the same. (c) Total $= 2.86\% - 5.95\% = -3.10\%$, or directly $(1.20 + 39.50 - 42)/42 = -1.30/42 = -3.10\%$.
+**Execute.** (a) Capital gain yield $= (39.50 - 42)/42 = -2.50/42 = -0.0595 = -5.95\%$. It changed because the end price changed. (b) Dividend yield $= 1.20/42 = 2.86\%$, unchanged: the dividend and the purchase price are the same. (c) Total $= (1.20 + 39.50 - 42)/42 = -1.30/42 = -0.0310 = -3.10\%$; from the rounded parts, $2.86\% - 5.95\% = -3.09\%$ (rounding).
 
 **Evaluate.** The dividend softened the loss but did not cover it; the realized return is negative.
 
@@ -42,7 +61,7 @@ Dividend yield $= 1.20/42 = 0.0286 = 2.86\%$. Capital gain yield $= (45.30 - 42)
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Rearrange Eq. 11.1 for the unknown price.
+**Plan.** "What must the price be to earn 12%" and "the most you should pay" are the clues for Eq. 11.1 solved for a price: $P_1 = P_0(1+R) - Div$ in (a), $P_0 = (Div + P_1)/(1+R)$ in (b).
 
 **Execute.** (a) $0.12 = (0.90 + P_1 - 36)/36 \Rightarrow 0.90 + P_1 - 36 = 4.32 \Rightarrow P_1 = 36 + 4.32 - 0.90 = 39.42$. Shortcut: $36 \times 1.12 - 0.90 = 40.32 - 0.90 = €39.42$.
 
@@ -59,7 +78,7 @@ Dividend yield $= 1.20/42 = 0.0286 = 2.86\%$. Capital gain yield $= (45.30 - 42)
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Weights = value of each holding / total value. Portfolio return = weighted average of returns, or ending value / starting value − 1.
+**Plan.** "… shares of Alpha at … and … shares of Beta at …, return on your portfolio" is the portfolio-return clue. Weights = value of each holding / total value. Portfolio return = weighted average of returns, or ending value / starting value − 1.
 
 **Execute.** (a) Alpha $150 \times 24 = \$3{,}600$; Beta $80 \times 45 = \$3{,}600$; total $\$7{,}200$. Weights $0.50$ and $0.50$.
 
@@ -88,7 +107,7 @@ By values: ending $150 \times 27 + 80 \times 42 = 4{,}050 + 3{,}360 = \$7{,}410$
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Eq. 11.1 per quarter with the start-of-quarter price as denominator; then Eq. 11.2 to compound.
+**Plan.** A table of quarterly prices and dividends with "return for the year" means: Eq. 11.1 per quarter with the start-of-quarter price as denominator, then Eq. 11.2 to compound.
 
 **Execute.** (a)
 
@@ -114,7 +133,7 @@ By values: ending $150 \times 27 + 80 \times 42 = 4{,}050 + 3{,}360 = \$7{,}410$
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Eq. 11.3, then Eq. 11.4 with $T - 1 = 4$, then Eq. 11.5.
+**Plan.** A list of past yearly returns and the words "average, variance, standard deviation" call for Eq. 11.3, then Eq. 11.4 with $T - 1 = 4$, then Eq. 11.5.
 
 **Execute.** (a) $\bar{R} = (0.06 - 0.12 + 0.21 + 0.09 + 0.01)/5 = 0.25/5 = 0.05 = 5\%$.
 
@@ -144,7 +163,7 @@ $\mathrm{Var}(R) = 0.0578/(5 - 1) = 0.01445$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** (a) Eq. 11.3. (b) Product of $(1 + R_t)$, sixth root, minus 1. (c) €100 times the product. (d) Theory from lesson 03.
+**Plan.** "Arithmetic average, geometric average, what did €100 grow to" is the two-averages clue. (a) Eq. 11.3. (b) Product of $(1 + R_t)$, sixth root, minus 1 (formula sheet). (c) €100 times the product. (d) Theory from lesson 03.
 
 **Execute.** (a) Sum $= 0.15 - 0.20 + 0.30 + 0.05 - 0.08 + 0.12 = 0.34$; $\bar{R} = 0.34/6 = 0.0567 = 5.67\%$.
 
@@ -165,7 +184,7 @@ $\mathrm{Var}(R) = 0.0578/(5 - 1) = 0.01445$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Probability-weighted mean and variance; then the $\sqrt{N}$ rule for independent risks and "no change" for common risks.
+**Plan.** "60% chance of … 40% chance of …" means a probability distribution, so use the probability-weighted mean and variance; "type I / type S" then calls for the $\sqrt{N}$ rule for independent risks and "no change" for common risks.
 
 **Execute.** (a) $E[R] = 0.6(0.25) + 0.4(-0.15) = 0.15 - 0.06 = 0.09 = 9\%$.
 
@@ -194,7 +213,7 @@ $\mathrm{SD}(R) = \sqrt{0.0384} = 0.1960 = 19.60\%$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** (a) Eq. 11.6: $\bar{R} \pm 2\,\mathrm{SD}$. (b) Compare the lower limit with −30%. (c) $\mathrm{SE} = \mathrm{SD}/\sqrt{T}$ and $\bar{R} \pm 2\,\mathrm{SE}$.
+**Plan.** "95% prediction interval for next year" is the Eq. 11.6 clue; "standard error of the estimated average" with "40 years" is the SE clue. (a) Eq. 11.6: $\bar{R} \pm 2\,\mathrm{SD}$. (b) Compare the lower limit with −30%. (c) $\mathrm{SE} = \mathrm{SD}/\sqrt{T}$ and $\bar{R} \pm 2\,\mathrm{SE}$.
 
 **Execute.** (a) $9.4\% - 2(17.8\%) = 9.4\% - 35.6\% = -26.2\%$; $9.4\% + 35.6\% = 45.0\%$. Interval: **−26.2% to +45.0%**.
 
@@ -220,7 +239,7 @@ $\mathrm{SD}(R) = \sqrt{0.0384} = 0.1960 = 19.60\%$.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** Eq. 11.3–11.5 for each stock (divide by $T - 1 = 5$); build the portfolio's yearly returns as $0.5 R_A + 0.5 R_B$ and repeat.
+**Plan.** Two stocks' yearly returns plus "a portfolio with 50% in each" means: Eq. 11.3–11.5 for each stock (divide by $T - 1 = 5$), then build the portfolio's yearly returns as $0.5 R_A + 0.5 R_B$ and repeat.
 
 **Execute.** (a) Stock A: $\bar{R}_A = (3 + 7 - 5 + 4 - 1 + 4)/6 = 12/6 = 2\%$. Deviations (in %): 1, 5, −7, 2, −3, 2; squares (as decimals): 0.0001, 0.0025, 0.0049, 0.0004, 0.0009, 0.0004; sum 0.0092. $\mathrm{Var}_A = 0.0092/5 = 0.00184$; $\mathrm{SD}_A = \sqrt{0.00184} = 0.0429 = 4.29\%$.
 
@@ -241,7 +260,7 @@ Stock B: $\bar{R}_B = (1 - 3 + 9 + 0 + 5 + 0)/6 = 12/6 = 2\%$. Deviations: −1,
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** (a) Expected payoff = total lent × 0.96. (b) For one loan of size $L$: payoff is $L$ or 0, so $\mathrm{SD} = L\sqrt{p(1-p)}$. Independent loans: variances add, so the SD of the total is $\sqrt{N}$ times one loan's SD.
+**Plan.** "50 independent loans versus one loan, which bank" is the two-banks clue: expected payoff, then the $\sqrt{N}$ scaling of independent risks. (a) Expected payoff = total lent × 0.96. (b) For one loan of size $L$: payoff is $L$ or 0, so $\mathrm{SD} = L\sqrt{p(1-p)}$. Independent loans: variances add, so the SD of the total is $\sqrt{N}$ times one loan's SD.
 
 **Execute.** (a) Both: $€100\text{m} \times 0.96 = €96$ million.
 
@@ -262,7 +281,7 @@ Bank B, one €100m loan: $\mathrm{SD} = 100 \times 0.1960 = €19.60$ million.
 
 <details class="solution"><summary>Show solution</summary>
 
-**Plan.** All the chapter's tools in sequence.
+**Plan.** The clues arrive in sequence: a list of yearly returns (Eq. 11.3 to 11.5), "95% prediction interval" (Eq. 11.6), "geometric average and the value of \$1,000" (product of the growth factors), then theory from lessons 03 and 05.
 
 **Execute.** (a) $\bar{R} = 0.157/5 = 0.0314 = 3.1\%$. Squared deviations: 0.000310, 0.016028, 0.000557, 0.161122, 0.054569; sum 0.232585. $\mathrm{Var} = 0.232585/4 = 0.0581$; $\mathrm{SD} = \sqrt{0.0581} = 0.2411 = 24.1\%$.
 

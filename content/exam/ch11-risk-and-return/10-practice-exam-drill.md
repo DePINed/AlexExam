@@ -6,7 +6,10 @@ Set a timer for 30 minutes. Use only the formula sheet (lesson 07 shows what is 
 
 **Question 1 (3 min).** You bought a share for €48. During the year it paid a €0.80 dividend, and you sold it at year-end for €52.40. The realized return is closest to:
 
-A) 9.17%  B) 10.00%  C) 10.83%  D) 11.00%
+A) 9.17%
+B) 10.00%
+C) 10.83%
+D) 11.00%
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -30,11 +33,14 @@ A) 9.17%  B) 10.00%  C) 10.83%  D) 11.00%
 
 **Question 3 (4 min).** A stock's returns over the last four years were 12%, −6%, 18% and 4%. The standard deviation of returns calculated from this sample is closest to:
 
-A) 9.00%  B) 10.39%  C) 10.80%  D) 12.00%
+A) 9.00%
+B) 10.39%
+C) 10.80%
+D) 12.00%
 
 <details class="solution"><summary>Show solution</summary>
 
-**B.** Average $= (0.12 - 0.06 + 0.18 + 0.04)/4 = 0.28/4 = 0.07$. Deviations 0.05, −0.13, 0.11, −0.03; squares 0.0025, 0.0169, 0.0121, 0.0009; sum 0.0324. $\mathrm{Var} = 0.0324/3 = 0.0108$; $\mathrm{SD} = \sqrt{0.0108} = 0.1039 = 10.39\%$. Option A ($\sqrt{0.0324/4}$) is the divide-by-$T$ trap; C is the variance written as a percentage.
+**B.** Average $= (0.12 - 0.06 + 0.18 + 0.04)/4 = 0.28/4 = 0.07$. Deviations 0.05, −0.13, 0.11, −0.03; squares 0.0025, 0.0169, 0.0121, 0.0009; sum 0.0324. $\mathrm{Var} = 0.0324/3 = 0.0108$; $\mathrm{SD} = \sqrt{0.0108} = 0.1039 = 10.39\%$. Option A ($\sqrt{0.0324/4} = 9.00\%$) is the divide-by-$T$ trap; C is the variance 0.0108 with its decimal point mis-shifted; D is just the first return.
 
 </details>
 </div>
@@ -43,11 +49,14 @@ A) 9.00%  B) 10.39%  C) 10.80%  D) 12.00%
 
 **Question 4 (2 min).** A fund's average annual return is 8.2% with a standard deviation of 21.5%. A 95% prediction interval for next year's return is:
 
-A) −13.3% to 29.7%  B) −34.8% to 51.2%  C) −24.8% to 41.2%  D) −43.0% to 59.4%
+A) −13.3% to 29.7%
+B) −34.8% to 51.2%
+C) −24.1% to 40.5%
+D) −43.0% to 43.0%
 
 <details class="solution"><summary>Show solution</summary>
 
-**B.** $8.2\% - 2(21.5\%) = -34.8\%$; $8.2\% + 43.0\% = 51.2\%$. A uses one SD, C uses 1.5 SD, D is $\pm 2\,\mathrm{SD}$ around zero plus other errors.
+**B.** $8.2\% - 2(21.5\%) = -34.8\%$; $8.2\% + 43.0\% = 51.2\%$. A uses one SD ($8.2\% \pm 21.5\%$), C uses 1.5 SD ($8.2\% \pm 32.25\%$), D is $\pm 2\,\mathrm{SD}$ around zero instead of around the average.
 
 </details>
 </div>
@@ -80,7 +89,10 @@ $0.08 = (0.60 + P_1 - 25)/25 \Rightarrow P_1 = 25 \times 1.08 - 0.60 = 27.00 - 0
 
 **Question 7 (2 min).** The risk premium of a security is determined by its ________ risk and does not depend on its ________ risk.
 
-A) total, market  B) systematic, unsystematic  C) diversifiable, systematic  D) firm-specific, idiosyncratic
+A) total, market
+B) systematic, unsystematic
+C) diversifiable, systematic
+D) firm-specific, idiosyncratic
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -106,7 +118,10 @@ A) total, market  B) systematic, unsystematic  C) diversifiable, systematic  D) 
 
 **Question 9 (3 min).** You hold 200 shares of X bought at \$15 and 100 shares of Y bought at \$40. X rises to \$18 and Y falls to \$36. The return on your portfolio is closest to:
 
-A) 5.00%  B) 2.86%  C) −1.43%  D) 10.00%
+A) 5.00%
+B) 2.86%
+C) −1.43%
+D) 10.00%
 
 <details class="solution"><summary>Show solution</summary>
 

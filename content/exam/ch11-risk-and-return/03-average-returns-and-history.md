@@ -4,6 +4,12 @@
 
 One year's return tells you what happened once. To say anything about what a stock or an asset class *tends* to do, you summarise many years into one number: the average annual return. There are two ways to average, and the exam expects you to know both and to know when each is right.
 
+Look at the chart below and compare the *steepness* of the lines rather than their wiggles.
+
+<div data-diagram="growth-of-100"></div>
+
+*Each line is 96 yearly returns compounded together. On this logarithmic scale the overall slope of a line is its geometric (compound) average return per year, and the jaggedness is the volatility that lesson 04 measures. Steeper means higher average return; small stocks are the steepest and the roughest line. (The chart is stylised; the exact end values from the slide are in the table further down.)*
+
 ## Arithmetic average (book Eq. 11.3)
 
 $$
@@ -19,6 +25,12 @@ $$
 $$
 
 Multiply the growth factors $(1 + R_t)$, take the $T$-th root, subtract 1. This is the constant yearly return that would have turned your starting money into your ending money. It describes **what you actually earned per year** over the whole holding period. It is always less than or equal to the arithmetic average, and the gap grows with volatility.
+
+<div class="memo">
+
+**"Arithmetic to forecast, geometric for the past."** The arithmetic average estimates expected return; the geometric (compound annual) return tells how money actually grew, and is always lower when returns vary. If the question says "expect", "next year" or "best estimate", add and divide. If it says "actually earned", "grew from … to …" or asks for an ending value, multiply the $(1+R)$s.
+
+</div>
 
 <div class="key">
 
@@ -46,6 +58,12 @@ Why such a gap (8.05% vs 3.18%)? The −50% year. Losing half requires a +100% y
 
 </div>
 
+<div class="memo">
+
+**"Lose half, need double."** A −50% year followed by +50% leaves you at 75 cents on the euro: arithmetic average 0%, geometric average $\sqrt{0.5 \times 1.5} - 1 = -13.4\%$. That is *why* the geometric average is lower whenever returns vary, and why the gap is biggest for the wildest series (small stocks).
+
+</div>
+
 <div class="tip">
 
 **Exam habit: which average?** If the question says "what return should you expect next year" or "best estimate of the expected return" → **arithmetic**. If it says "what did you actually earn per year", "the return that would have grown your money from A to B", or asks for the ending value → **geometric** (or just the product of the growth factors). Problem 17 in the book asks exactly this: the arithmetic average assumes you reset your investment each year; the geometric average represents how the investment actually performed.
@@ -65,14 +83,49 @@ The slides show the value of \$100 invested at the end of 1925 in five portfolio
 | Treasury bills | about \$2,150 | 3.3% | 3.1% |
 | CPI (inflation) | about \$1,560 | | |
 
-Three things the examiner wants you to take from this (both mock exams ask them as true/false):
+*Study tip: cover the three right-hand columns and reproduce the ranking plus the four averages (18.6, 12.2, 6.2, 3.3) from memory. Both mock exams test the ranking as true/false.*
+
+Three things the examiner wants you to take from this:
 
 1. **Ranking.** Over the long run, small stocks earned the highest return, then large stocks (S&P 500), then corporate bonds, then Treasury bills. Stocks beat bonds on average.
-2. **Trade-off.** The ranking by return is exactly the ranking by volatility. Small stocks lost 92% in 1928–32 and 67% in 2007–09; T-bills never had a losing year. Investors demand a higher return for investments with larger fluctuations **because they do not like risk** (they are **risk averse**). Critical-thinking question 1: the historical relation between volatility and return tells us investors are risk averse.
+2. **Trade-off.** The ranking by return is exactly the ranking by volatility. The slide's own annotations: small stocks lost 92% in 1928–32 (the S&P 500 lost 84%) and 67% in 2007–09 (S&P 500: 51%); T-bills never had a losing year. Investors demand a higher return for investments with larger fluctuations **because they do not like risk** (they are **risk averse**). Critical-thinking question 1: the historical relation between volatility and return tells us investors are risk averse.
 3. **Averages hide the ride.** The arithmetic average of the S&P 500 is 12.2%, but \$100 growing to \$1,273,189 over 96 years corresponds to a geometric average of only about 10.3% per year. The lecturer's slide quotes "approximately 10%" for the long-run US stock market; both numbers are right, they just answer different questions.
+
+<div class="memo">
+
+**The history ladder: "Smaller is scarier, corporates calmer, T-bills tame."** Small stocks > large stocks (S&P 500) > corporate bonds > Treasury bills, in average return AND in volatility. One ladder, two rankings, same order: that is the risk–return trade-off, and it exists because investors are risk averse.
+
+</div>
+
+<div class="memo">
+
+**"12 on average, 10 in your pocket."** For the S&P 500, 12.2% is the arithmetic average (use it to forecast a year); about 10% is the geometric average (what \$100 actually compounded at, the slide's "approximately 10%"). When two sources quote different long-run stock returns, this is usually why.
+
+</div>
 
 <div class="warn">
 
 **Do not over-read the "T-bills are safe" story.** T-bills had no negative *nominal* years, but their line barely stays above the CPI line: after inflation they earned almost nothing. "Low risk" in this chapter means low volatility of returns, not protection of purchasing power.
 
+</div>
+
+<div class="recall">
+
+Answer on paper, from memory, before opening the answers.
+
+1. Write both average formulas and say in one phrase what each is for.
+2. Two years: +20% then −20%. Arithmetic average? Geometric average? How much of your money is left?
+3. Rank the four asset classes by average return 1926–2021 and give the four numbers.
+4. Is the ranking by volatility the same? What does that tell you about investors?
+5. A friend says "the S&P 500 returned 12% a year, so \$100 should have become $100 \times 1.122^{96}$". What is wrong?
+
+<details class="solution"><summary>Show answers</summary>
+
+1. Arithmetic $\bar{R} = \frac{1}{T}\sum R_t$: to forecast / estimate the expected return. Geometric $[\prod(1+R_t)]^{1/T} - 1$: what you actually earned per year.
+2. Arithmetic $0\%$. Geometric $\sqrt{1.20 \times 0.80} - 1 = \sqrt{0.96} - 1 = -2.02\%$. You have 96% of your money left.
+3. Small stocks 18.6% > S&P 500 12.2% > corporate bonds 6.2% > Treasury bills 3.3%.
+4. Yes (38.6% > 19.7% > 6.3% > 3.1%): higher return came with higher volatility, so investors are risk averse and demand a premium for fluctuations.
+5. 12.2% is the arithmetic average; money compounds at the geometric average (about 10.3%), which gives the actual \$1.27 million. Growing at the arithmetic rate overstates the ending value.
+
+</details>
 </div>

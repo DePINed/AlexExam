@@ -2,14 +2,26 @@
 
 ## The idea in plain language
 
-Risk is the possibility that the return turns out different from what you expected (critical-thinking question 4). To measure it you need two numbers: the centre of the possible outcomes (the **expected return**) and how widely the outcomes spread around that centre (the **variance**, and its square root the **standard deviation**, which in finance is called **volatility**).
+Risk is the possibility that the return turns out different from what you expected (critical-thinking question 4; slide 2: "the uncertainty surrounding future investment returns, including the possibility of losses"). To measure it you need two numbers: the centre of the possible outcomes (the **expected return**) and how widely the outcomes spread around that centre (the **variance**, and its square root the **standard deviation**, which in finance is called **volatility**).
 
 There are two settings, and the exam uses both:
 
 - **A probability distribution.** You are told the possible returns and their probabilities (for example "70% chance of +20%, 30% chance of −30%"). This is the type S / type I setting from the mock exam.
 - **Historical data.** You are given a list of past yearly returns and asked for the average, variance and standard deviation. This is the Ford / S&P 500 setting.
 
-The logic is identical; only the weights differ (probabilities in the first case, $1/(T-1)$ in the second).
+The logic is identical: find the centre, measure the squared distances from it, average those squared distances, take the square root. Only the weights differ. With a distribution the probabilities are the weights. With historical data every year gets the same weight: $1/T$ for the average, and $1/(T-1)$ for the variance (the reason is explained below).
+
+Watch the four moves below on a five-year series before you read the formulas; the formulas are just these moves written down.
+
+<div data-diagram="variance-steps"></div>
+
+*Spread (deviations from the mean), square them, share them out by $T-1$, square-root: the result is the volatility, back in the same units as the returns.*
+
+<div class="memo">
+
+**"Risk is the size of the surprise."** Expected return = the centre you plan around; volatility = how far a typical year lands from that centre. Two investments with the same expected return: the risk-averse investor takes the one with the smaller volatility.
+
+</div>
 
 ## Setting 1: from a probability distribution
 
@@ -45,6 +57,12 @@ So the firm offers 5% on average with a volatility of 22.91%. (The mock's answer
 
 </div>
 
+<div class="memo">
+
+**"Probabilities are the weights, and there is no toll."** With a distribution, multiply each squared deviation by its probability and add; do not divide by anything afterwards and never by $T-1$. Nothing was estimated, so nothing needs correcting.
+
+</div>
+
 ## Setting 2: from historical data (slides Eq. 11.3 to 11.5)
 
 Step 1, average (this estimates the expected return):
@@ -65,7 +83,15 @@ $$
 \mathrm{SD}(R) = \sqrt{\mathrm{Var}(R)}
 $$
 
-Why $T - 1$? Because you estimated the mean from the same data. The deviations from the sample mean are a little smaller than the deviations from the true (unknown) mean would be, and dividing by $T-1$ corrects for that. The mock exam says "calculated from this sample" for exactly this reason, and the answer options are built so that dividing by $T$ gives a wrong option. **Always use $T - 1$ for historical data.**
+Why $T - 1$? Because you estimated the mean from the same data. The deviations from the sample mean are a little smaller than the deviations from the true (unknown) mean would be, and dividing by $T-1$ corrects for that. The mock exam says "calculated from this sample" for exactly this reason. **Always use $T - 1$ for historical data.**
+
+<div class="memo">
+
+**Variance in four moves: "Spread, Square, Share, Square-root".** Deviations from the mean, square them, share them out by $T-1$ (you lose one for the mean), square-root to get volatility. Volatility speaks the same language as returns (%), variance does not (%²).
+
+</div>
+
+*Study tip: write the four moves and the three formulas from memory three times before you open the practice set. The method marks are in the table, not in the final number.*
 
 <div class="key">
 
@@ -96,7 +122,7 @@ $\mathrm{Var}(R) = 0.232585 / (5 - 1) = 0.0581$ and $\mathrm{SD}(R) = \sqrt{0.05
 
 Average $= (0.20 + 0.30 + 0.30 + 0.20)/4 = 0.25$. Every deviation is $\pm 0.05$, squared $0.0025$, sum $0.0100$.
 
-$\mathrm{Var} = 0.0100/(4-1) = 0.003333$; $\mathrm{SD} = \sqrt{0.003333} = 0.0577 = 5.77\%$ (answer A). Dividing by 4 instead gives 5.00% (option C), the trap.
+$\mathrm{Var} = 0.0100/(4-1) = 0.003333$; $\mathrm{SD} = \sqrt{0.003333} = 0.0577 = 5.77\%$ (answer A). Dividing by 4 instead gives 5.00%, which is not among the options at all (the mock's distractors are 5.20%, 6.06% and 4.62%); if your answer is not on the list, check your divisor first.
 
 </div>
 
@@ -118,6 +144,12 @@ $\mathrm{Var} = 0.0100/(4-1) = 0.003333$; $\mathrm{SD} = \sqrt{0.003333} = 0.057
 - Two assets with the same average but different volatility: the one with lower volatility is preferred by a risk-averse investor.
 - Slide 13's five-step recipe is your exam checklist: (1) mean, (2) deviations, (3) square them, (4) average the squares (divide by $T-1$ for a sample), (5) square root.
 
+<div class="memo">
+
+**"Decimals in, percent out."** Work the whole table in decimals ($14\%$ is $0.14$, its square is $0.0196$). Report the variance as that decimal (0.0187) and only the SD as a percentage (13.66%). If a variance ever looks like "1.87%" or "186.7", you mixed the units.
+
+</div>
+
 <div class="warn">
 
 **Common mistakes.**
@@ -132,4 +164,25 @@ $\mathrm{Var} = 0.0100/(4-1) = 0.003333$; $\mathrm{SD} = \sqrt{0.003333} = 0.057
 
 **Exam habit.** Draw the table every time: one row per year (or per outcome), columns for the return, the deviation, the squared deviation (and the probability-weighted square if it is a distribution). Total the last column, divide by $T-1$ (or not, for a distribution), square-root. The table is where the method marks are.
 
+</div>
+
+<div class="recall">
+
+Answer on paper, from memory, before opening the answers.
+
+1. Say the four moves of the variance, and write the three historical formulas (average, variance, SD).
+2. Three yearly returns: 10%, 0%, 20%. Average, variance and volatility?
+3. A stock returns +30% or −10%, each with probability 0.5. Expected return and volatility?
+4. Why $T-1$ for history but not for a distribution?
+5. A classmate writes "variance = 2.25%, SD = 1.5%". Which number is wrong and what should it be?
+
+<details class="solution"><summary>Show answers</summary>
+
+1. Spread, Square, Share, Square-root. $\bar{R} = \frac{1}{T}\sum R_t$; $\mathrm{Var}(R) = \frac{1}{T-1}\sum (R_t - \bar{R})^2$; $\mathrm{SD}(R) = \sqrt{\mathrm{Var}(R)}$.
+2. Average $0.30/3 = 10\%$; deviations $0, -0.10, 0.10$; squares sum $0.02$; $\mathrm{Var} = 0.02/2 = 0.01$; $\mathrm{SD} = 10\%$.
+3. $E[R] = 0.5(0.30) + 0.5(-0.10) = 10\%$; deviations $\pm 0.20$, squares $0.04$; $\mathrm{Var} = 0.04$; $\mathrm{SD} = 20\%$.
+4. With history the mean was estimated from the same data, so you lose one degree of freedom; with a distribution the probabilities are the weights and nothing was estimated.
+5. The SD. A variance of 0.0225 gives $\mathrm{SD} = \sqrt{0.0225} = 15\%$; and the variance should be written 0.0225, not "2.25%".
+
+</details>
 </div>
