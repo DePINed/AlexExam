@@ -106,7 +106,7 @@ A) a domestic bond B) a foreign bond C) a Eurobond D) a global bond
 
 <details class="solution"><summary>Show solution</summary>
 
-A public offering is registered and publicly traded; a private offering is not traded. Because it is not public, the private offering avoids the **cost and delay of registration** with the securities regulator (and the public prospectus). The price of that saving is **illiquidity**: the lender cannot easily sell the debt on.
+A public offering is registered and publicly traded; a private offering is not traded. Because it is not public, the private offering avoids the **cost and delay of registration** with the securities regulator (and the public prospectus; a private placement often uses a simple promissory note instead of an indenture). The price of that saving is **illiquidity**: the lender cannot easily sell the debt on. Despite that, the book notes the private debt market is *larger* than the public one.
 
 </details>
 </div>
@@ -214,8 +214,8 @@ The option to convert into shares is **valuable to bondholders**, so they are wi
 <details class="solution"><summary>Show solution</summary>
 
 - **Treasury bills:** maturity of one year or less; pure discount (zero-coupon) bonds.
-- **Treasury notes:** maturities of 2 to 10 years; semiannual coupons.
-- **Treasury bonds:** maturities of 20 to 30 years; semiannual coupons.
+- **Treasury notes:** maturities of 2 to 10 years (book: original maturity 1 to 10 years); semiannual coupons.
+- **Treasury bonds:** maturities of 20 to 30 years (book: longer than 10 years, currently only 30-year "long bonds"); semiannual coupons.
 - **TIPS:** principal adjusted with the CPI, coupons paid on the adjusted principal; final payment is the greater of adjusted and original face value (protected against deflation).
 
 </details>

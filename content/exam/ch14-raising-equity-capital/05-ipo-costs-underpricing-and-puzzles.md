@@ -4,7 +4,7 @@ Going public is expensive in two ways. One cost is written on the invoice (the *
 
 ## 1. The underwriting spread
 
-In a firm-commitment IPO the underwriter buys the shares from the company at a discount to the offer price and resells them at the offer price. That discount is the **underwriting spread** (also called the gross spread or underwriting fee). It is quoted as a percentage of the offer price and, remarkably, is **about 7%** for almost all US IPOs of ordinary size (the first number in the "7, 15, 180" hook from lesson 04). The umbrella word for everything an issue costs, the spread plus the legal, accounting and registration fees, is **flotation costs** (standard term; may not be on the slides); they are the reason a firm never receives the full offer price for its new shares.
+In a firm-commitment IPO the underwriter buys the shares from the company at a discount to the offer price and resells them at the offer price. That discount is the **underwriting spread** (also called the gross spread or underwriting fee). It is quoted as a percentage of the offer price and, remarkably, is **about 7%** for almost all US IPOs of ordinary size (the first number in the "7, 15, 180" hook from lesson 04). The book's example: RealNetworks' offer price was \$12.50 and the spread \$0.875 a share, exactly 7%, so the underwriters bought at \$11.625 and resold at \$12.50; and Chen and Ritter found almost every issue between \$20 million and \$80 million paid about 7% (so a \$20M issue costs \$1.4M and an \$80M issue \$5.6M). The umbrella word for everything an issue costs, the spread plus the legal, accounting and registration fees, is **flotation costs** (standard term; may not be on the slides); they are the reason a firm never receives the full offer price for its new shares.
 
 $$
 \text{Gross proceeds} = \text{Offer price} \times \text{Shares sold}
@@ -64,7 +64,7 @@ If the auction is expected to clear above \$16.89 you prefer it; below, you pref
 
 ## 2. Underpricing: money left on the table
 
-**Underpricing** means the offer price was set *below* what the market was willing to pay: the share closes its first trading day above the offer price. The book measures it as the first-day return to an investor who bought at the offer price.
+**Underpricing** means the offer price was set *below* what the market was willing to pay: the share closes its first trading day above the offer price. The book measures it as the first-day return to an investor who bought at the offer price. Its numbers: RealNetworks was offered at \$12.50, opened at \$19.375 and closed its first day at \$17.875, so \$5.375 above the offer price; across US IPOs from 1980 to 2012 the first-day close was on average **18%** above the offer price (the newer *Corporate Finance* text: over 17% for 1960–2021); and in 1990–98 only 9% of US IPOs fell on day one (another 16% closed unchanged), so about three quarters rose. First-day returns are large in every country the book charts, far larger in some (China tops the list), and generally smaller in more developed capital markets.
 
 $$
 \text{Underpricing (first-day return)} = \frac{P_{\text{close, day 1}} - P_{\text{offer}}}{P_{\text{offer}}}
@@ -98,12 +98,24 @@ $$
 
 ### Who wins and who loses from underpricing? (solution-manual problem 11)
 
-- **Winners**: investors allocated shares at the offer price (they earn the first-day return); existing shareholders who did *not* sell see their remaining shares marked up; underwriters benefit indirectly because the underpriced shares are a gift to their best clients.
-- **Losers**: the pre-IPO owners, who sold shares for less than they were worth. If the shares were primary, the *firm* raised less than it could have (or gave away more ownership than necessary).
+- **Winners**: investors allocated shares at the offer price (they earn the first-day return); and the **underwriters**, who in a firm commitment use what they learn in book building to underprice deliberately and so cut their own risk of being stuck with unsold shares ("it is much easier to sell the firm's shares if the price is set low", says the book).
+- **Losers**: the pre-IPO shareholders, who in effect sold stock in their firm for less than the aftermarket would have paid. If the shares were primary, the *firm* raised less than it could have (or gave away more ownership than necessary).
 
 ### Why does underpricing exist? The winner's curse
 
-The book's main explanation is the **winner's curse**. Some investors are well informed about the firm's value, most are not. When an IPO is a bargain, informed investors flood in and the issue is oversubscribed, so an uninformed investor gets only a few shares. When an IPO is overpriced, informed investors stay away, so the uninformed investor receives all the shares she asked for. Averaged over many IPOs, the uninformed investor's allocation is tilted toward the bad deals. To keep uninformed investors participating at all, IPOs have to be underpriced *on average*. Other contributing reasons: the underwriter's reputational incentive to deliver a first-day "pop" to its clients, and the issuer's limited bargaining power.
+The course book's own explanation is short: in a firm commitment the **underwriter bears the risk** of unsold shares, and it is much easier to sell shares priced low, so underwriters use the information gathered during book building to *intentionally* underprice the IPO and cut their exposure to losses. If an exam question asks "why are IPOs underpriced?" in the book's words, that is the answer: underwriters controlling their risk.
+
+The fuller explanation, the **winner's curse**, comes from the authors' longer *Corporate Finance* text (and may be on the slides): it is a form of adverse selection. When an IPO is a bargain, demand exceeds supply and every order is *rationed*, so an ordinary (uninformed) investor gets only a few shares; when an IPO is overpriced, demand is weak and her order is filled *in full*. She "wins" (gets everything she asked for) precisely when others did not want the shares, so the deal is more likely to do badly. Averaged over many IPOs her allocation is tilted toward the bad deals, so a strategy of buying every IPO may not even beat the market despite the average pop. To keep such investors participating at all, IPOs have to be underpriced *on average*. That text also *rejects* one popular explanation: that issuers have no choice because a few underwriters control the market. Underwriting is competitive (cheaper entrants like WR Hambrecht have simply not won much business), so market power is not the answer.
+
+<div class="key">
+
+**The winner's-curse example (Thompson Brothers; from the newer *Corporate Finance* text, not the course book).** You must take 2,000 shares of every IPO the underwriter runs, at an average \$15 a share. 80% of its deals are oversubscribed 16 to 1 and rise 20% on day one; 20% are undersubscribed and fall 5%.
+
+*Average underpricing:* $0.8 \times 20\% + 0.2 \times (-5\%) = 15\%$ (one such IPO a month would compound to $1.15^{12} - 1 = 435\%$ a year, if you could get the shares).
+
+*Your actual profit:* in a hot deal you are rationed to $2{,}000/16 = 125$ shares and make $125 \times 15 \times 20\% = \text{\$}375$; in a cold deal you receive all 2,000 shares and lose $2{,}000 \times 15 \times 5\% = \text{\$}1{,}500$. Expected profit $= 0.8 \times 375 - 0.2 \times 1{,}500 = \text{\$}0$. You just break even, and if the average underpricing were below 15% you would lose money and stop bidding: that is why the underwriter must underprice on average.
+
+</div>
 
 Compare the two allocation bars in this diagram: how many shares the uninformed investor gets in the good deal versus the bad one.
 
@@ -121,10 +133,10 @@ Compare the two allocation bars in this diagram: how many shares the uninformed 
 
 ## 3. The four IPO puzzles (critical thinking Q7–8, slide 14.3)
 
-1. **Underpricing.** On average IPO shares jump on the first trading day; in the US the average first-day return has historically been well over 10% and in bubble years (1999–2000) far higher. Puzzle: why do issuers knowingly sell too cheap? (Winner's curse, above.)
-2. **Cyclicality ("hot" and "cold" markets).** IPO volume swings enormously from year to year. Puzzle: firms' *need* for capital does not vary that wildly, so why does the supply of IPOs? Candidate explanations: issuers time windows when valuations are high; investor sentiment.
-3. **High cost.** The 7% spread is large compared with other securities (SEOs cost about 5%, debt far less), and it barely varies with deal size even though bigger deals are not proportionally more work. Puzzle: why no price competition among underwriters?
-4. **Long-run underperformance.** Despite the first-day pop, IPO shares on average underperform comparable firms over the following **three to five years**. Puzzle: the market seems to overvalue new issues after the first day, which sits uneasily with efficient markets. One reading: firms go public when their shares are (temporarily) overvalued.
+1. **Underpricing.** On average IPO shares jump on the first trading day; in the US the average first-day return was **18%** over 1980–2012 (the newer text: over 17% for 1960–2021), and in bubble years (1999–2000) far higher. Puzzle: why do issuers knowingly sell too cheap? (Underwriters' risk management, and the winner's curse, above.)
+2. **Cyclicality ("hot" and "cold" markets).** IPO volume swings enormously from year to year: the book cites an almost seven-fold rise in IPOs from the early to the mid-1990s, a peak in 1996 (number) and 1999–2000 (dollar volume), then a drop of nearly 75% from 2000 to 2001; and in the 2008 crisis worldwide IPO proceeds fell 97%, from \$102 billion in the last quarter of 2007 to \$3 billion a year later (and \$1.4 billion in the first quarter of 2009). Puzzle: firms' *need* for capital (their growth opportunities) cannot vary that wildly, so why does the supply of IPOs? The book's answer: the number of IPOs is not driven solely by the demand for capital; at some times firms and investors favour IPOs, at others firms rely on other sources of capital.
+3. **High cost.** The 7% spread (half that internationally) is large compared with other securities (SEOs cost about 5%, bonds far less), and it barely varies with deal size even though bigger deals are not proportionally more work. The book's two candidate explanations: the fee is kept artificially high by the small number of "top" US underwriters who often work together; or 7% is an "insurance premium" for the greater risk underwriters bear in larger deals. (The newer text adds that an underwriter who undercuts sharply may signal lower quality and lose market share.) The fee pays for managing the syndicate, preparing the company and the capital tied up buying and marketing the issue.
+4. **Long-run underperformance.** Despite the first-day pop, newly listed firms on average perform relatively poorly over the following **three to five years** (Ritter). Puzzle: why are investors willing to pay as much as they do when the shares start trading? The book's lead: the same underperformance follows SEOs (lesson 06), so it may stem not from the issue itself but from the conditions that motivated the firm to issue equity. (The newer text quantifies it, 44% below the S&P 500 over five years for 1975–92 IPOs and 23.4% below the market over three years for 1980–2001 IPOs, and adds that against *similar* firms the underperformance disappears.)
 
 Each quadrant of this diagram is one puzzle; match the shape of each small chart to its word in the hook below.
 
@@ -165,7 +177,7 @@ Close the page and answer on paper:
 1. 25 × 4,000,000 × 0.93 = \$93,000,000 (spread \$7,000,000).
 2. (30 − 25)/25 = 20%; (30 − 25) × 4,000,000 = \$20,000,000.
 3. A: 30 × 0.93 = \$27.90; B: 29 × 0.97 = \$28.13. B nets more.
-4. Uninformed investors get all the shares they ask for in overpriced deals but are rationed in underpriced ones, so their average allocation is tilted toward bad deals. IPOs must therefore be underpriced on average to keep them bidding.
+4. Uninformed investors get all the shares they ask for in overpriced deals but are rationed in underpriced ones, so their average allocation is tilted toward bad deals. IPOs must therefore be underpriced on average to keep them bidding. (The course book's one-line reason: underwriters deliberately underprice, using what book building tells them, to reduce their own risk of unsold shares.)
 5. POP, WAVES, FEE, FADE: underpricing, cyclicality, high cost (7%), long-run underperformance (3 to 5 years).
 
 </details>

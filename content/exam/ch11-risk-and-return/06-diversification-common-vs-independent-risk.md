@@ -10,8 +10,8 @@ Every risk a stock carries belongs to one of two families. The book, the slides 
 | **Systematic risk** | **Unsystematic risk** |
 | **Market risk** | **Firm-specific (idiosyncratic, unique, specific) risk** |
 | **Undiversifiable risk** | **Diversifiable risk** (also "residual risk") |
-| Caused by market-wide, macroeconomic events that hit all firms at once: interest-rate changes, inflation, recessions, geopolitical shocks (slide 21). | Caused by events specific to one firm or industry: a product launch, a lawsuit, a strike, a management decision, a failed drug trial, a fire (slide 22). |
-| Perfectly correlated across firms. | Uncorrelated across firms and uncorrelated with the market. |
+| Caused by market-wide, macroeconomic events that hit all firms at once: interest-rate changes, inflation, recessions, geopolitical shocks (slide 21). | Caused by company- or industry-specific news: a product launch, a lawsuit, a strike, a management decision, a failed drug trial, a fire, a slowdown in one industry such as home-building (slide 22; book). |
+| Linked across firms (perfectly correlated): all are hit together, like the earthquake. | Unrelated across firms: knowing one firm's outcome tells you nothing about another's, like theft. |
 | Measured by **beta** (Chapter 12). | Measured by nothing useful: it averages out. |
 
 Look at the two kinds of news below and watch which stocks move when each arrives.
@@ -20,17 +20,21 @@ Look at the two kinds of news below and watch which stocks move when each arrive
 
 *Market-wide news (a rate change, a recession) moves every stock in the same direction at once: common risk. Firm-specific news (a recall, a lawsuit) moves one stock and leaves the rest alone: independent risk.*
 
-**Diversification** is the reduction of risk by holding many assets in a portfolio. It eliminates independent risk but leaves common risk untouched (critical-thinking question 7).
+**Diversification** is the averaging out of independent risks in a large portfolio; the result is lower risk for the portfolio as a whole. It eliminates independent risk but leaves common risk untouched (critical-thinking question 7). Most real risks lie between the two extremes: the book's example is applying to several universities, where the decisions are neither perfectly linked (different criteria) nor independent (they all see the same grades). (Sibling-book nuance: independent risks are always uncorrelated, but uncorrelated risks need not be independent.)
 
 <div class="warn">
 
-**Slides versus book on beta.** Slide 19 says "beta > 1 indicates higher volatility; < 1 lower volatility". The textbook is stricter: beta measures a stock's *sensitivity to the market* (its systematic risk), not its total volatility, and a stock can be very volatile with a low beta. For an exam question written from the slides, read "beta > 1" as "moves more than the market"; in a written answer, say "more systematic risk".
+**Slides versus book on beta.** Slide 19 says "beta > 1 indicates higher volatility; < 1 lower volatility". The textbook is stricter: beta is the expected percentage change in a stock's return for a 1% change in the market's return, that is, its *sensitivity to the market* (its systematic risk), not its total volatility, and a stock can be very volatile with a low beta. The sibling text's "common mistake" example: over 2017–2022 Pfizer and the connector maker Amphenol had almost the same volatility (about 25% a year) but betas of about 0.7 and 1.1, because much more of Pfizer's risk (drug trials, approvals) is firm-specific and diversifiable. For an exam question written from the slides, read "beta > 1" as "moves more than the market"; in a written answer, say "more systematic risk".
 
 </div>
 
 ## Why averaging kills independent risk but not common risk
 
 Think of an insurance company. Theft of one house is independent of theft of another, so if it insures 100,000 houses the fraction stolen each year is very predictable. An earthquake hits all the houses in a city at once, so insuring 100,000 houses in one city gives no such predictability. Theft is independent risk; earthquake is common risk.
+
+The book's numbers (book example; may not be on the slides): each San Francisco home has about a 1% chance of a theft and a 1% chance of earthquake damage in a year, so the *expected* number of claims is the same, about 1,000 of 100,000 policies, for both. For theft the actual number is very close to 1,000 every year, so reserves for 1,200 claims are almost certainly enough; for earthquakes it is most likely zero but there is a 1% chance of all 100,000 at once, so the insurer must hold reserves for every policy. The sibling text adds the standard deviations: for a single home the standard deviation of the claim is $\sqrt{0.99 \times (0 - 0.01)^2 + 0.01 \times (1 - 0.01)^2} = 9.95\%$ for either hazard; for the insurer the earthquake book keeps that 9.95%, while the theft book's standard deviation falls to $9.95\%/\sqrt{100{,}000} = 0.03\%$. Earthquake cover is therefore far more expensive to buy even though the risk to one household is similar. Insurers can diversify earthquake risk somewhat by writing policies in different regions or combining policy types; life, health and auto insurance all rely on the same predictability, and the book notes that redundancy (NASA's spare antennas, a car's spare tyre) is diversification in another guise.
+
+**The book's coin-flip example (Example 11.5).** Bet \$1 on a coin 100 times, or \$100 on one flip. The expected outcome is \$0 either way. But the chance of losing all \$100 is 50% with the single bet and $0.5^{100}$ (far below 0.0001%) with the 100 independent bets: the same \$100 at risk, almost all of the risk diversified away. That is the whole principle in one sentence: spreading the same stake over many *independent* outcomes removes risk without changing the expected outcome.
 
 Look at the two rows of houses below and compare how predictable the total claims are in each case.
 
@@ -64,12 +68,12 @@ Look at the curve below and find the level it flattens out at.
 
 *Portfolio volatility as you add stocks. The firm-specific part falls like $1/\sqrt{N}$; the curve flattens onto the floor of systematic risk, which no number of stocks removes.*
 
-## The type S and type I firms example (book Section 11.4, mock exam question 19/32)
+## The type S and type I firms example (book Section 11.5, mock exam question 19/32)
 
 Imagine an economy with two kinds of firms.
 
 - **Type S** firms are affected only by the **S**ystematic, common risk. They all move together: in a strong economy every type S firm does well, in a weak economy every one does badly.
-- **Type I** firms are affected only by **I**ndependent, firm-specific risk. What happens to one tells you nothing about another.
+- **Type I** firms are affected only by **I**ndependent, firm-specific risk. What happens to one tells you nothing about another. The course book calls these **type U** firms (for **U**nsystematic risk); the mock exam says type I. Same firms, two letters.
 
 Both types have the same distribution: 70% probability of a +20% return and 30% probability of a −30% return. From lesson 04: $E[R] = 5\%$ and $\mathrm{SD}(R) = 22.91\%$ for a single firm of either type.
 
@@ -87,7 +91,7 @@ $$
 
 The expected return is still 5% (averaging does not change the mean), but the volatility has dropped by more than three-quarters. With 100 type I firms it would be $22.91\%/10 = 2.29\%$; with 1,000 firms, 0.72%; the portfolio becomes nearly risk-free.
 
-The book's own numbers (50% chance of +40%, 50% chance of −20%) give $E[R] = 10\%$ and $\mathrm{SD} = 30\%$ per firm, so 10 type I firms have volatility $30\%/\sqrt{10} = 9.49\%$, 20 firms 6.71%, 100 firms 3%, 1,000 firms 0.95%. Same lesson.
+The book's own numbers are different for the two types, and the difference is deliberate. Type S firms earn +40% in a strong economy and −20% in a weak one (50/50): $E[R] = 10\%$, $\mathrm{SD} = 30\%$. Type I firms are equally likely to earn +35% or −25%: $E[R] = 5\%$ and the *same* $\mathrm{SD} = 30\%$. A portfolio of 10 type S firms keeps the 30%; 10 type I firms have volatility $30\%/\sqrt{10} = 9.5\%$, 20 firms 6.71%, 100 firms 3%, 1,000 firms 0.95%. Same lesson, with one extra point that the book builds on below: the two types have identical volatility but different expected returns.
 
 </div>
 
@@ -97,7 +101,7 @@ The book's own numbers (50% chance of +40%, 50% chance of −20%) give $E[R] = 1
 
 </div>
 
-Real firms are a mix: part of their return is driven by the economy (type S behaviour) and part by firm-specific news (type I behaviour). Putting many of them in a portfolio averages away the type I part and leaves the type S part. That is why the diversification curve flattens instead of going to zero, and why the S&P 500 (500 stocks) still has a volatility of 19.7%: that remaining 19.7% is the economy's common risk.
+Real firms are a mix: part of their return is driven by the economy (type S behaviour) and part by firm-specific news (type I behaviour). Putting many of them in a portfolio averages away the type I part and leaves the type S part. That is why the diversification curve flattens instead of going to zero, and why the S&P 500 (500 stocks) still has a volatility of 19.7%: that remaining 19.7% is the economy's common risk. The book's two-stock picture (Figure 11.8, Hasbro and Nike, 2007–2012) shows the mechanism: in years when one stock fell the other often rose, so a 50/50 portfolio moved less than either stock and its worst year was better than the worst year of either stock on its own. Concept check 9: a portfolio's risk is usually lower than the average risk of the stocks in it because some of their movements offset.
 
 ## Two banks (critical-thinking question 6 / book problem 23)
 
@@ -110,8 +114,10 @@ Here is the chain of reasoning the exam wants in a theory answer (book Section 1
 1. The **risk premium** is the extra expected return, above the risk-free rate, that investors demand for bearing risk.
 2. Investors can eliminate **diversifiable** risk for free, simply by holding a large portfolio. (In practice an index fund does it for a few basis points.)
 3. Therefore nobody *needs* to be paid for bearing diversifiable risk, and competition ensures nobody *is* paid for it. Suppose a stock did offer a premium purely for its firm-specific risk. Diversified investors would see an asset with extra expected return but no extra risk *to them*, would buy it, and would push its price up and its expected return down until the premium vanished. This is a **no-arbitrage** argument: a free lunch cannot survive in a competitive market.
-4. **Systematic** risk cannot be removed by any investor, so investors do demand, and get, compensation for it. The risk premium of a security is therefore determined by its **systematic (undiversifiable) risk** and does not depend on its **unsystematic (diversifiable) risk**.
+4. **Systematic** risk cannot be diversified away: even a large portfolio is exposed to shocks that hit the whole economy. The only way to reduce it is to sell stocks and hold risk-free bonds, which costs you the higher expected return of stocks. Because unsystematic risk can be removed for free while systematic risk can be removed only by giving up expected return, investors demand, and get, compensation for systematic risk alone. The risk premium of a security is therefore determined by its **systematic (undiversifiable) risk** and does not depend on its **unsystematic (diversifiable) risk**. Intuition from the start of the chapter: an asset that does badly in bad times, when investors most need their savings, moves with the economy, carries systematic risk, and must offer a premium.
 5. Consequence: **volatility is not the right measure of an individual stock's risk premium** (that is why individual stocks were scattered in lesson 05). What matters is how much of the stock's movement is common with the market, which Chapter 12 measures as beta.
+
+**The book's type S / type I (type U) punchline** (book Table 11.5; may not be on the slides). In the book's numbers both types have a volatility of 30%, yet type I firms are expected to return 5% and type S firms 10%. With a risk-free rate of 5%: S firm, risk premium 5%, expected return 10%; U (I) firm, risk premium 0%, expected return 5%. A type I firm carries only diversifiable risk, so a large portfolio of them has no risk at all, cannot earn a risk premium and must earn the **risk-free rate**: an application of the Valuation Principle's Law of One Price. A type S firm's 10% contains a 5% **risk premium** for systematic risk. Exam form: "a security with only diversifiable risk has an expected return above the risk-free rate" is **inconsistent** with a competitive capital market. (Sibling-book remark: a stock's firm-specific risks, such as a CEO retiring or a product recall, do not affect its risk premium or cost of capital, but they still matter when forecasting the firm's cash flows.)
 
 <div class="memo">
 
@@ -128,6 +134,8 @@ Here is the chain of reasoning the exam wants in a theory answer (book Section 1
 **Which is more systematic? (critical-thinking question 13).** An airline versus a grocery chain: the airline. Air travel collapses in a recession and booms in an expansion; grocery sales barely move. The airline's returns move more with the economy, so it carries more systematic risk and should earn a higher risk premium, regardless of how volatile the grocer's own stock might be for firm-specific reasons.
 
 </div>
+
+**Book "Common Mistake" box: a fallacy of long-run diversification** (may not be on the slides). It is sometimes argued that young investors can hold risky portfolios because, over many years, good and bad years diversify each other. The book says no. If yearly returns are independent, the volatility of the *average annual* return does fall with the number of years, but a long-term investor cares about the *cumulative* return, and its volatility *grows* with the horizon: a loss today changes the final value by the same percentage however long you hold. The book's example: \$77 invested at the start of 1925 grew 30% to \$100 and then, left in the S&P 500 for 87 years, to about \$319,000 (the sibling text's 2021 figure is \$1.27 million); had 1925 been a 35% loss instead, the \$77 would have become \$50 and the final sum half as large. Only if a low return made a high one more likely later (long-run reversal, or mean reversion) would horizon reduce risk; there is no evidence of this over a few years and only weak evidence over decades, and even then the right response would be to time the market, not to buy and hold. *Sibling-book box, diversification shrinks in a crisis*: since 1970 about half of a typical stock's volatility has been diversifiable on average, but in 1987, 2008, the euro crisis and 2020 that fraction fell below 20%, so the benefit of diversification is smallest exactly when it matters most; you are still always better off diversified.
 
 <div class="warn">
 

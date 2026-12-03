@@ -48,8 +48,8 @@ The official exam formula sheet lists the heading "Raising Equity Capital & Long
 
 **Sources of private equity** ("A VC PIC": Angels, Venture Capital firms, Private equity firms, Institutional investors, Corporate investors)
 
-- **Angel investor**: wealthy individual investing personal funds in a very young firm; often the first outside money; brings mentorship and networks.
-- **Venture capital (VC) firm**: limited partnership that raises a fund from outside investors and invests in young private firms; general partners (venture capitalists) manage it, take board seats and push toward an exit.
+- **Angel investor**: individual investor who buys equity in a small private firm with personal funds; often a friend or acquaintance of the founder and the first outside money; takes a sizable stake and may bring expertise. (The course book lists four sources, angels, VC firms, institutional and corporate investors; private equity firms are the newer text's fifth.)
+- **Venture capital (VC) firm**: limited partnership that specialises in raising money to invest in the private equity of young firms; the general partners (venture capitalists) run it, take about a third of the board seats and charge about 20% of positive returns plus a management fee of about 2%; the limited partners are typically institutional investors such as pension funds.
 - **Private equity firm**: like a VC fund but invests in existing private firms or buys public firms and takes them private, often using debt (leveraged buyout, LBO).
 - **Institutional investor**: pension fund, insurance company, endowment or foundation; invests directly or as a limited partner in VC funds.
 - **Corporate investor** (corporate partner, strategic partner, strategic investor): an operating company buying a stake in a younger firm for strategic as well as financial reasons.
@@ -75,15 +75,15 @@ The official exam formula sheet lists the heading "Raising Equity Capital & Long
 - **Best-efforts IPO**: underwriter tries to sell at the best price but does not guarantee the sale; often all-or-none; small deals ("try your best").
 - **Firm commitment IPO**: underwriter guarantees the sale, buying the whole issue at a small discount and reselling at the offer price; bears the risk of unsold shares; the most common type ("fixed buyer").
 - **Auction IPO**: investors bid price and quantity; offer price is the highest price at which the whole issue can be sold ("ask the crowd").
-- **Underwriting spread** (gross spread): the discount at which the underwriter buys from the firm, as a % of the offer price; about 7% for IPOs.
+- **Spread** (underwriting spread, gross spread): the fee the company pays its underwriters, a percentage of the issue price; the underwriter buys at the offer price minus the spread; about 7% for US IPOs (about half that internationally), about 5% for SEOs.
 - **Flotation costs** (standard term; may not be on the slides): all the costs of issuing securities, the spread plus legal, accounting and registration fees.
 - **Over-allotment allocation / greenshoe provision**: underwriter's option to sell up to 15% more shares at the offer price; used for price support.
 - **Lock-up**: period (usually 180 days) after the IPO during which insiders may not sell. (Together: "7, 15, 180".)
 - **Underpricing**: offer price below the first-day closing price; measured as the first-day return. **Money left on the table**: the extra proceeds forgone ("Pop × shares = the gift").
-- **Winner's curse**: uninformed investors receive full allocations of the bad IPOs and small allocations of the good ones; IPOs must be underpriced on average to keep them bidding ("If you got all the shares you asked for, you probably didn't want them").
+- **Why IPOs are underpriced (the book's reason)**: the underwriter bears the firm-commitment risk, shares priced low are easier to sell, so underwriters use book-building information to underprice deliberately. **Winner's curse** (slides / newer text): uninformed investors receive full allocations of the bad IPOs and small allocations of the good ones; IPOs must be underpriced on average to keep them bidding ("If you got all the shares you asked for, you probably didn't want them").
 - **IPO puzzles** ("POP, WAVES, FEE, FADE"): (1) underpricing, (2) cyclicality / hot and cold markets, (3) high cost (7% spread), (4) long-run underperformance (3–5 years).
-- **Direct listing**: listing existing shares without underwriters or new capital (Spotify 2018).
-- **SPAC** (special purpose acquisition company): blank-cheque shell that IPOs first, then merges with a private firm to take it public at a negotiated valuation. A **reverse merger** (standard term; may not be on the slides) is the general name for going public by merging into an already-listed company.
+- **Direct listing** (slides / newer text; not in the course book's chapter): listing existing shares without underwriters or new capital (Spotify 2018).
+- **SPAC** (special purpose acquisition company; slides / newer text): a shell company created solely to find a private target and take it public by merging with it, at a negotiated valuation. A **reverse merger** (standard term; may not be on the slides) is the general name for going public by merging into an already-listed company.
 
 **Seasoned equity offerings**
 
@@ -91,8 +91,14 @@ The official exam formula sheet lists the heading "Raising Equity Capital & Long
 - **Shelf registration** (standard term; may not be on the slides): US SEC Rule 415 filing that registers new shares once and lets the firm sell them over the following two years whenever conditions suit.
 - **Cash offer**: SEO sold to investors at large through an underwriter. **Rights offer**: SEO sold only to existing shareholders via rights.
 - **Right**: entitlement to buy one new share for every $n$ rights held at the subscription price. **Subscription price**: the price paid per new share in a rights issue. **Cum-rights / ex-rights price**: share price before / after the rights are detached.
-- **Adverse selection / lemons problem**: because managers sell shares only when the price is fair or too high, investors read an SEO announcement as bad news and the price falls (a few percent on average, about 1.5% to 3%; "an issue announcement is a bad-news signal").
-- **Tombstone**: the newspaper advertisement announcing an offering and listing the underwriters.
+- **Adverse selection / lemons problem**: when quality is hard to judge, the average quality of what is offered for sale is low (the used-car "lemon"); because managers sell shares only when the price is fair or too high, investors read an SEO announcement as bad news and the price falls (about 1.5% on the announcement day in the book's Figure 14.9; "an issue announcement is a bad-news signal").
+- **Tombstone**: the newspaper advertisement in which the underwriters announce an offering; purely ceremonial today.
+
+**Terms from the authors' newer *Corporate Finance* text (not in the course book or the slides; recognition only)**
+
+- **Liquidation preference**: minimum amount (typically 1–3× the investment) paid to a series of preferred stock before common holders get anything in a sale or liquidation. **Participation rights**: the preferred holder takes the preference *and* shares as if converted. **Anti-dilution protection**: in a **down round** (priced below the previous round) earlier investors' conversion price is lowered. **Pari passu**: equal priority.
+- **Carried interest**: the general partners' share of a fund's profits (usually 20%). **SAFE / convertible note**: angel security that converts into the first priced round at a discount.
+- **Winner's curse**: an investor who gets a full allocation has probably bid for a deal nobody else wanted; applied to IPOs it explains why uninformed investors need average underpricing to keep bidding. (The course book's explanation of underpricing is simpler: underwriters underprice to cut their firm-commitment risk.)
 
 ## Ten things to be able to say from memory
 
@@ -104,5 +110,5 @@ The official exam formula sheet lists the heading "Raising Equity Capital & Long
 6. A primary offering sells new shares and the cash goes to the company; a secondary offering sells existing shares and the cash goes to the seller.
 7. In a firm commitment the underwriter buys the whole issue at the offer price minus the spread and resells it, bearing the risk; in a best-efforts deal it only tries, and the firm bears the risk; in an auction the offer price is the highest price at which all the shares can be sold.
 8. Underpricing = (first-day close − offer price) ÷ offer price; money left on the table = (close − offer) × shares sold; net proceeds = offer price × shares × (1 − spread).
-9. The four IPO puzzles are underpricing, cyclicality, high cost and long-run underperformance; underpricing exists because of the winner's curse: uninformed investors get full allocations only in bad deals, so IPOs must be underpriced on average to keep them bidding.
-10. A rights issue raises (old shares ÷ rights per new share) × subscription price; the ex-rights price is (n × P_cum + S) ÷ (n + 1) and the holder loses nothing. A cash offer's advantage is the underwriter's certification; an SEO announcement lowers the price (a few percent, about 1.5% to 3%) because of adverse selection.
+9. The four IPO puzzles are underpricing, cyclicality, high cost and long-run underperformance; underpricing exists because underwriters bearing firm-commitment risk deliberately price low (the book), and because of the winner's curse: uninformed investors get full allocations only in bad deals, so IPOs must be underpriced on average to keep them bidding.
+10. A rights issue raises (old shares ÷ rights per new share) × subscription price; the ex-rights price is (n × P_cum + S) ÷ (n + 1) and the holder loses nothing. A cash offer's advantage is the underwriter's certification; an SEO announcement lowers the price (about 1.5% in the book's chart) because of adverse selection.

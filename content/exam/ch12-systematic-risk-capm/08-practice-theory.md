@@ -67,7 +67,7 @@ D) stocks are not affected by the market
 
 <details class="solution"><summary>Show solution</summary>
 
-**True** (mock exam). A single stock carries both firm-specific and market risk; a well-diversified portfolio has averaged the firm-specific part away and keeps only the market part, so its volatility is lower (typically around 15–20% versus 30–50% for one stock).
+**True** (mock exam). A single stock carries both firm-specific and market risk; a well-diversified portfolio has averaged the firm-specific part away and keeps only the market part, so its volatility is lower (the market's volatility is around 15–20%, the book's typical large stock about 40%, and a large portfolio of such stocks bottoms out near 20%).
 
 </details>
 </div>
@@ -156,7 +156,7 @@ D) It has 50% more firm-specific risk than the market.
 - $\beta = 0$: no systematic risk; expected return equals the risk-free rate (e.g. Treasury bills).
 - $\beta = 1$: same systematic risk as the market; expected return equals the market's (e.g. an S&P 500 index fund; the market portfolio itself).
 - $\beta > 1$: amplifies market movements; higher expected return than the market (e.g. technology, luxury goods, airlines).
-- $\beta < 0$: moves against the market; a negative risk premium, so expected return *below* the risk-free rate; works as recession insurance (e.g. gold at times).
+- $\beta < 0$: moves against the market; a negative risk premium, so expected return *below* the risk-free rate; works as recession insurance (rare; the book's example is a hypothetical bankruptcy-services firm with $\beta = -0.30$).
 
 </details>
 </div>

@@ -13,7 +13,11 @@ Once a bond is sold, the issuer's managers work for the shareholders, not the bo
 | Restrict dividends to equity holders | Pay taxes and other obligations on time |
 | Restrict mergers and acquisitions | Maintain minimum ratios (interest coverage, working capital) |
 
-If a covenant is breached, the firm is in **technical default** and bondholders can demand immediate repayment.
+If a covenant is breached, the bond goes into **technical default** and the bondholders can demand immediate repayment or force the company to renegotiate the terms of the bond.
+
+The book's own table of typical covenants (Table 15.4; book content, may not be on the slides) is organised by what is restricted, and its wording is what calculation questions use: **new debt** must be subordinate to existing debt, or no new debt unless specific leverage or interest-coverage ratios are kept; **dividends and share repurchases** may be paid only out of earnings generated *after* the bond issue, or only if earnings exceed a threshold; **mergers** are allowed only if the combined firm keeps a minimum ratio of net tangible assets to debt; **asset disposition** is capped (maximum assets sold, minimum maintained, limits on making loans); and the firm must **maintain accounting measures** such as minimum retained earnings, working capital or net assets and maximum leverage ratios. Every one of them limits the borrower's ability to make the bond riskier: without a new-debt restriction, for instance, the firm could issue debt of equal or higher seniority and dilute the existing bondholders' claim.
+
+Why covenants are needed at all (the book's reasoning; may not be on the slides): once bonds are issued, managers working for shareholders have an incentive to act at bondholders' expense. The book's extreme case: a firm issues a bond, immediately liquidates its assets, pays everything out, including the bond proceeds, as a dividend, and declares bankruptcy, leaving bondholders with nothing. Hence the classic covenants restrict dividends, limit further borrowing and require a minimum level of working capital. The Hertz junk bonds also required the firm to offer to repurchase the bonds at **101% of face value** on a change of control.
 
 Add covenants one at a time in the diagram and watch two things move in opposite directions: the yield the firm pays and the freedom its managers keep.
 
@@ -27,6 +31,16 @@ Add covenants one at a time in the diagram and watch two things move in opposite
 
 </div>
 
+<div class="key">
+
+**Covenant arithmetic (book Problems 4 and 5 type).** Two covenants from Table 15.4 turn into short calculations.
+
+*Dividend cap under a liquidity covenant.* A firm may pay dividends only out of earnings made after the bond issue and must keep a **quick ratio** $(\text{current assets} - \text{inventory}) / \text{current liabilities}$ of at least 1.5. Net income this year is \$40 million; cash \$30 million, receivables \$20 million, inventory \$15 million, current liabilities \$25 million. Quick assets $= 30 + 20 = 50$; the covenant requires at least $1.5 \times 25 = 37.5$ of quick assets, so at most $50 - 37.5 = \$12.5$ million of cash can leave as a dividend. The earnings test allows up to \$40 million, so the binding limit is **\$12.5 million**. (Watch for the trap in the book's own version: if the quick ratio is *already* below the minimum, the maximum dividend is zero.)
+
+*Merger covenant.* Your firm has \$200 million of tangible assets and a net-tangible-assets-to-debt ratio of 2.5:1, so debt is $200 / 2.5 = \$80$ million. The target is half your size (tangible assets \$100 million) with a ratio of 1.2:1, so its debt is $100 / 1.2 = \$83.3$ million. Combined: $(200 + 100) / (80 + 83.3) = 300 / 163.3 = 1.84$. If the covenant demands at least 1.5:1 the acquisition is allowed; if it demands 2:1 it is not, and the firm would have to retire debt or issue equity first.
+
+</div>
+
 <div class="memo">
 
 **Covenants are handcuffs the borrower wears to borrow cheaper.** Restrictive covenants protect bondholders and lower the yield the firm pays. Negative covenants say "may not" (more debt, big dividends, asset sales, mergers); positive covenants say "must" (report, insure, pay taxes, keep ratios). Break one and the firm is in technical default.
@@ -35,11 +49,11 @@ Add covenants one at a time in the diagram and watch two things move in opposite
 
 ## Call provisions
 
-A **callable bond** gives the **issuer** the right (not the obligation) to buy the bond back, on or after a stated **call date**, at a stated **call price** (often par, or a small premium above par such as 102% of face). The years before the call date are the **call protection** period.
+A **callable bond** gives the **issuer** the right (not the obligation) to retire the bonds, on or after a stated **call date**, at a stated **call price**. The call price is specified when the bond is issued, is expressed as a percentage of face value, and is generally set *at or above* face value. The dollar difference between the call price and par is the **call premium** (book term): a call price of 105% means a call premium of \$5 per \$100 of par. Call schedules usually start high and step down to par: Hertz's senior notes became fully callable after four years at 104.438% of face, then 102.219% the following year, then par; in the first three years up to 35% of the issue could be called at 108.875%, but only with the proceeds of an equity issue (book example; may not be on the slides). The years before the call date are the **call protection** period (slide term).
 
 ### When does the issuer call?
 
-When market interest rates have **fallen**, the bond's market price rises above the call price. The issuer calls the bond at the (lower) call price and refinances at the new, lower rate. The issuer pockets the difference between market price and call price (Critical Thinking 7). Bondholders lose exactly that difference, and have to reinvest at lower rates. In bond-market jargon the first loss is **call risk** and the second is **reinvestment risk** (standard term; may not be on the slides); both sit alongside the two risks every bond carries, **interest rate risk** (prices fall when market rates rise) and **default risk** (the issuer may not pay).
+The book's one-line rule: the firm calls **when the market price of the bond exceeds the call price**, because calling is then cheaper than buying the bonds back in the open market. That happens when market interest rates have **fallen** below the coupon rate, so the bond trades at a premium; the issuer calls at the (lower) call price and refinances at the new, lower rate, pocketing the difference between market price and call price (Critical Thinking 7: the call feature is valuable to the company because it gives it the option to refinance when rates drop). Bondholders are forced to give up the bond for less than it would be worth outstanding, and have to reinvest at lower rates. The book's cautionary tale: in 2004 New York City called \$430 million of 6–8% municipal bonds that had been trading 10–20% above face value; investors who had not expected the call lost 15% or more on AAA-rated bonds. In bond-market jargon the first loss is **call risk** and the second is **reinvestment risk** (standard term; may not be on the slides); both sit alongside the two risks every bond carries, **interest rate risk** (prices fall when market rates rise) and **default risk** (the issuer may not pay).
 
 ### Price of a callable vs a non-callable bond (Critical Thinking 8)
 
@@ -49,6 +63,7 @@ Because the issuer can take the bond away just when it becomes most valuable, th
 - Callable bond yield **≥** non-callable yield (lower price, same coupons).
 - When yields fall, the non-callable bond's price keeps rising; the callable bond's price flattens out near the call price, because everybody knows it will be called.
 - When yields are high (bond trades at a discount), the call is unlikely and the two prices are almost identical.
+- The book's consequence for the issuer: a firm issuing callable rather than non-callable bonds must either **pay a higher coupon or accept lower proceeds**; it does so anyway when the option to refinance later is worth more to it than that cost.
 
 Look at the two curves below. Slide the yield down and watch the gap between them open up.
 
@@ -68,7 +83,9 @@ A **puttable bond** gives the **bondholder** the right to sell the bond back to 
 
 ### Yield to call vs yield to maturity (Critical Thinking 9)
 
-The **yield to call (YTC)** is the yield assuming the bond is called at the first call date at the call price. The **yield to maturity** assumes it lives to maturity. Investors look at both and quote the lower one as the **yield to worst**.
+The **yield to maturity** of a callable bond is always computed on the assumption that the bond stays outstanding to maturity and makes every promised payment; for a callable bond that assumption is not realistic, so the YTM is best read as the return the holder gets *if the bond is not called*. Because the callable bond's price is lower, its YTM is higher than that of the otherwise identical non-callable bond. The **yield to call (YTC)** is the annual yield assuming the bond is called **on the earliest call date** at the call price, and it is the yield most often quoted for callable bonds. The book's rule (Table 15.6): when the bond's **coupon is above** the market yield for similar bonds, the bond trades at a **premium**, a call is **likely**, and **YTC < YTM**; when the coupon is **below** the market yield, the bond trades at a **discount**, a call is **unlikely** (calling would actually help bondholders), and **YTC > YTM**. To keep this straight, bond traders quote the **yield to worst**: the lower of the yield to call and the yield to maturity (book key term, Table 15.6).
+
+Book check (Example 15.1): IBM's five-year 8% annual-coupon bond, callable at par after one year and priced at 103, has YTM 7.26% and YTC $108/103 - 1 = 4.85\%$; the YTM is higher because it assumes five more years of above-market coupons that the call would take away. The same mechanics as the example below.
 
 <div class="key">
 
@@ -94,13 +111,25 @@ YTC (2.88%) < YTM (6.45%). The bond trades at a **premium**, which means market 
 
 </div>
 
+<div class="key">
+
+**Worked example, call date more than one period away (book Problem 7 type and the chapter appendix).** When the first call date is several coupon dates away, the YTC is solved exactly like a YTM, with the number of periods cut off at the call date and the call price in place of the face value. A 4-year 6% bond with **semiannual** coupons trades at 98 (per 100) and is callable at par in **two years**.
+
+*YTM:* CPN $= 3$, $N = 8$, solve $3 \times \frac{1}{y}[1 - \frac{1}{(1+y)^8}] + \frac{100}{(1+y)^8} = 98$ → $y = 3.29\%$ per half-year, so YTM $= 2 \times 3.29\% = 6.58\%$ (calculator: N = 8, PMT = 3, PV = −98, FV = 100).
+
+*YTC:* same bond, but $N = 4$ and FV = call price 100: $y = 3.55\%$ per half-year, YTC $= 7.09\%$ (calculator: N = 4, PMT = 3, PV = −98, FV = 100).
+
+The bond is at a **discount**, so YTC > YTM and the yield to worst is the **YTM, 6.58%**. The one-period formula $(\mathrm{CPN} + \text{call price})/\text{price} - 1$ is just the special case $N = 1$.
+
+</div>
+
 ## Sinking funds
 
-A **sinking fund** is a provision requiring the issuer to retire part of the bond issue periodically before maturity, by making regular payments to a trustee. The money is used either to **repurchase bonds in the open market** at the current price, or to **call bonds at par**, with the specific bonds chosen by lottery.
+A **sinking fund** is, in the book's words, a provision that lets the company make regular payments into a fund administered by a trustee over the life of the bond, instead of repaying the whole principal at maturity; the payments are then used to **repurchase bonds, usually at par**. That way the firm reduces its outstanding debt without changing the cash flows of the bonds that remain. (The sibling Corporate Finance text adds the mechanics: bonds trading below par are bought in the open market, bonds trading above par are repurchased at par with the specific bonds chosen by lottery.) Sinking fund provisions set a minimum contribution rate; where the issuer may *accelerate* the payments, the book points out that this option is another form of call provision, because it lets the issuer buy bonds back at par, and like every call option it is not free: it lowers the price the company gets for the bonds at issue. Payments often start only a few years after issue, and a bond can carry both a sinking fund and a call provision.
 
 - Benefit to bondholders: default risk falls because repayment is spread over time, and there is no huge lump sum at the end.
 - Drawback to bondholders: if the bonds trade above par, the firm will use the "call at par" route, forcing some holders to give up a premium bond at par.
-- Contrast: a **balloon payment** structure pays only interest during the life and repays the whole principal in one lump sum at maturity. Lower payments along the way, but refinancing risk at the end.
+- Contrast: some sinking funds retire the whole issue in equal steps by the maturity date; in others the payments are too small to retire the issue, and the company must make a large final payment at maturity, which the book calls a **balloon payment**. A bond with no sinking fund at all is the extreme case: interest only during the life, the whole principal in one lump at the end (lower payments along the way, refinancing risk at the end).
 
 Toggle between the bullet bond and the sinking-fund versions below and watch the principal-outstanding bars.
 
@@ -147,7 +176,9 @@ $$
 - **Conversion ratio**: shares received per bond (slide: 20 shares per \$1,000 bond).
 - **Conversion price**: the share price at which conversion breaks even (\$1,000 / 20 = \$50 per share). Convert only when the share price is **above** the conversion price.
 - **Conversion value**: what the shares you would get are worth today.
-- **Straight bond value**: what the bond would be worth without the conversion option; this is the **floor** of the convertible's value.
+- **Straight bond** (book term): a **non-callable, non-convertible** bond, also called a plain-vanilla bond. Its value is what the convertible would be worth without the conversion option, and it is the **floor** of the convertible's value.
+
+The book's picture (Figure 15.2) uses exactly the slide numbers: \$1,000 face, conversion ratio 20, conversion price \$50. At maturity the bond is worth the *larger* of \$1,000 and the value of 20 shares, so the holder converts whenever the stock is above \$50. Before maturity the convertible is worth **more than both** the straight bond and the 20 shares, because the holder keeps the option to decide later. When the stock is low the convertible trades close to the straight bond; when the stock is far above the conversion price it trades close to the value of the shares; and when the stock is **near the conversion price** the uncertainty about conversion is greatest, so the option to wait is worth the most and the convertible exceeds both lines by the widest margin. (The sibling Corporate Finance text describes the same option as a **warrant**, a call option the company writes on its own new stock, so that a convertible = straight bond + warrant.)
 
 <div class="memo">
 
@@ -173,19 +204,25 @@ If the stock trades at \$32: conversion value $= 25 \times 32 = \$800$. You woul
 
 ### Why convertibles carry lower coupons (Critical Thinking 10)
 
-The conversion option is valuable to bondholders, so they are willing to pay more for a convertible than for an otherwise identical straight bond. Higher price for the same promised payments means a **lower yield**, so the issuer can set a lower coupon. That is why growth companies like them.
+The conversion option (which is a right, not an obligation) is valuable to bondholders, so they are willing to pay more for a convertible than for an otherwise identical straight bond. Higher price for the same promised payments means a **lower yield**, so if both are issued at par the straight bond must offer the higher coupon. That is why growth companies like them. The book's balancing sentence: the company, meaning its existing shareholders, must weigh the benefit of the lower coupon against the **cost of giving bondholders the option to buy new shares at a fixed price**; the lower rate is not free money (a likely true/false). Combining features can even invert the usual ranking: a *subordinated* bond normally yields more than a senior one, but a subordinated **convertible** can yield *less* than the firm's senior straight debt (book point; may not be on the slides).
 
 ### Forced conversion (Problem 16)
 
-Most convertibles are also callable. If the issuer calls the bond when the conversion value is **above** the call price, the only rational choice for bondholders is to convert rather than accept the call price. The firm has then replaced debt with equity without paying cash. Compare the two numbers: call price versus conversion ratio × share price.
+Most convertibles are also callable. If the issuer calls the bond when the conversion value is **above** the call price, the only rational choice for bondholders is to convert rather than accept the call price. The firm has then replaced debt with equity without paying cash. Compare the two numbers: call price versus conversion ratio × share price. In the book's words, when called the holder faces exactly the decision he would face at maturity (convert if the stock price exceeds the conversion price, otherwise take the call price), so by calling, the company forces that decision **earlier** than bondholders would have preferred.
+
+<div class="key">
+
+**Book example (RealNetworks, Table 15.7 and Problem 11 of the book; module-guide Problem 16 type).** In 2003 RealNetworks issued \$100 million of **convertible subordinated notes** under Rule 144A: 0% coupon, conversion ratio **107.565 shares per \$1,000**, callable at **par (100%)** from 1 July 2008, maturing 1 July 2010; net proceeds were \$97.0 million. On 1 July 2008 the stock was \$6.74. Conversion value $= 107.565 \times 6.74 = \$725$ per bond, against \$1,000 under the call, so bondholders **accept the call** and the firm paid \$100 million in cash (which it did). They would have converted only above the conversion price $1{,}000 / 107.565 = \$9.30$.
+
+</div>
 
 ### LYONs
 
-The book's extreme example of bundled options is the **LYON** (liquid yield option note): a bond that is **zero-coupon, callable, puttable and convertible** all at once. The issuer can call it, the holder can put it back or convert it into shares, and it pays no coupons, so it is issued at a deep discount. You only need to be able to name the four features.
+A classic example of bundled options (it is in neither the course book's chapter nor the sibling Corporate Finance chapter; treat it as slide material if it appears there) is the **LYON** (liquid yield option note): a bond that is **zero-coupon, callable, puttable and convertible** all at once. The issuer can call it, the holder can put it back or convert it into shares, and it pays no coupons, so it is issued at a deep discount. You only need to be able to name the four features.
 
 ## Warrants
 
-A **warrant** is a call option written by the company on its own stock: the holder may buy a stated number of **new** shares at a stated price. When exercised, the company issues the new shares and receives the exercise price. Warrants are often attached to bonds as a "sweetener" that lets the issuer pay a lower coupon, much like the conversion feature, except that with a warrant the bond itself stays outstanding.
+A **warrant** is a call option written by the company itself on **new** stock (a regular call option is written on *existing* shares): the holder may buy a stated number of new shares at a stated price. When exercised, the company issues the new shares and receives the exercise price; because the new shares dilute the existing holders, a warrant is worth slightly less than an otherwise identical call option (sibling-book footnote; the course book's chapter does not cover warrants). Warrants are often attached to bonds as a "sweetener" that lets the issuer pay a lower coupon, much like the conversion feature, except that with a warrant the bond itself stays outstanding.
 
 *Study tip: for each of callable, puttable, convertible, sinking fund and warrant, write on paper who holds the option and whether it raises or lowers the bond's price. Check against the tip below.*
 

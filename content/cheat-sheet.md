@@ -35,7 +35,7 @@
 
 ## Chapter 14 · Raising equity capital
 
-- **Private sources: A VC PIC** = Angels, Venture Capital firms, Private equity firms, Institutional investors, Corporate investors. VCs take convertible preferred stock, board seats, invest in stages. Exit: **IPO or be bought.**
+- **Private sources: A VC PIC** = Angels, Venture Capital firms, Private equity firms, Institutional investors, Corporate investors (the course book and the slides name four, without private equity firms). VCs take convertible preferred stock, board seats, invest in stages. Exit: **IPO or be bought.**
 - **Round arithmetic: Post = Pre + New.** New investor's slice = New ÷ Post. Price per share = Pre ÷ existing shares = New ÷ new shares. Founders' stake = Pre ÷ Post. Every round dilutes.
 - **Going public: Liquidity and Capital vs Control and Compliance** (plus disclosure, SOX cost, dispersed ownership).
 - **Process: File, Herring, Road show, Book, Price, Pop.** Underwriter (lead manager + syndicate) → registration statement → preliminary prospectus (red herring) → road show → book building → offer price → first day.
@@ -43,7 +43,7 @@
 - **Four puzzles: POP, WAVES, FEE, FADE** = underpricing, cyclicality (hot/cold markets), high cost (7%), long-run underperformance (3 to 5 years).
 - **Winner's curse: if you got all the shares you asked for, you probably didn't want them.** Uninformed investors are rationed in good deals, filled in bad ones, so IPOs are underpriced on average.
 - **Pop × shares = the gift:** underpricing $= (P_{close} - P_{offer})/P_{offer}$; money left on the table $= (P_{close} - P_{offer}) \times$ shares; net proceeds = offer × shares × (1 − spread).
-- **SEO:** cash offer (anyone) vs rights offer (existing holders, pro rata; protects them from the discount; price after = (old value + new money) ÷ (old + new shares)). **An issue announcement is a bad-news signal:** price falls a few percent, about 1.5% to 3% (adverse selection). SEO costs less than an IPO (~5%).
+- **SEO:** cash offer (anyone) vs rights offer (existing holders, pro rata; protects them from the discount; price after = (old value + new money) ÷ (old + new shares)). **An issue announcement is a bad-news signal:** price falls, by about 1.5% in the book's figure (adverse selection). SEO costs less than an IPO (~5%).
 
 ## Chapter 15 · Debt financing
 

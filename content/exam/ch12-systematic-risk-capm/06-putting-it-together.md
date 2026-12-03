@@ -33,7 +33,7 @@ $E[R_P] = 0.5 \times 7.2\% + 0.5 \times 10.2\% = 3.6\% + 5.1\% = 8.7\%$.
 $\beta_P = 0.5 \times 0.7 + 0.5 \times 1.2 = 0.35 + 0.60 = 0.95$.
 $E[R_P] = 3\% + 0.95 \times 6\% = 3\% + 5.7\% = 8.7\%$.
 
-Either way you get 8.7%. In the exam, do one route for the answer and the other as a check if you have time.
+Either way you get 8.7%. In the exam, do one route for the answer and the other as a check if you have time. (The older edition pairs Pfizer with Google, $\beta = 0.9$: $7.2\%$ and $8.4\%$ average to $7.8\%$, and $\beta_P = 0.8$ gives $3\% + 0.8 \times 6\% = 7.8\%$.)
 
 </div>
 

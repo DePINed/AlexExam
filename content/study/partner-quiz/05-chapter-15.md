@@ -5,7 +5,7 @@ Read the left column aloud. Tick if her answer carries the ideas in the right co
 | # | Ask | A good answer sounds like |
 |---|---|---|
 | 1 | What is a bond's "face value" and what is its "coupon"? | Face value (par, principal) is the amount repaid at maturity. The coupon is the interest paid each period: coupon rate × face value, divided by the number of payments a year. |
-| 2 | What is an "indenture"? | The legal contract between the issuer and the bondholders: principal, maturity, coupon, covenants, call provisions, what counts as default. A trustee administers it for the holders. |
+| 2 | What is an "indenture"? | The formal contract between the issuer and a trust company (the trustee) acting for the bondholders: principal, maturity, coupon, covenants, call provisions, what counts as default. The trustee enforces it and represents the holders in a default. |
 | 3 | What is "yield to maturity"? | The single discount rate that makes the present value of the bond's promised payments equal to its price; the return you earn if you hold it to maturity. |
 | 4 | Define "secured debt" and "unsecured debt". | Secured: backed by specific collateral the lender can seize. Unsecured: a general promise to pay. **"Notes and Debentures are Naked; Mortgage and Asset-backed are Married to collateral."** |
 | 5 | What is a "covenant"? | A restriction in the indenture that protects bondholders, such as limits on dividends or on more borrowing. **"Covenants are handcuffs the borrower wears to borrow cheaper."** |

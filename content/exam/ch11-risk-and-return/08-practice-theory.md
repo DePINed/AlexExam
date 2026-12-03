@@ -121,7 +121,7 @@ The standard deviation is the square root of the variance, so it is in the **sam
 
 <details class="solution"><summary>Show solution</summary>
 
-The classmate computed the **prediction interval for a single year's return** ($9\% \pm 2 \times 20\%$). The question is about the accuracy of the **estimated expected return**, which uses the **standard error** $\mathrm{SE} = \mathrm{SD}/\sqrt{T} = 20\%/\sqrt{25} = 20\%/5 = 4\%$. The 95% confidence interval for the expected return is $9\% \pm 2 \times 4\% = 1\%$ to $17\%$. Next year's return is very uncertain; the long-run average is known much more precisely, but still only to within about ±8 percentage points.
+The classmate computed the **prediction interval for a single year's return** ($9\% \pm 2 \times 20\%$). The question is about the accuracy of the **estimated expected return**, which uses the **standard error** $\mathrm{SE} = \mathrm{SD}/\sqrt{T} = 20\%/\sqrt{25} = 20\%/5 = 4\%$. The 95% confidence interval for the expected return is $9\% \pm 2 \times 4\% = 1\%$ to $17\%$. Next year's return is very uncertain; the long-run average is known much more precisely, but still only to within about ±8 percentage points. (The standard error is a sibling-book topic, not in the course chapter; in the course book and the mock exam, "95% confident" about *next year's return* always means the ± 2 SD prediction interval.)
 
 </details>
 </div>

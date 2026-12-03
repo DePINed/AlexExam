@@ -10,7 +10,7 @@ This lesson has two pairs of words to keep apart. Toggle both switches in this d
 
 ## Primary and secondary shares again
 
-Just as in an IPO, an SEO can include **primary shares** (new shares; the money goes to the company) and **secondary shares** (existing shares sold by, for example, the VCs who are finally exiting; the money goes to them). The underwriting fee is charged on both.
+Just as in an IPO, an SEO can include **primary shares** (new shares; the money goes to the company) and **secondary shares** (existing shares sold by, for example, the VCs who are finally exiting; the money goes to them). The underwriting fee is charged on both. The book's example: in June 1999 RealNetworks sold 4,000,000 shares at \$58 in an SEO, of which 3,525,000 were primary and 475,000 secondary (the founder sold 310,000 of them). Historically an underwriter announced such a sale with a newspaper advertisement called a **tombstone**; today tombstones are purely ceremonial, since investors learn of the deal from the media, the road show and book building.
 
 <div class="memo">
 
@@ -62,8 +62,10 @@ $$
 |---|---|---|
 | Who may buy | Investors at large, through the underwriter | Only *existing* shareholders, in proportion to what they hold |
 | Mechanism | Underwriter builds a book and sells the shares | Each shareholder receives **rights**; a set number of rights lets you buy one new share at the **subscription price** (usually below the market price) |
-| Advantages | The underwriter credibly certifies the issue's quality to outside investors | **Lower cost** (little or no underwriting) and **protects existing shareholders from underpricing**: if the new shares are cheap, existing holders are the ones who get the bargain |
-| Where common | United States (most SEOs) | Historically Europe and the UK |
+| Advantages | The underwriter takes a larger role and so credibly certifies the issue's quality to outside investors (worth most when information is very asymmetric) | **Lower issuance cost** (UK data in the book: 4.6% for an underwritten rights offer against 6.1% for a cash offer) and **protects existing shareholders from underpricing**: if the new shares are cheap, existing holders are the ones who get the bargain |
+| Where common | United States (most SEOs are cash offers; the book calls this a puzzle given the rights offer's advantages) | The United Kingdom, where most seasoned offerings of new shares are rights offers (the slides add Europe generally) |
+
+The book's own illustration of *why* a rights offer protects old holders: a firm holds \$100 in cash and has 50 shares, so each is worth \$2. A **cash offer** of 50 new shares at \$1 leaves \$150 and 100 shares, a price of \$1.50: the newcomers got a \$0.50 windfall per share at the old holders' expense. In a **rights offer** each existing holder may buy one new share for \$1; if all do, the firm is again worth \$150 with 100 shares at \$1.50, but now the \$0.50 windfall goes to the existing holders and exactly offsets the price fall. So a management that fears its stock is underpriced can still raise equity, by rights, without hurting its current shareholders. The catch (a figure from the newer *Corporate Finance* text, not the course book): fewer than 70% of shareholders actually exercise their rights in US rights offerings, even though it pays to, so wealth is transferred from non-participants (mostly small individual investors) to those who do participate.
 
 *Study tip: cover the rights-offer column and reproduce it from the cash-offer column by asking "and what is the opposite?"; the two critical-thinking answers (Q9 and Q10) are the two "Advantages" cells.*
 
@@ -123,17 +125,35 @@ $$
 
 </div>
 
+<div class="key">
+
+**Worked example 6 (the book's rights-offer example; may not be on the slides).** A firm worth \$1 billion has 100 million shares at \$10 and needs \$200 million. Each share gets one right. Plan A: four rights buy one new share at \$8. Plan B: five rights buy *two* new shares at \$5. Which raises more?
+
+*Plan A:* new shares $= 100\text{M}/4 = 25$ million; raised $= 25\text{M} \times 8 = \text{\$}200$ million; shares after $= 125$ million; price after $= 1.2\text{bn}/125\text{M} = \text{\$}9.60 > \$8$, so holders exercise.
+
+*Plan B:* new shares $= 100\text{M} \times 2/5 = 40$ million; raised $= 40\text{M} \times 5 = \text{\$}200$ million; shares after $= 140$ million; price after $= 1.2\text{bn}/140\text{M} = \text{\$}8.57 > \$5$, so holders exercise.
+
+Both raise the same \$200 million. The price falls more under plan B, but participating holders are unharmed either way, and the book proves it with the value of a right: plan A, each right is worth $(9.60 - 8)/4 = \text{\$}0.40$, so a holder has $9.60 + 0.40 = \text{\$}10.00$ per old share, exactly what she started with; plan B, each right is worth $2 \times (8.57 - 5)/5 = \text{\$}1.43$, and $8.57 + 1.43 = \text{\$}10.00$ again. Note the generalised first line: new shares = old shares × (shares per exercise ÷ rights per exercise).
+
+</div>
+
 <div data-diagram="rights-issue"></div>
 
 *Drag the subscription price and see the ex-rights price and the value of a right adjust; the shareholder's total wealth (shares plus rights) stays constant.*
 
 ## The price reaction to an SEO announcement (critical thinking Q11)
 
-On average the share price **falls** when an SEO is announced, by a few percent in US studies (about 1.5% to 3%, depending on the study) (the slides say markets "often react negatively, interpreting them as signals of overvaluation"). The explanation is **adverse selection**, the "lemons problem": managers who look after existing shareholders will sell new shares only when they believe the price is fair *or too high*. Investors know this, so the decision to sell is itself bad news, and the price drops. This is also why a firm's cost of an SEO includes the price fall on the shares it already has, and why the problem-21 style question asks you to recompute after a 2% drop.
+On average the share price **falls** when an SEO is announced, by **about 1.5%** on the announcement day in the book's own chart (Figure 14.9, all US SEOs 2004–2007), after which it stays roughly flat; the book also notes that the price is typically *rising* in the weeks before the announcement, because managers do not like to issue stock when its price has been falling. The value lost can be a significant fraction of the new money raised. (The slides say markets "often react negatively, interpreting them as signals of overvaluation".) The explanation is **adverse selection**, the "lemons problem": the book's used-car dealer who offers a nice-looking sports car for \$5,000 below the usual price makes you suspect a lemon, because he knows more about the car than you do; so when quality is hard to judge, the average quality of what is offered for sale is low. Likewise, managers who look after existing shareholders will sell new shares only when they believe the price is fair *or too high*. Investors know this, so the decision to sell is itself bad news, and the price drops. This is also why a firm's cost of an SEO includes the price fall on the shares it already has, and why the problem-21 style question asks you to recompute after a 2% drop.
+
+<div class="warn">
+
+**How big is the drop?** The course book's figure is **about 1.5%** (Figure 14.9); empirical studies put it anywhere up to about 3%, and the newer *Corporate Finance* text quotes no percentage at all, saying only that the price falls on average. Give "about 1.5%, a few percent" if asked. The book adds two puzzles: a rights issue removes the motive for the price fall (a firm gains nothing by issuing overvalued shares *to its own shareholders*), so it is unclear why US companies do not use more rights issues; and, as after IPOs, firms underperform after an SEO, which suggests the announcement drop is not large enough. (The newer text's explanation for the post-issue underperformance: the issuing firm is about to exercise growth options, which lowers its risk and so its expected return.)
+
+</div>
 
 <div class="memo">
 
-**"An issue announcement is a bad-news signal."** The price falls a few percent (about 1.5% to 3%) when an SEO is announced (adverse selection: managers issue when they think the stock is overvalued). A rights offer protects existing shareholders from being diluted by the discount.
+**"An issue announcement is a bad-news signal."** The price falls, by about 1.5% in the book's figure, when an SEO is announced (adverse selection: managers issue when they think the stock is overvalued). A rights offer protects existing shareholders from being diluted by the discount.
 
 </div>
 
@@ -164,8 +184,8 @@ Close the page and answer on paper:
 1. Primary pays the company; secondary pays the seller.
 2. 38,000,000 ÷ (40 × 0.95) = 38,000,000 ÷ 38 = 1,000,000 shares.
 3. New shares 20M ÷ 5 = 4M; raised 4M × 39 = \$156M; P_ex = (5 × 45 + 39)/6 = 264/6 = \$44.00; right = (45 − 39)/6 = \$1.00.
-4. Rights offer: lower cost and protects existing shareholders from underpricing. Cash offer: the underwriter credibly certifies the issue's quality.
-5. Adverse selection (the lemons problem): managers sell when the stock is fairly valued or overvalued, so investors read the announcement as bad news; the price falls by a few percent (about 1.5% to 3%).
+4. Rights offer: lower cost and protects existing shareholders from underpricing. Cash offer: the underwriter takes a larger role and so credibly certifies the issue's quality.
+5. Adverse selection (the lemons problem): managers sell when the stock is fairly valued or overvalued, so investors read the announcement as bad news; the price falls by about 1.5% on announcement in the book's chart (a few percent in the wider literature).
 
 </details>
 

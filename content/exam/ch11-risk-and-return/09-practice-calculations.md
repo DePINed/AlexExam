@@ -1,6 +1,6 @@
 # Practice: calculations
 
-Twelve problems modelled on module-guide problems 1–7, 9, 12–16, 18 and 25 and on the mock exams, with new numbers. Work each one on paper before opening the solution. Order is easy to hard. Intermediate results to 4 decimals, final answers to 2 decimals or as a percentage.
+Fourteen problems modelled on module-guide problems 1–7, 9, 12–16, 18 and 25 and on the mock exams, with new numbers. Work each one on paper before opening the solution. Order is easy to hard. Intermediate results to 4 decimals, final answers to 2 decimals or as a percentage.
 
 ## Which formula? Read the question's clue words
 
@@ -13,8 +13,10 @@ Before you compute anything, find the clue in the question, name the formula, an
 | "what price … to earn a return of X%", "most you should pay" | Eq. 11.1 solved for a price | $P_1 = P_0(1+R) - Div$ or $P_0 = (Div + P_1)/(1+R)$ |
 | "… shares of A at … and … shares of B at …", "return on your portfolio" | Portfolio return | $V_{\text{start}} = \sum(\text{shares} \times \text{price})$, then $V_{\text{end}}/V_{\text{start}} - 1$ |
 | a table of quarterly prices and dividends, "return for the year" | Compound the period returns, Eq. 11.2 | $1 + R = (1+R_1)(1+R_2)(1+R_3)(1+R_4)$ |
+| the same table, then "what was your dividend yield, what was your capital gain (for the year)?" | The two pieces over the whole year | $\sum Div / P_{\text{start}}$ and $(P_{\text{end}} - P_{\text{start}})/P_{\text{start}}$ |
 | a list of past yearly returns, "average", "variance", "standard deviation", "from this sample" | Eq. 11.3 to 11.5 with $T-1$ | $\bar{R} = \frac{1}{T}\sum R_t$, then the deviation table |
 | "arithmetic and geometric average", "what did €100 grow to", "actually earned per year" | Arithmetic average and the formula-sheet geometric average | $\prod(1+R_t)$, then $[\;]^{1/T} - 1$ |
+| "monthly returns", "monthly variance / standard deviation", "annualise" | Same formulas on the monthly data, then ×12 (mean, variance) and ×√12 (SD) | $\bar{R}_{\text{mo}}$, $\mathrm{Var}_{\text{mo}}$, then $12\bar{R}_{\text{mo}}$, $\sqrt{12}\,\mathrm{SD}_{\text{mo}}$ |
 | "X% probability of a return of …", "type S / type I firms" | Probability-weighted $E[R]$ and $\mathrm{Var}(R)$, then the $\sqrt{N}$ rule | $E[R] = \sum p_R R$; type I: $\mathrm{SD}/\sqrt{N}$; type S: unchanged |
 | "95% prediction (confidence) interval for next year", "95% confident of not losing more than …" | Eq. 11.6 | $\bar{R} \pm 2 \times \mathrm{SD}$; compare the lower limit with the loss limit |
 | "how accurate is the estimate of the expected return", "… years of data", "standard error" | Standard error | $\mathrm{SE} = \mathrm{SD}/\sqrt{T}$, then $\bar{R} \pm 2 \times \mathrm{SE}$ |
@@ -292,6 +294,60 @@ Bank B, one €100m loan: $\mathrm{SD} = 100 \times 0.1960 = €19.60$ million.
 (d) The −37% year: the arithmetic average (3.1%) treats it like any other deviation, whereas the geometric average (0.4%) reflects that losing 37% needs a 59% gain to recover, and the money ended almost where it started. The 24.1% is the volatility of a 500-stock *portfolio*, that is, almost pure systematic risk; a single stock in the index has that plus its own firm-specific volatility, so it is more volatile, but the extra part earns no premium because a diversified investor can remove it.
 
 **Evaluate.** Five years that averaged a positive return on paper produced almost no actual growth. Volatility is costly in realized terms, and only the part you cannot diversify is rewarded.
+
+</details>
+</div>
+
+<div class="question">
+
+**Question 13 (dividend yield and capital gain over a year with several dividends; problems 13–14).** All prices are after the dividend has been paid.
+
+| Date | Price | Dividend |
+|---|---|---|
+| 1 Jan | €25.00 | |
+| 31 Mar | €26.20 | €0.15 |
+| 30 Jun | €24.80 | €0.15 |
+| 30 Sep | €27.10 | €0.15 |
+| 31 Dec | €28.50 | €0.15 |
+
+(a) What was your realized return for the year? (b) What was your dividend yield for the year? (c) What was your capital gain yield? (d) Why do (b) and (c) not add up exactly to (a)?
+
+<details class="solution"><summary>Show solution</summary>
+
+**Plan.** A table of prices and dividends with "return for the year" is the compounding clue (Eq. 11.1 per quarter, then Eq. 11.2). "Dividend yield for the year" and "capital gain" over the year are the two pieces measured over the whole year: all dividends over the starting price, and the price change over the starting price.
+
+**Execute.** (a) Quarterly returns: $(0.15 + 26.20 - 25.00)/25.00 = 0.0540$; $(0.15 + 24.80 - 26.20)/26.20 = -0.0477$; $(0.15 + 27.10 - 24.80)/24.80 = 0.0988$; $(0.15 + 28.50 - 27.10)/27.10 = 0.0572$. Compound: $(1.0540)(0.9523)(1.0988)(1.0572) - 1 = 1.1660 - 1 = 16.60\%$.
+
+(b) Dividend yield $= (4 \times 0.15)/25.00 = 0.60/25.00 = 2.40\%$.
+
+(c) Capital gain yield $= (28.50 - 25.00)/25.00 = 3.50/25.00 = 14.00\%$.
+
+(d) $2.40\% + 14.00\% = 16.40\%$, a little below the 16.60% in (a): the dividends were reinvested in the stock when received and earned the later quarters' returns too. The gap is small because the dividends are small.
+
+**Evaluate.** Most of the year's return was price appreciation (14 of about 16.5 points). Quote the compounded figure as "the realized return" and the two yields as its approximate split.
+
+</details>
+</div>
+
+<div class="question">
+
+**Question 14 (monthly returns and annualising; problem 16).** A stock's last five monthly returns were 2.0%, −1.5%, 3.2%, 0.4% and −0.8%. (a) Arithmetic average monthly return. (b) Geometric average monthly return. (c) Monthly variance. (d) Monthly standard deviation. (e) Convert the average and the standard deviation to annual figures.
+
+<details class="solution"><summary>Show solution</summary>
+
+**Plan.** "Monthly returns" with "average, geometric average, variance, standard deviation" means the usual formulas on the five monthly numbers (divide the variance by $T - 1 = 4$), then annualise with the book's footnote rule: mean and variance × 12, standard deviation × $\sqrt{12}$.
+
+**Execute.** (a) $\bar{R} = (0.020 - 0.015 + 0.032 + 0.004 - 0.008)/5 = 0.033/5 = 0.0066 = 0.66\%$ per month.
+
+(b) Product $= (1.020)(0.985)(1.032)(1.004)(0.992) = 1.0327$; geometric average $= 1.0327^{1/5} - 1 = 0.0065 = 0.65\%$ per month (just below the arithmetic average, as always).
+
+(c) Deviations: 0.0134, −0.0216, 0.0254, −0.0026, −0.0146. Squares: 0.00017956, 0.00046656, 0.00064516, 0.00000676, 0.00021316; sum 0.0015112. $\mathrm{Var} = 0.0015112/4 = 0.0003778$.
+
+(d) $\mathrm{SD} = \sqrt{0.0003778} = 0.0194 = 1.94\%$ per month.
+
+(e) Annual average $= 12 \times 0.66\% = 7.92\%$. Annual variance $= 12 \times 0.0003778 = 0.004534$; annual SD $= \sqrt{12} \times 1.94\% = 3.4641 \times 1.94\% = 6.73\%$ (check: $\sqrt{0.004534} = 6.73\%$ ✓).
+
+**Evaluate.** A monthly SD of about 2% is an annual volatility of about 7%: multiply the SD by $\sqrt{12} \approx 3.46$, never by 12 (that is the variance's factor).
 
 </details>
 </div>

@@ -10,7 +10,7 @@ Twenty seconds a question, no discussion, answer column read aloud only after sh
 | 4 | [15] Coupon over yield: premium or discount? | Premium. Coupon under yield: discount. Equal: par. |
 | 5 | [11] Variance: divide by what? | T − 1 for historical data (lose one for the mean). |
 | 6 | [12] Beta of the market? Of a Treasury bill? | 1 and 0. |
-| 7 | [14] The five sources of private equity. | A VC PIC: Angels, VC firms, Private equity, Institutional, Corporate. |
+| 7 | [14] The five sources of private equity. | A VC PIC: Angels, VC firms, Private equity, Institutional, Corporate. (The course book names four, without private equity.) |
 | 8 | [15] Note and debenture: secured or unsecured? | Unsecured ("naked"). Mortgage and asset-backed bonds are secured. |
 | 9 | [11] Which average to forecast next year? | Arithmetic. Geometric describes the past and is lower. |
 | 10 | [12] Portfolio volatility with correlation +1? | Exactly the weighted average of the volatilities: a + b. No diversification. |
@@ -30,7 +30,7 @@ Twenty seconds a question, no discussion, answer column read aloud only after sh
 | 24 | [15] Private debt in four words. | Lump, Line, Lots, Limited: term loan, revolving line, syndicated loan, private placement. |
 | 25 | [11] Standard error = ? | SD ÷ √T; 95% confidence interval for the true mean is average ± 2 × SE. |
 | 26 | [12] A stock above the SML is…? | Underpriced: a buy, positive alpha. Below: overpriced. |
-| 27 | [14] Price reaction to an SEO announcement? | Falls about 3%: an issue announcement is a bad-news signal (adverse selection). |
+| 27 | [14] Price reaction to an SEO announcement? | Falls a few percent (about 1.5% in the book's figure): an issue announcement is a bad-news signal (adverse selection). |
 | 28 | [15] A Eurobond is…? | A bond in a currency different from the country where it is sold. Not about the euro. |
 | 29 | [11] Volatility of n independent equal risks? | σ ÷ √n: ten stocks, a third of the risk. |
 | 30 | [12] Two ingredients for E[R_P]; four for SD(R_P)? | Weights and expected returns; weights, the two volatilities and the correlation. |

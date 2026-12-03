@@ -102,6 +102,8 @@ $$
 
 Compounding is right because a dividend received in March is reinvested and earns the later returns too. Adding the four quarterly returns is only an approximation.
 
+The book's own illustration (Example 11.2; may not be on the slides) continues the Microsoft story for a full year, 1 November 2004 to 31 October 2005. It computes the return between each pair of dividend dates with Eq. 11.1 (the first is the 8.51% above; the next, from 15 Nov 2004 at \$27.39 to 15 Feb 2005 at \$25.93 with a \$0.08 dividend, is $(0.08 + 25.93 - 27.39)/27.39 = -5.04\%$; then $-1.39\%$, $+6.75\%$, $-5.27\%$) and compounds them: $(1.0851)(0.9496)(0.9861)(1.0675)(0.9473) - 1 = 1.0275 - 1 = 2.75\%$. The book's two take-aways, both quotable in a theory answer: ignoring either dividends or capital gains gives a misleading picture of performance, and realized returns are risky, up and down within the year and only slightly positive at the end.
+
 <div class="memo">
 
 **"Multiply the (1 + R)s, then take the 1 back."** Several periods in a row: turn each return into a growth factor $1 + R$, multiply the factors, subtract 1. Adding returns is the trap; it ignores that earlier gains (and reinvested dividends) earn the later returns.
@@ -130,6 +132,20 @@ Quarterly returns:
 Annual return: $(1.1200)(0.9727)(1.0762)(1.0090) - 1 = 1.1830 - 1 = 0.1830 = 18.30\%$ (rounded to 2 decimals from unrounded factors).
 
 Simply adding the quarterly returns gives $17.79\%$, which is close but not what you earned.
+
+</div>
+
+## Dividend yield and capital gain over a year with several dividends (module-guide problems 13–14)
+
+When the book's problem gives a year of prices with four or five dividends and then asks "what was your dividend yield, and what was your capital gain?", it means the two pieces over the *whole year*: **dividend yield = total dividends received ÷ starting price**, and **capital gain yield = (ending price − starting price) ÷ starting price**. Their sum is close to, but not exactly, the compounded realized return, because the reinvested dividends also earned the later returns.
+
+<div class="key">
+
+**Worked example (book problems 12–13 data).** A stock cost \$33.88 on 1 Jan, paid \$0.17 on 5 Feb (price \$30.67), 14 May (\$29.49), 13 Aug (\$32.38) and 12 Nov (\$39.07), and was sold on 31 Dec for \$41.99. All prices are after the dividend.
+
+Realized return for the year (compound the five periods): $-8.97\%$, $-3.29\%$, $+10.38\%$, $+21.19\%$, $+7.47\%$, so $(0.9103)(0.9671)(1.1038)(1.2119)(1.0747) - 1 = 26.55\%$.
+
+Dividend yield for the year $= (4 \times 0.17)/33.88 = 0.68/33.88 = 2.01\%$. Capital gain yield $= (41.99 - 33.88)/33.88 = 8.11/33.88 = 23.94\%$. Sum $= 25.95\%$: a little below 26.55% because the reinvested dividends grew too. Almost all of the year's return was price appreciation.
 
 </div>
 

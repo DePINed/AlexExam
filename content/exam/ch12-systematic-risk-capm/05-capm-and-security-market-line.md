@@ -10,7 +10,9 @@ $$
 \text{Market risk premium} = E[R_{Mkt}] - r_f
 $$
 
-where $E[R_{Mkt}]$ is the expected return on the market portfolio and $r_f$ is the risk-free interest rate (the yield on short-term government bills). Because the market portfolio is a portfolio of equities, the same number is also called the **equity risk premium**; that is the phrase in the chapter title. It is the reward per unit of systematic risk, i.e. per unit of beta. Exam questions give it to you, either directly ("the market risk premium is 6%") or indirectly ("the expected return on the market is 10% and the risk-free rate is 4%", so the premium is 6%).
+where $E[R_{Mkt}]$ is the expected return on the market portfolio and $r_f$ is the risk-free interest rate (the yield on short-term government bills). Because the market portfolio is a portfolio of equities, the same number is also called the **equity risk premium**; that is the phrase in the chapter title. The textbook estimates it as the historical average excess return of the market: the S&P 500 has beaten U.S. Treasury bonds by 5% to 7% a year on average, depending on the period measured. It is the reward per unit of systematic risk, i.e. per unit of beta. Exam questions give it to you, either directly ("the market risk premium is 6%") or indirectly ("the expected return on the market is 10% and the risk-free rate is 4%", so the premium is 6%).
+
+Two details from the newer sibling edition on the inputs (book material; may not be on the slides). The risk-free rate is taken from government (Treasury) yields, and its maturity is matched to the horizon of the investment: a short-term bill rate for a short-lived project, a long-term (10- to 30-year) bond yield when valuing a stock. For the premium itself, the book reports that the S&P 500 has beaten one-year Treasuries by about 7.7% a year on average since 1926 but by only about 5.0% since 1965 (3.9% over ten-year Treasuries), and that most analysts expect a future premium of roughly 4% to 6% over Treasury bills (3% to 5% over long-term bonds). An alternative "fundamental" estimate of the market's expected return is dividend yield plus expected dividend growth: a 2% yield and 6% growth give 8%.
 
 <div class="warn">
 
@@ -42,17 +44,21 @@ The part $\beta_i \times (E[R_{Mkt}] - r_f)$ is the **risk premium for security 
 
 What the CAPM claims (Critical Thinking question 5): **systematic risk drives expected returns**. Nothing else about the stock, not its total volatility, not its firm-specific risk, enters the formula.
 
+Because investors will not buy a security unless they expect at least this return, the textbook also calls it the security's **required return**. The CAPM is the main method large firms use for the cost of equity: the surveys the book cites found that more than 70% of CFOs, and 85% of a sample of large firms, rely on it, and William Sharpe received the 1990 Nobel Prize for developing it (book facts; may not be on the slides).
+
 Three sanity checks built into the formula:
 
 - $\beta = 0 \Rightarrow E[R] = r_f$. No systematic risk, no premium (the risk-free asset).
 - $\beta = 1 \Rightarrow E[R] = E[R_{Mkt}]$. Average systematic risk earns the market return.
-- $\beta < 0 \Rightarrow E[R] < r_f$. A negative-beta stock has a *negative* risk premium: it pays off when the market falls, so it acts as recession insurance and investors accept a return below the risk-free rate to hold it (textbook problem 29).
+- $\beta < 0 \Rightarrow E[R] < r_f$. A negative-beta stock has a *negative* risk premium: it pays off when the market falls, so it acts as recession insurance and investors accept a return below the risk-free rate to hold it (textbook problem 29). The book's example: a firm with $\beta = -0.30$ when $r_f = 4\%$ and $E[R_{Mkt}] = 10\%$ has $E[R] = 4\% - 0.30 \times 6\% = 2.2\%$.
 
 <div class="memo">
 
 **Zero earns the base, one earns the market, minus earns less than the base.** Use the three checks to catch arithmetic slips: a $\beta = 1$ stock must come out at exactly $E[R_{Mkt}]$; a $\beta$ between 0 and 1 must land between $r_f$ and $E[R_{Mkt}]$; a $\beta > 1$ above the market. If your answer breaks one of these, recompute.
 
 </div>
+
+Where the formula comes from (book material; may not be on the slides). The CAPM rests on three assumptions: (1) investors can buy and sell every security at competitive market prices, without taxes or transaction costs, and can borrow and lend at the risk-free rate; (2) investors hold only efficient portfolios, those with the highest expected return for a given volatility; (3) investors have **homogeneous expectations**, the same estimates of volatilities, correlations and expected returns. Because every security must be owned by someone (supply equals demand), the portfolio all investors then hold, the market portfolio, must be the efficient portfolio, and a security's risk premium is proportional to its beta with the market. The book's two conclusions in one line: the market portfolio is efficient, and the risk premium of any investment is its beta times the market risk premium.
 
 <div class="key">
 
@@ -74,6 +80,8 @@ Step 1: market risk premium $= 10\% - 4\% = 6\%$.
 
 Step 2: $E[R] = 4\% + 0.73 \times 6\% = 4\% + 4.38\% = 8.38\%$.
 
+The older edition's version of this problem adds a distractor: "the market portfolio has an expected return of 10% and a standard deviation of 16%; Johnson & Johnson has a beta of 0.32." The 16% is never used: $E[R] = 4\% + 0.32 \times 6\% = 5.92\%$. The CAPM needs beta, not volatility.
+
 </div>
 
 *Study tip: redo both examples with the page covered, and before each one say aloud which of the three inputs is the "bonus" and whether it still needs $r_f$ subtracted.*
@@ -90,7 +98,7 @@ Turn the sentence around. If investors *expect* (demand) 8.38% from PepsiCo's sh
 
 Two rules:
 
-1. Use the **beta of the project**, which is the beta of the firm's equity if the project is typical for the firm. If the project is in a different line of business, use the beta of firms in *that* business.
+1. Use the **beta of the project**, which is the beta of the firm's equity if the project is typical for the firm. If the project is in a different line of business, use the beta of firms in *that* business. The book's phrase is "comparable firms in the same line of business"; if such a comparable firm is financed entirely by equity, its equity beta is the project beta (a comparable firm with debt has an equity beta that overstates the risk of its assets, an adjustment the book makes in the cost-of-capital chapter, not here).
 2. The cost of capital does not depend on who the investor is or how volatile the project is in isolation; only on its systematic risk.
 
 <div class="key">
@@ -112,6 +120,8 @@ Plot the CAPM on a graph with beta on the horizontal axis and expected return on
 - passing through the market portfolio at $(\beta = 1,\; E[R_{Mkt}])$.
 
 This line is the **security market line (SML)**. It describes the relation between systematic risk and expected return (Critical Thinking question 6). According to the CAPM, **every** security and every portfolio should plot on it, because the only thing that differs between them, as far as expected return is concerned, is beta.
+
+The contrast the book draws (book material; may not be on the slides): if you plot the same stocks against *volatility* instead of beta, there is no clear relation between an individual stock's volatility and its expected return, because part of each stock's volatility is diversifiable and earns nothing. Only when risk is measured as beta does the straight-line relation appear. This is the textbook's Figure 12.9: panel (a) scatters expected return against volatility and shows no pattern (Boston Beer's expected return could not be predicted from its volatility); panel (b) lines the same stocks up on the SML. (The longer sibling edition also draws a line through the risk-free asset and the market in the *volatility* picture, the capital market line; not needed here.)
 
 <div class="memo">
 
@@ -135,7 +145,7 @@ Click each stock in the picture below to see the gap between what it offers and 
 
 <div data-diagram="alpha-on-sml"></div>
 
-That gap is the stock's alpha: positive above the line (underpriced, buy), negative below it (overpriced, avoid); if the CAPM held exactly, every stock would sit on the line and every alpha would be zero.
+That gap is the stock's alpha: positive above the line (underpriced, buy), negative below it (overpriced, avoid); if the CAPM held exactly, every stock would sit on the line and every alpha would be zero. The book defines alpha as the difference between a stock's expected return and the return the SML requires for its beta; estimated from past returns (the regression intercept of lesson 04) it is a risk-adjusted measure of past performance, and the book notes that past alphas do not tend to persist, unlike betas.
 
 <div class="key">
 

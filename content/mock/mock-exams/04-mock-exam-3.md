@@ -40,7 +40,7 @@ Why the others are wrong: A is a **firm commitment** IPO. C is a **best-efforts*
 
 **Answer: FALSE.**
 
-Underpricing means the first-day market price is above the offer price. The winners are the investors who bought at the offer price: they earn the first-day jump. The underwriters also benefit indirectly, because handing out underpriced shares strengthens their relationships with those investor clients. The **losers are the pre-IPO shareholders**: the company sold new shares for less than the market was willing to pay, so it raised less cash (or gave up a larger slice of the firm) than necessary. The amount lost is the "money left on the table" $=$ (closing price $-$ offer price) $\times$ shares sold.
+Underpricing means the first-day market price is above the offer price. The winners are the investors who bought at the offer price: they earn the first-day jump. The underwriters also benefit: a low offer price cuts their risk of being left with unsold shares in a firm-commitment deal (and pleases their investor clients). The **losers are the pre-IPO shareholders**: the company sold new shares for less than the market was willing to pay, so it raised less cash (or gave up a larger slice of the firm) than necessary. The amount lost is the "money left on the table" $=$ (closing price $-$ offer price) $\times$ shares sold.
 
 </details>
 </div>
@@ -320,7 +320,7 @@ D) About 99%
 
 **Answer: B.**
 
-For a normal distribution roughly **two-thirds** (68%) of outcomes fall within one standard deviation of the mean and **95%** within two standard deviations. The 95% figure is what the prediction interval $\bar R \pm 2\,\mathrm{SD}(R)$ uses. The slides' S&P 500 example with average 3.1% and SD 24.1% says "many annual returns will fall roughly within 3.1% ± 24.1%" (one SD, about two-thirds of years) and gives −45.1% to +51.3% as the 95% range (two SDs).
+For a normal distribution roughly **two-thirds** (68%) of outcomes fall within one standard deviation of the mean and **95%** within two standard deviations. The 95% figure is what the prediction interval $\bar R \pm 2\,\mathrm{SD}(R)$ uses. The slides' S&P 500 example with average 3.1% and SD 24.1% (the book's Examples 11.3 and 11.4) says "many annual returns will fall roughly within 3.1% ± 24.1%" (one SD, about two-thirds of years) and gives −45.1% to +51.3% as the 95% range (two SDs).
 
 Why the others are wrong: C is the two-standard-deviation band. D is roughly three standard deviations. A has no basis.
 
@@ -551,7 +551,7 @@ $r_E = 3.5\% + 1.6 \times 6.0\% = 3.5\% + 9.6\% = 13.10\%$.
 
 **Answer: TRUE.**
 
-$E[R_i] = r_f + \beta_i(E[R_{Mkt}] - r_f)$; with $\beta_i < 0$ and a positive market risk premium, the second term is negative and $E[R_i] < r_f$. A negative-beta stock tends to rise when the market falls, so it acts as "recession insurance" for a diversified portfolio. Investors value that insurance and are willing to pay for it by accepting an expected return below the risk-free rate. Such stocks are rare in practice (gold-mining companies are the usual example cited), but the logic is a direct consequence of pricing only systematic risk.
+$E[R_i] = r_f + \beta_i(E[R_{Mkt}] - r_f)$; with $\beta_i < 0$ and a positive market risk premium, the second term is negative and $E[R_i] < r_f$. A negative-beta stock tends to rise when the market falls, so it acts as "recession insurance" for a diversified portfolio. Investors value that insurance and are willing to pay for it by accepting an expected return below the risk-free rate. Such stocks are rare in practice (the book's example is Bankruptcy Auction Services, a firm whose business picks up in recessions; gold stocks, often cited, show small *positive* betas in the newer edition's beta table), but the logic is a direct consequence of pricing only systematic risk.
 
 </details>
 </div>
@@ -625,7 +625,7 @@ d) Using the CAPM, what is Helder's cost of equity? Compare it with the after-ta
 **Execute.**
 
 a) Each share nets $€25.00 \times (1 - 0.05) = €23.75$.
-Shares needed $= \dfrac{€50{,}000{,}000}{€23.75} = 2{,}105{,}263$ shares (rounded up). Gross proceeds $= 2{,}105{,}263 \times €25 = €52.63$ million, of which €2.63 million goes to the underwriter.
+Shares needed $= \dfrac{€50{,}000{,}000}{€23.75} = 2{,}105{,}263.2$, so $2{,}105{,}264$ shares (rounded up). Gross proceeds $= 2{,}105{,}264 \times €25 = €52.63$ million, of which €2.63 million goes to the underwriter.
 
 b) Face value needed $= \dfrac{€50{,}000{,}000}{1 - 0.02} = \dfrac{€50{,}000{,}000}{0.98} = €51{,}020{,}408$ (about €51.02 million). Fees $= 0.02 \times €51.02\text{M} = €1.02$ million.
 Annual interest $= 0.07 \times €51{,}020{,}408 = €3{,}571{,}429$ (about €3.57 million).

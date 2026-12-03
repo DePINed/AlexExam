@@ -72,7 +72,7 @@ Another (problem 22): average 12%, SD 20%, you cannot tolerate a loss beyond 30%
 
 ## A sharper question: how sure are we about the *average* itself?
 
-The prediction interval describes next year's **single** return. A different question is: how accurate is our estimate of the **expected return**? The historical average is only an estimate, and its accuracy is measured by the **standard error** (SE):
+The prediction interval describes next year's **single** return. A different question is: how accurate is our estimate of the **expected return**? The historical average is only an estimate, and its accuracy is measured by the **standard error** (SE). (Sibling-book topic: the course book's chapter does not cover the standard error, and the exam's "95% confidence interval" questions have so far meant the ± 2 SD prediction interval above. Learn this section as background and for the √N idea it introduces.)
 
 $$
 \mathrm{SE} = \frac{\mathrm{SD}(R)}{\sqrt{\text{number of observations}}} \qquad\qquad \text{95\% confidence interval for } E[R] = \bar{R} \pm 2 \times \mathrm{SE}
@@ -96,7 +96,11 @@ $\mathrm{SE} = 0.197/\sqrt{96} = 0.197/9.798 = 0.0201 = 2.01\%$.
 
 Compare: next year's return is predicted between −27.2% and 51.6% (very wide), but the long-run average is pinned down to within about ±4 percentage points. Even 96 years of data leaves real uncertainty about the expected return, which is one reason estimates of the market risk premium differ between textbooks.
 
+The book's shorter version (book example; may not be on the slides): with only the 17 years 2005–2021 (average 12.0%, volatility 16.7%), $\mathrm{SE} = 16.7\%/\sqrt{17} = 4.0\%$ and the 95% confidence interval is $12.0\% \pm 8.0\%$, from 4.0% to 20.0%. With a few years of data we cannot reliably estimate a stock's expected return at all.
+
 </div>
+
+**Why past returns are an imperfect guide** (sibling-book points; not in the course chapter, which only says that an average over a few years is imprecise and that more data gives more precision). The book names two difficulties with reading the expected return off history. First, we never observe what investors *expected*, only what they *realized*: nobody expected −37% from the S&P 500 in 2008. Only if investors are on average neither too optimistic nor too pessimistic will the average realized return match the expected return. Second, even then the average is only an *estimate* and carries estimation error, measured by the standard error. The $\mathrm{SD}/\sqrt{T}$ formula assumes the yearly returns are **independent and identically distributed (IID)**: the same distribution every year, with no year's return depending on earlier years, like repeated coin flips. Because individual stocks are more volatile than portfolios and often have short histories, their past average return is *not* a reliable estimate of their expected return; that is why the book turns to measuring risk (and, in Chapter 12, beta) instead.
 
 *Study tip: say the distinction aloud until it is automatic: "prediction interval, next year's return, two SDs; confidence interval for the average, two SEs, SE is SD over root T."*
 
@@ -110,6 +114,8 @@ Compare: next year's return is predicted between −27.2% and 51.6% (very wide),
 
 Plot each **large portfolio** (T-bills, corporate bonds, world portfolio, S&P 500, small stocks) with volatility on the horizontal axis and average return on the vertical axis. The points line up: more volatility, more average return. That is the **risk–return trade-off**, and it is why investors must be compensated with a **risk premium** (average return above the risk-free T-bill rate) for holding volatile portfolios.
 
+The course book computes this without naming it: over 2005–2009 the S&P 500 averaged 3.1% and T-bills 2.0%, so investors earned 1.1% more for holding stocks. The sibling text calls the figure the **excess return**: the average return of an investment minus the average return of Treasury bills over the same period, which measures the average risk premium investors actually earned (sibling-book term; may not be on the slides). For 1926–2021: small stocks $18.6\% - 3.3\% = 15.3\%$, S&P 500 $8.9\%$, corporate bonds $2.9\%$, T-bills $0.0\%$. The book also adds a mid-cap portfolio to the plot; it lands between the S&P 500 and small stocks, on the same rising line.
+
 Look at where the four asset classes sit and check that they climb from bottom-left to top-right.
 
 <div data-diagram="risk-return-history"></div>
@@ -120,6 +126,7 @@ Now add **individual stocks** to the same plot. Two things stand out (book Figur
 
 1. Almost every individual stock has **higher volatility** than the S&P 500 portfolio, even though the S&P 500 is made of those stocks. Mock exam: "The volatility of an individual stock is more than the volatility of a well-diversified portfolio of stocks" → **TRUE**.
 2. Among individual stocks there is **no clear relationship** between volatility and average return. A stock with 50% volatility does not reliably earn more than one with 30%. Larger stocks tend to have lower volatility than smaller stocks, but the tidy line that works for portfolios breaks down.
+3. (Book point 3 of 3; may not be on the slides.) All individual stocks have **lower returns and/or higher risk** than the large portfolios: they sit below and to the right of the portfolio line, so extrapolating that line to a single stock overstates the return it earned.
 
 Look at the cloud of single stocks below and try to draw a line through it; you cannot.
 

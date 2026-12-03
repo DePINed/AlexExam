@@ -84,7 +84,7 @@ Underpricing $= (26 - 20)/20 = 30\%$. Money left on the table $= 6 \times 5{,}00
 
 <details class="solution"><summary>Show solution</summary>
 
-Adverse selection (the lemons problem). Managers acting for existing shareholders prefer to sell new shares when the stock is fairly valued or overvalued, not when it is cheap. Investors infer from the decision to sell that the shares are probably overvalued, so the price drops on the announcement, by a few percent on average (about 1.5% to 3%).
+Adverse selection (the lemons problem). Managers acting for existing shareholders prefer to sell new shares when the stock is fairly valued or overvalued, not when it is cheap. Investors infer from the decision to sell that the shares are probably overvalued, so the price drops on the announcement (about 1.5% on the announcement day in the book's chart; the value lost can be a significant fraction of the money raised).
 
 </details>
 </div>

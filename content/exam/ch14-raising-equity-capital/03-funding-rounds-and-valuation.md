@@ -71,6 +71,16 @@ Notice that the \$100,000 you originally paid is irrelevant: value is always mea
 
 </div>
 
+<div class="key">
+
+**The book's real round (RealNetworks, 1995; book example, may not be on the slides).** The founder held 13,713,439 Series A shares (bought for about \$1 million, roughly \$0.07 each). The first outside round, Series B, sold 2,686,567 new shares at \$0.67.
+
+*Pre-money:* $13{,}713{,}439 \times 0.67 \approx \text{\$}9.2$ million. *Post-money:* $16{,}400{,}006 \times 0.67 \approx \text{\$}11.0$ million $= 9.2 + 1.8$ ✓. *Ownership:* founder 83.6%, Series B 16.4% ($= 1.8/11.0$).
+
+The same company then raised Series C (\$1.96 a share, \$5.7M, venture capital), Series D (\$7.53, \$17.9M, venture capital) and Series E (\$8.99, \$30.0M, Microsoft as a corporate investor): the price per share and the amount raised both climb as the firm matures, and the investor type follows the lifecycle of lesson 02 (angels in B, VCs in C and D, a corporation in E).
+
+</div>
+
 <div class="memo">
 
 **The latest price prices every share.** What anyone *paid* in an earlier round never enters a valuation. Pre-money, post-money and the value of each stake all use the price of the round you are looking at, applied to *all* shares, old and new. If a question tempts you with the founder's original \$100,000, ignore it.
@@ -97,7 +107,7 @@ Dilution is the price of growth. The higher the share price you negotiate, the f
 
 <div class="key">
 
-**Worked example 2 (Facebook, slide 11).** The slide shows Facebook's rounds. In mid-2004 an angel put in \$500,000 for 10% of the firm; the Series B round in April 2006 raised \$27.5 million for 5%; Series C (2007–08) raised \$375 million for 2.5%.
+**Worked example 2 (Facebook, slide 11).** The slide shows Facebook's rounds. In 2004 an angel (Peter Thiel, in September 2004, says the book) put in \$500,000 for 10% of the firm; the Series B round in April 2006 raised \$27.5 million for 5%; Series C (2007–08) raised \$375 million for 2.5%. (The percentages and the later rounds are the slides' figures; the book confirms only the \$500,000 angel cheque.)
 
 Implied (post-money) valuations: $500{,}000 / 0.10 = \text{\$}5$ million; $27{,}500{,}000 / 0.05 = \text{\$}550$ million; $375{,}000{,}000 / 0.025 = \text{\$}15$ billion. The founder's stake fell from 100% to 90% after the angel round and kept falling with each round, yet the *value* of that stake exploded because the price per share rose so fast. Dilution is not loss when the price rises more than the percentage falls.
 
@@ -106,6 +116,18 @@ Implied (post-money) valuations: $500{,}000 / 0.10 = \text{\$}5$ million; $27{,}
 <div class="warn">
 
 **Slide typo.** Slide 11 prints the Series B line as "27,500,000 / 0.5 = 550,000,000". The arithmetic only works with 0.05 (a 5% stake): 27.5 million ÷ 0.05 = 550 million. Use 5%, and the \$550 million answer, in the exam.
+
+</div>
+
+<div class="key">
+
+**Worked example 2b: comparing two VC offers (the book's problem 3; module-guide problem 3).** You own 100% of your start-up, 10 million shares. Offer 1: \$3 million for 1 million new shares. Offer 2: \$2 million for 500,000 new shares.
+
+*Offer 1:* price $= 3{,}000{,}000 / 1{,}000{,}000 = \text{\$}3.00$; post-money $= 11{,}000{,}000 \times 3 = \text{\$}33$ million; your stake $= 10/11 = 90.91\%$, so dilution $= 9.09\%$; dilution per dollar $= 9.09\% / \text{\$}3\text{M} = 3.03\%$ per million raised.
+
+*Offer 2:* price $= 2{,}000{,}000 / 500{,}000 = \text{\$}4.00$; post-money $= 10{,}500{,}000 \times 4 = \text{\$}42$ million; your stake $= 10/10.5 = 95.24\%$, dilution $= 4.76\%$; per dollar $= 4.76\% / \text{\$}2\text{M} = 2.38\%$ per million.
+
+Offer 2 values the firm higher (\$4 a share) and costs you less ownership per dollar; offer 1 brings more cash. The difference in dilution is $9.09\% - 4.76\% = 4.33$ percentage points.
 
 </div>
 

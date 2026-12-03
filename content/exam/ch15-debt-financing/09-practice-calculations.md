@@ -4,7 +4,7 @@ Modelled on module-guide Problems 1, 2, 3, 5, 11, 13, 14, 15, 16 and the mock-ex
 
 ## Which formula? Read the question's clue words
 
-Every calculation in this chapter is one of nine types. Find the clue, name the formula, write the first line, and the rest is arithmetic.
+Every calculation in this chapter is one of eleven types. Find the clue, name the formula, write the first line, and the rest is arithmetic.
 
 | Clue words in the question | Formula to reach for | First line to write on paper |
 |---|---|---|
@@ -17,6 +17,8 @@ Every calculation in this chapter is one of nine types. Find the clue, name the 
 | "conversion ratio", "conversion price", "face value of \$…" | Conversion price = face ÷ ratio | Conversion price $= FV / \text{ratio}$ |
 | "share price", "should the holder convert", "transaction costs of converting", "call the bonds" | Conversion value = ratio × share price; compare with face (or face + costs, or the call price) | Conversion value $= \text{ratio} \times P_{\text{share}}$ |
 | "callable in one year at …", "yield to call", "yield to worst", price per 100 | One-period YTC = (CPN + call price)/price − 1; YTM by trial and error with the bond formula | YTC $= (\mathrm{CPN} + \text{call})/\text{price} - 1$ |
+| "callable in two years", "semiannual", "yield to call" | YTC = the $y$ that prices the coupons up to the call date plus the call price (bond formula with $N$ = periods to call, FV = call price) | CPN $=$ …, $N_{\text{call}} =$ …, FV $=$ call price |
+| "covenant", "quick ratio", "dividends only out of earnings after the issue", "net tangible assets to debt" | Max dividend = quick assets − minimum ratio × current liabilities (capped by post-issue earnings); merger allowed if combined net tangible assets ÷ combined debt ≥ minimum | Quick assets $=$ CA $-$ inventory; debt $=$ assets $\div$ ratio |
 
 *Study tip: before you start the set, cover the middle and right-hand columns and reproduce them from the clue words alone.*
 
@@ -272,6 +274,80 @@ Price $= 216.6877 + 837.4843 = \$1{,}054.17$.
 (b) Bond Y promises the same cash flows, but the issuer can take it back at \$1,020 at any moment, and with yields at 4% it will. Nobody pays more than roughly **\$1,020** (plus at most one coupon's worth if the call is not immediate) for it. The call provision costs the holder about $1{,}089 - 1{,}020 = \$69$ of value.
 
 **Evaluate.** This is the numerical version of Critical Thinking 8: the callable bond's price is capped near the call price, so it sells for less and yields more than the non-callable bond.
+
+</details>
+</div>
+
+<div class="question">
+
+**Question 15 (yield to call with a two-year call date, book Problem 7 type).** A 5-year bond pays a 7% coupon **semiannually** and trades at 104 (per 100 face). It can be called at par in **two years** or on any coupon date after that. (a) What is its yield to maturity? (b) Its yield to call? (c) Its yield to worst?
+
+<details class="solution"><summary>Show solution</summary>
+
+**Plan.** "Semiannual" means halve, halve, double: CPN $= 3.5$ per half-year. For the YTM, $N = 10$ and FV $= 100$. For the YTC, stop at the call date: $N = 4$ and FV $=$ call price $= 100$. Solve each for the half-year rate $y$ (trial and error on paper, RATE on a calculator) and double it.
+
+**Execute.**
+
+(a) YTM: $3.5 \times \frac{1}{y}[1 - \frac{1}{(1+y)^{10}}] + \frac{100}{(1+y)^{10}} = 104$ → $y = 3.03\%$ per half-year (check: at 3.03% the price is 103.9), so **YTM $= 6.06\%$**.
+
+(b) YTC: $3.5 \times \frac{1}{y}[1 - \frac{1}{(1+y)^{4}}] + \frac{100}{(1+y)^{4}} = 104$ → $y = 2.44\%$ per half-year (check: at 2.44% the price is 104.0), so **YTC $= 4.88\%$**.
+
+(c) The bond trades at a **premium** (7% coupon above the 6.06% market yield), so the call is likely and the **yield to worst is the YTC, 4.88%**.
+
+**Evaluate.** The one-period shortcut $(3.5 + 100)/104 - 1$ would be wrong here because the first call is four coupon dates away; the YTC is a YTM that stops at the call date. Premium → YTC below YTM, as the rule says.
+
+</details>
+</div>
+
+<div class="question">
+
+**Question 16 (dividend covenant, book Problem 4 type).** Your bonds carry two covenants: dividends may be paid only out of earnings made after the issue, and the firm must keep a quick ratio $(\text{current assets} - \text{inventory}) / \text{current liabilities}$ of at least 1.2. This year's net income is \$55 million. Cash is \$24 million, receivables \$16 million, inventory \$12 million and current liabilities \$20 million. (a) What is the largest dividend you can pay? (b) What if net income had been only \$10 million?
+
+<details class="solution"><summary>Show solution</summary>
+
+**Plan.** A dividend is paid in cash, which is a quick asset, so each dollar paid lowers the numerator of the quick ratio. Find how much cash can leave before the ratio hits 1.2, then compare with the earnings limit.
+
+**Execute.** Quick assets $= 24 + 16 = \$40$ million (inventory is excluded). Minimum quick assets $= 1.2 \times 20 = \$24$ million. Room $= 40 - 24 = \$16$ million.
+
+(a) Earnings allow up to \$55 million; the quick-ratio covenant allows \$16 million. **Maximum dividend \$16 million**, with the quick ratio ending exactly at $24 / 20 = 1.2$.
+
+(b) With net income of \$10 million the earnings covenant binds first: **maximum dividend \$10 million**.
+
+**Evaluate.** Always compute both limits and take the smaller. If the quick ratio is already below the minimum before any payout (the book's own problem is built that way), the answer is zero.
+
+</details>
+</div>
+
+<div class="question">
+
+**Question 17 (merger covenant, book Problem 5 type).** Your firm has \$300 million of net tangible assets and a net-tangible-assets-to-debt ratio of 3:1. You want to acquire a firm one third your size (net tangible assets \$100 million) whose ratio is 1.25:1. Your bond covenant requires the combined firm to keep a ratio of at least 2:1. (a) Can you do the deal? (b) What if the covenant minimum were 2.5:1?
+
+<details class="solution"><summary>Show solution</summary>
+
+**Plan.** Turn each ratio into a debt figure (debt = assets ÷ ratio), add the assets and the debts, and recompute the ratio for the combined firm.
+
+**Execute.** Your debt $= 300 / 3 = \$100$ million. Target's debt $= 100 / 1.25 = \$80$ million. Combined ratio $= (300 + 100) / (100 + 80) = 400 / 180 = 2.22$.
+
+(a) $2.22 \ge 2$: the covenant is satisfied, you **can** acquire the firm.
+
+(b) $2.22 < 2.5$: the deal would **violate** the covenant; you would need to repay some debt or finance part of the deal with equity first.
+
+**Evaluate.** The target's low ratio drags the combined ratio down; a covenant like this is exactly how bondholders stop the firm from loading up on an acquisition's debt.
+
+</details>
+</div>
+
+<div class="question">
+
+**Question 18 (call a convertible or not, book Problem 11 and module-guide Problem 16 type).** A company's convertible notes (\$1,000 face, 0% coupon) have a conversion ratio of 107.565 shares and are now callable at par. The share price is \$6.74. (a) What would bondholders receive per bond by converting? (b) By accepting the call? (c) If the firm calls, what do bondholders do? (d) Above what share price would the answer flip?
+
+<details class="solution"><summary>Show solution</summary>
+
+**Plan.** Conversion value = ratio × share price; compare with the call price (par, \$1,000). The flip point is the conversion price = face ÷ ratio.
+
+**Execute.** (a) $107.565 \times 6.74 = \$725$. (b) \$1,000 (par). (c) \$725 < \$1,000, so bondholders **accept the call** and take \$1,000 in cash. (d) Conversion price $= 1{,}000 / 107.565 = \$9.30$; above that, converting beats the call.
+
+**Evaluate.** These are the book's RealNetworks numbers: on 1 July 2008 the firm called its 2003 convertible subordinated notes and, with the stock at \$6.74, paid out \$100 million in cash because nobody converted. A call only forces conversion when the stock is above the conversion price (compare Question 12).
 
 </details>
 </div>

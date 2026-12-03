@@ -10,10 +10,12 @@ The return of a portfolio is a weighted average. Its risk is **not**. When you c
 
 ## 1. The idea: diversification depends on co-movement
 
-Table 12.2 in the slides shows three hypothetical stocks (North Air, West Air, Texas Oil) with the **same** average return (10%) and the **same** volatility. Yet:
+Table 12.2 (in the textbook and on the slides) shows three hypothetical stocks (North Air, West Air, Texas Oil) with the **same** average return (10%) and the **same** volatility. Yet:
 
 - a 50/50 portfolio of the two airlines is only slightly less volatile than either airline, because airlines move together (when one does well, so does the other);
 - a 50/50 portfolio of West Air and Texas Oil is *much* less volatile than either stock, because when airlines did badly the oil stock did well, and vice versa.
+
+The book's numbers for that table (book figures; may not be on the slides): each stock has an average return of 10% and a volatility of 13.4%; the airline pair has volatility 12.1% and the airline + oil pair only 5.1%. The two correlations behind those figures are about $+0.62$ (the two airlines) and about $-0.71$ (West Air with the oil stock). Both portfolios still average 10%: the risk reduction costs nothing in average return.
 
 Two lessons the slides state explicitly:
 
@@ -30,7 +32,7 @@ The two stocks' own volatilities never change; only how they move together chang
 
 ## 2. Measuring co-movement: covariance and correlation
 
-**Covariance**, $\mathrm{Cov}(R_i, R_j)$, is the expected product of the two stocks' deviations from their means. Positive when they tend to move in the same direction, negative when they move opposite. Its units (percent squared) are hard to interpret, so we scale it.
+**Covariance**, $\mathrm{Cov}(R_i, R_j)$, is the expected product of the two stocks' deviations from their means. Positive when they tend to move in the same direction, negative when they move opposite. Its units (percent squared) are hard to interpret, so we scale it. From a return history it is estimated as $\mathrm{Cov}(R_i,R_j) = \frac{1}{T-1}\sum_t (R_{i,t}-\overline{R}_i)(R_{j,t}-\overline{R}_j)$, dividing by $T - 1$ exactly as the sample variance does (book formula; may not be on the slides).
 
 **Correlation** is scaled covariance:
 
@@ -111,6 +113,21 @@ $\mathrm{SD}(R_P) = \sqrt{0.0691} = 0.263 = 26.3\%$.
 
 </div>
 
+(The older edition of the textbook runs the same example with Apple (volatility 41%), Microsoft (28%) and Starbucks (32%), correlations with Apple 0.48 and 0.38: Apple + Microsoft gives $\sqrt{0.0892} = 29.9\%$ and Apple + Starbucks $\sqrt{0.0926} = 30.4\%$. Same lesson: Starbucks is the more volatile partner, but its lower correlation almost cancels that out. Good extra practice.)
+
+<div class="key">
+
+**Worked example (Example 12.4 in the textbook: reducing risk without sacrificing return).** You expect Target to return 6% and Berkshire Hathaway 5%; their volatilities are 26% and 17% and their correlation is 0.28. Compare holding only Target with a 50/50 split.
+
+All in Target: $E[R] = 6\%$, $\mathrm{SD} = 26\%$.
+
+50/50: $E[R_P] = 0.5 \times 6\% + 0.5 \times 5\% = 5.5\%$.
+$\mathrm{Var}(R_P) = (0.5)^2(0.17)^2 + (0.5)^2(0.26)^2 + 2(0.5)(0.5)(0.28)(0.17)(0.26) = 0.0072 + 0.0169 + 0.0062 = 0.0303$, so $\mathrm{SD}(R_P) = \sqrt{0.0303} = 17.4\%$.
+
+**Evaluate.** Giving up half a point of expected return cuts the volatility from 26% to 17.4%, almost down to Berkshire's own 17% while keeping more of Target's return. That is the point of portfolios: choose stocks with low correlation and similar expected returns, and you reach your target return at much lower risk.
+
+</div>
+
 *Study tip: write Equation 12.4 from memory three times before the practice set, saying "a squared, b squared, two a b rho, then root" as you write each piece.*
 
 <div class="memo">
@@ -143,7 +160,7 @@ The correlation only touches the third term, so you can see the whole story by h
 
 Three facts to remember:
 
-- **$\rho = +1$:** the portfolio volatility equals the weighted average of the two volatilities ($0.5 \times 43\% + 0.5 \times 43\% = 43\%$). This is the *only* case with no diversification benefit. For any $\rho < 1$ the portfolio volatility is strictly below the weighted average. This is the answer to Critical Thinking question 3: the risk of a portfolio is not the weighted average of the risks because diversification eliminates the independent risks.
+- **$\rho = +1$:** the portfolio volatility equals the weighted average of the two volatilities ($0.5 \times 43\% + 0.5 \times 43\% = 43\%$). This is the *only* case with no diversification benefit. For any $\rho < 1$ the portfolio volatility is strictly below the weighted average. The book states the general rule as $\mathrm{SD}(R_P) = \sum_i w_i\,\mathrm{SD}(R_i)\,\mathrm{Corr}(R_i,R_P) < \sum_i w_i\,\mathrm{SD}(R_i)$: each stock contributes its own volatility scaled by its correlation with the portfolio, so the sum falls short of the weighted average unless every correlation is $+1$. This is the answer to Critical Thinking question 3: the risk of a portfolio is not the weighted average of the risks because diversification eliminates the independent risks.
 - **$\rho = 0$:** the cross term vanishes; $\mathrm{Var}(R_P) = w_1^2 \mathrm{SD}_1^2 + w_2^2 \mathrm{SD}_2^2$. (This is the mock-exam IBM/Microsoft question.)
 - **$\rho = -1$:** the two stocks are perfect hedges. With equal volatilities and equal weights the variance is exactly zero: a risk-free portfolio built from two risky stocks. (With unequal volatilities you need unequal weights to get to zero, but some reduction is always possible.)
 
@@ -159,7 +176,9 @@ Add a third, fourth, … stock and the same logic continues: the variance of an 
 
 - The volatility of a large, well-diversified portfolio is determined by how correlated the stocks are, not by how volatile each one is. Independent (firm-specific) risk is diversified away; the common (market) risk is not.
 - If stocks were completely uncorrelated (the "type I firms" in the mock exam), the portfolio volatility would fall like $\mathrm{SD}/\sqrt{n}$: with 20 independent firms, each with volatility 22.91%, the portfolio volatility is $22.91\%/\sqrt{20} = 5.12\%$. If they all move together ("type S firms", $\rho = 1$), there is no reduction at all and the portfolio of 20 firms still has volatility 22.91%.
-- Realistic stocks sit in between (average correlations around 0.2 to 0.4), which is why the volatility of a diversified stock portfolio flattens out at a floor well above zero: the market risk. This is why the volatility of an individual stock is higher than the volatility of a well-diversified portfolio (a true/false question in the mock exam: **true**).
+- Realistic stocks sit in between: the book's typical large stock has a volatility of about 40% and a typical correlation with other large stocks of about 0.25 to 0.3 (the textbook's Figure 12.4 uses 0.28; every pair in the slides' Table 12.3 is positive). That is why the volatility of a diversified stock portfolio flattens out at a floor well above zero: the market risk. This is why the volatility of an individual stock is higher than the volatility of a well-diversified portfolio (a true/false question in the mock exam: **true**).
+
+The book's formula for an equally weighted portfolio of $n$ stocks (book formula; may not be on the slides) is $\mathrm{Var}(R_P) = \frac{1}{n}(\text{average variance}) + \left(1 - \frac{1}{n}\right)(\text{average covariance})$. As $n$ grows the first term vanishes and the variance converges to the average covariance, so the floor is $\sqrt{\text{average covariance}}$: with 40% volatilities and correlation 0.28 (the textbook's Figure 12.4) it is $\sqrt{0.28} \times 40\% = 21.2\%$. The figure's own table shows the path: 1 stock 40.0%, 2 stocks 32.0%, 3 stocks 28.8%, 5 stocks 26.0%, 10 stocks 23.7%, 30 stocks 22.1%, 100 stocks 21.5%, 1,000 stocks 21.2%. Nearly half of a single stock's volatility is diversified away; the benefit is largest at the start (one to two stocks: 8 points; four to five: 1.1 points) and almost all of it is reached with about 30 stocks. The floor depends only on the correlation: a portfolio of stocks from one industry (correlation 0.60) bottoms out at $\sqrt{0.60} \times 40\% = 31.0\%$, while an international portfolio (correlation 0.10) reaches $\sqrt{0.10} \times 40\% = 12.6\%$. Lower correlation, lower floor.
 
 <div class="tip">
 

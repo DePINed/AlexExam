@@ -36,7 +36,7 @@ A handy size check for that gap (standard term; may not be on the slides): when 
 
 <div class="key">
 
-**Worked example (problem 16).** A stock returned 5%, −2%, 4%, 8% and −1% over five years.
+**Worked example (problem 16).** A stock returned 5%, −2%, 4%, 8% and −1% over five periods (the book's problem says five *months*; the arithmetic is the same, and lesson 04 shows how monthly figures are annualised).
 
 Arithmetic average: $(0.05 - 0.02 + 0.04 + 0.08 - 0.01)/5 = 0.14/5 = 0.028 = 2.80\%$.
 
@@ -86,6 +86,10 @@ The slides show the value of \$100 invested at the end of 1925 in five portfolio
 | CPI (inflation) | about \$1,560 | | |
 
 *Study tip: cover the three right-hand columns and reproduce the ranking plus the four averages (18.6, 12.2, 6.2, 3.3) from memory. Both mock exams test the ranking as true/false.*
+
+**What the five portfolios are** (book definitions; may not be on the slides). *S&P 500*: 90 large US stocks up to 1957, 500 after that. *Small stocks*: NYSE stocks whose market capitalisation is in the bottom 20%, rebalanced quarterly. *World portfolio*: international stocks from the major markets of North America, Europe and Asia. *Corporate bonds*: long-term AAA-rated US corporate bonds with maturities of about 20 years. *Treasury bills*: one-month US T-bills. All figures reinvest dividends and interest and ignore transaction costs. The book also quotes the **compound annual returns** that correspond to the ending values: small stocks 12.78%, S&P 500 10.35%, corporate bonds 6.00%, T-bills 3.2%, each below its arithmetic average because returns are volatile.
+
+**The best long-run investment was a disaster when the money was needed** (book point; may not be on the slides). The course book's own illustration: great-grandparents who put \$100 into small stocks at the end of 1925 for a retirement in 1940 would have had only \$144, against \$217 from corporate bonds, and would have watched the account fall to \$15 in June 1932 (Table 11.1 shows the string of large negative small-stock returns in 1929–31). Treasury bills, by contrast, never had a losing year in the Depression. The book's lesson is that investors dislike losses most in bad times, when they need their savings, so an asset that does badly in bad times must offer a higher return; this is the idea that becomes "systematic risk" in lesson 06. (The sibling text adds that even over 5-, 10- and 20-year horizons stocks sometimes underperformed bonds, and that in 2007–09 every stock portfolio lost more than half its value.)
 
 Three things the examiner wants you to take from this:
 

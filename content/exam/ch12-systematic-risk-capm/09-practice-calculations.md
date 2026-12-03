@@ -134,6 +134,7 @@ $E[R_P] = 0.20 \times 12\% + 0.50 \times 15\% + 0.30 \times 20\% = 2.4\% + 7.5\%
 
 (a) Compute each stock's average return and volatility (sample standard deviation).
 (b) The correlation between A and B is 0.35. Compute the expected return and the volatility of a portfolio 60% in A and 40% in B.
+(c) (Textbook problem 11 type.) Instead of taking the correlation as given, estimate the actual correlation of A and B from the five years of data, then compute the volatility of the 60/40 portfolio two ways: with Eq. 12.4, and directly from the portfolio's yearly returns. Do they agree?
 
 <details class="solution"><summary>Show solution</summary>
 
@@ -154,7 +155,11 @@ $= 0.36 \times 0.005230 + 0.16 \times 0.009700 + 0.168 \times 0.007122$
 $= 0.001883 + 0.001552 + 0.001196 = 0.004631$.
 $\mathrm{SD}(R_P) = \sqrt{0.004631} = 0.0681 = 6.81\%$.
 
-**Evaluate.** The portfolio's volatility (6.81%) is below *both* stocks' volatilities (7.23% and 9.85%), and well below their weighted average ($0.6 \times 7.23 + 0.4 \times 9.85 = 8.28\%$): the modest correlation of 0.35 delivers a real diversification benefit. (Divide by $T - 1 = 4$, not 5: these are sample data.)
+(c) Sample covariance: products of the deviations $(1.6)(5) + (-10.4)(-5) + (8.6)(13) + (-3.4)(-13) + (3.6)(0) = 8 + 52 + 111.8 + 44.2 + 0 = 216$; $\mathrm{Cov} = 216/4 = 54$ %² $= 0.0054$. Correlation $= 54/(7.2319 \times 9.8489) = 0.7582$.
+Eq. 12.4 with this correlation (using $2 w_1 w_2 \mathrm{Cov}$ for the cross term): $0.001883 + 0.001552 + 2(0.6)(0.4)(0.0054) = 0.001883 + 0.001552 + 0.002592 = 0.006027$, so $\mathrm{SD}(R_P) = \sqrt{0.006027} = 7.76\%$.
+Directly: the portfolio's yearly returns are $0.6 R_A + 0.4 R_B$: $9.6\%$, $-1.6\%$, $17.0\%$, $-0.6\%$, $8.8\%$. Mean $= 33.2/5 = 6.64\%$ (as in (b)). Squared deviations $8.7616 + 67.8976 + 107.3296 + 52.4176 + 4.6656 = 241.072$; variance $= 241.072/4 = 60.268$ %² $= 0.006027$; $\mathrm{SD} = 7.76\%$. Identical, as it must be: Eq. 12.4 is the algebra of the direct computation.
+
+**Evaluate.** The portfolio's volatility in (b) (6.81%) is below *both* stocks' volatilities (7.23% and 9.85%), and well below their weighted average ($0.6 \times 7.23 + 0.4 \times 9.85 = 8.28\%$): the modest correlation of 0.35 delivers a real diversification benefit. With the data's actual correlation of 0.76 in (c) the benefit is smaller, 7.76% against 8.28%, but still there. (Divide by $T - 1 = 4$, not 5: these are sample data.)
 
 </details>
 </div>

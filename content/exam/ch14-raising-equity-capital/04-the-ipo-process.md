@@ -23,6 +23,8 @@ Before the details, read this timeline left to right and count the steps between
 - **Regulatory burden and cost**: SEC-style disclosure, quarterly reporting, Sarbanes-Oxley internal controls; plus the IPO's own costs (underwriting fee of about 7%, legal and accounting fees).
 - **Loss of control** and short-term earnings pressure; **transparency** that helps competitors.
 
+The book itself names exactly **two** advantages (greater liquidity, which lets the private investors diversify, and better access to capital) and two disadvantages: dispersed ownership undermines investors' ability to monitor management, "and thus represents a loss of control" (the book's words: the major advantage of an IPO is also one of its major disadvantages); and the firm must meet the costly, time-consuming disclosure, accountability and board standards imposed after the early-2000s scandals by the SEC, the exchanges and the Sarbanes-Oxley Act of 2002. The other bullets are the slides' additions. For scale, the book's RealNetworks raised about \$30 million in its last private round, \$43 million in its IPO and \$267 million in a follow-on less than two years later; the 25 largest IPOs in the world each raised \$7 billion or more (the newer text: median US IPO about \$180 million in 2020; the largest, Alibaba 2014, about \$21.8 billion).
+
 <div class="memo">
 
 **"Liquidity and Capital versus Control and Compliance."** The advantages and disadvantages of going public (plus the disclosure that comes with compliance). Two L-C pairs: the firm gains Liquidity for its owners and access to Capital; it loses Control (dispersed owners cannot monitor managers, and founders answer to the market) and takes on Compliance costs and disclosure.
@@ -31,16 +33,16 @@ Before the details, read this timeline left to right and count the steps between
 
 ## The players and the paperwork
 
-- **Underwriter**: an investment bank that manages the offering and designs its structure. Large IPOs are run by a **lead underwriter** together with a **syndicate** of other banks that help market and sell the issue (and share the risk).
+- **Underwriter**: an investment bank that manages the offering and designs its structure. Large IPOs are run by a **lead underwriter** together with a **syndicate** of other banks that help market and sell the issue (and share the risk). Underwriters market the deal, handle the filings, take part in setting the offer price, and the lead underwriter usually commits to *making a market* in the stock afterwards (and assigns an analyst to cover it), which keeps the shares liquid.
 - **Registration statement**: the legal document filed with the regulator (in the US the SEC, the Securities and Exchange Commission) containing financial and other information about the company. In the US it is the **S-1**.
 - **Preliminary prospectus** or **red herring**: the part of the registration statement circulated to investors before the price is set (named after the red warning text on its cover).
 - **Final prospectus**: issued once the regulator approves the registration statement; it contains all the details of the IPO including the number of shares and the offer price.
 
 ## Valuation, road show and book building
 
-The underwriters value the company in two ways you already know from earlier chapters: discounting future cash flows, and **comparables** (multiples such as P/E of similar listed firms). This gives a preliminary **price range**.
+The underwriters value the company in two ways you already know from earlier chapters: discounting future cash flows, and **comparables** (multiples such as P/E or enterprise value/EBIT of similar firms, in particular *recent IPOs*; the book says underwriters use both methods and lean on recent-IPO comparables when the two disagree). This gives a preliminary **price range**.
 
-Then senior management and the underwriters travel on a **road show**, presenting the company to the underwriters' biggest customers, mainly institutional investors. Those investors tell the bankers how many shares they would like and at what price. These are *non-binding* indications of interest. Collecting them is called **book building**. From the book the underwriters set the final **offer price** and the number of shares.
+Then senior management and the underwriters travel on a **road show**, presenting the company to the underwriters' biggest customers, mainly institutional investors such as mutual funds and pension funds. Those investors tell the bankers how many shares they would like and at what price. These are *non-binding* indications of interest (customers rarely renege, because they value their relationship with the underwriter). Collecting them and adjusting the price until the issue is unlikely to fail is called **book building**. From the book the underwriters set the final **offer price** and the number of shares. If the book shows weak demand the firm may withdraw: about 20% of IPOs are withdrawn, and few of those firms ever go public later (a figure from the newer *Corporate Finance* text; not in the course book or the slides).
 
 <div class="memo">
 
@@ -62,7 +64,7 @@ Then senior management and the underwriters travel on a **road show**, presentin
 
 *Your stake afterwards:* $500{,}000 / 10{,}100{,}000 = 4.95\%$.
 
-Different multiples give different values; the underwriters use this only as the start of the price range, then let book building refine it.
+Different multiples give different values; the underwriters use this only as the start of the price range, then let book building refine it. The book's own version (Example 14.2, Wagner, Inc.) works the same way with two multiples from four recent IPOs: average P/E of 21.2 × earnings \$15M = \$318M of equity, over the 20 million shares outstanding *after* the IPO = \$15.90; average price/revenues of 0.9 × revenues \$325M = \$292.5M, over 20M = \$14.63. Different ratios give different values, so the underwriters take a \$13–17 range on the road show.
 
 </div>
 
@@ -91,7 +93,7 @@ Do not confuse this with the **primary market** and **secondary market** (standa
 |---|---|---|---|
 | **Best-efforts** | The underwriter tries to sell the shares at the best price possible but does *not* guarantee they will all be sold. Often "all-or-none": the deal is cancelled unless everything sells. | The issuing firm | Smaller IPOs |
 | **Firm commitment** | The underwriter *guarantees* to sell all the shares at the offer price: it buys the whole issue from the firm at a small discount (the spread) and resells it at the offer price. If it cannot sell them, it keeps the shares and takes the loss. | The underwriter | The most common type |
-| **Auction IPO** | Investors bid the price and number of shares they want. The offer price is the *highest price at which the whole issue can be sold* given the bids. Everybody pays that price. | Shared; the market sets the price | Rare (Google 2004; WR Hambrecht's OpenIPO) |
+| **Auction IPO** | Investors bid the price and number of shares they want. The offer price is the *highest price at which the whole issue can be sold* given the bids. Everybody pays that price. | Shared; the market sets the price | Rare. WR Hambrecht brought the method to the US with its online OpenIPO (first deal Ravenswood Winery, \$11.55 million, 1999); Google used it in 2004 and Interactive Brokers raised \$1.2 billion by OpenIPO in 2007, but Hambrecht completed fewer than 30 auctions in 1999–2008 and none since. The book's reading: without book building, large investors' valuations are not collected, so pricing is less accurate and investors stay away. It also notes an auction reduces the underwriter's role and therefore the fees, but gives up the certainty of a firm commitment. (The newer text adds the **hybrid auction**, bids plus the company setting the price below the clearing level, used by Airbnb and DoorDash in 2020.) |
 
 Press "Demand turns out weak" in this diagram and watch where the red appears in each of the three columns.
 
@@ -105,7 +107,7 @@ Press "Demand turns out weak" in this diagram and watch where the red appears in
 
 </div>
 
-Mock Q6 describes a firm commitment as "the underwriter purchases the entire issue at a small discount and then resells it at the offer price". Learn the sentence. Option C of that question (sells for the best possible price, no guarantee) is best-efforts and option D (solicits bids, chooses the highest clearing price) is an auction.
+Mock Q6 describes a firm commitment as "the underwriter purchases the entire issue at a small discount and then resells it at the offer price". Learn the sentence. Option C of that question (sells for the best possible price, no guarantee) is best-efforts and option D (solicits bids, chooses the highest clearing price) is an auction. All three options are lifted from the book's summary table (Table 14.4): firm commitment = "underwriter purchases the entire issue at an agreed price and sells it to investors at a higher price"; best-efforts = "underwriter makes its best effort to sell the issue to investors at an agreed price"; auction = "firm or underwriter solicits bids (price and quantity) from investors, and chooses the highest price at which there is sufficient demand to sell the entire issue". The book's Google box: on 18 August 2004 Google sold 19.6 million shares at \$85 (\$1.67 billion, then the largest US auction IPO) and the stock opened the next day at \$100; Google chose the auction to allocate shares to more individual investors, let bidders set an accurate price, and avoid the allocation scandals of the dot-com era.
 
 <div class="key">
 
@@ -120,13 +122,13 @@ Mock Q6 describes a firm commitment as "the underwriter purchases the entire iss
 | \$13.20 | 1,200,000 | 3,000,000 |
 | \$13.00 | 800,000 | 3,800,000 |
 
-Walk down the price list accumulating demand. At \$13.40 cumulative demand first reaches 1.8 million, so **\$13.40** is the offer price: the highest price at which all 1.8 million shares can be sold. If the firm wanted to sell 2.3 million shares it would have to go down to \$13.20 and would raise $13.20 \times 2.3\text{M} = \text{\$}30.36$ million.
+Walk down the price list accumulating demand. At \$13.40 cumulative demand first reaches 1.8 million, so **\$13.40** is the offer price: the highest price at which all 1.8 million shares can be sold. If the firm wanted to sell 2.3 million shares it would have to go down to \$13.20 and would raise $13.20 \times 2.3\text{M} = \text{\$}30.36$ million. (This is the book's problem 7–8 exactly. Its text example, Table 14.3, sells 3 million shares: cumulative demand is 75k at \$19.50, 225k at \$19.00, 1,075k at \$18.50 and 3,000k at \$18.00, so the price is \$18. Its Example 14.3, Fleming Educational Software, sells 500,000 shares and clears at \$7.00 with cumulative demand exactly 500,000.) If cumulative demand at the winning price *exceeds* the shares offered, everyone who bid above that price is filled in full and the bidders at exactly the winning price are rationed pro rata.
 
 </div>
 
 ## Over-allotment (greenshoe) and the lock-up
 
-- **Over-allotment allocation (greenshoe provision)**: the underwriter has the option to sell up to **15% more shares** than planned, at the offer price. In practice the underwriter sells 115% of the issue, which leaves it short 15%. If the price rises after the IPO, it exercises the greenshoe and gets the extra shares from the company at the offer price. If the price falls, it buys the 15% back in the market, which supports the price. Either way the underwriter is covered.
+- **Over-allotment allocation (greenshoe provision)**: the underwriter has the option to sell up to **15% more shares** than planned, at the offer price. In practice the underwriter sells 115% of the issue, which leaves it short 15%. If the price rises after the IPO, it exercises the greenshoe and gets the extra shares from the company at the offer price. If the price falls, it buys the 15% back in the market, which supports the price. Either way the underwriter is covered. (Book example: RealNetworks offered 3,000,000 shares at \$12.50 with a greenshoe for a further 450,000, exactly 15%; the name comes from the Green Shoe Company, the first issuer to use one.) The firm-commitment risk the greenshoe guards against is real: in the British Petroleum privatisation of October 1987 the offer price was set just before the market crash and the underwriters ended the first day facing a \$1.29 billion loss; normally the US offer price is fixed within a day of the IPO.
 - **Lock-up**: existing shareholders (insiders, VCs) agree not to sell their shares for a period, usually **180 days**, after the IPO. This stops a flood of insider selling and signals confidence.
 
 <div class="memo">
@@ -137,8 +139,10 @@ Walk down the price list accumulating demand. At \$13.40 cumulative demand first
 
 ## Newer routes to a listing (slides 14.4 and 15)
 
-- **Direct listing**: the firm lists its *existing* shares on an exchange without underwriters and without raising new money (Spotify, 2018). No dilution, no spread, but no new capital either.
-- **SPAC (Special Purpose Acquisition Company)**: a "blank cheque" company that first raises money in its own IPO and then merges with a private firm, which thereby becomes public with a *negotiated* valuation. SPACs boomed in 2020–21, offered a faster and more certain route than a traditional IPO, and have since cooled after weak performance. The general name for "a private firm merges into a company that is already listed and so becomes public without its own IPO" is a **reverse merger** (standard term; may not be on the slides); a SPAC deal is one kind of reverse merger.
+Neither route is in the course book's chapter (the direct listing and SPAC definitions below follow the authors' newer *Corporate Finance* text).
+
+- **Direct listing**: the firm lists its *existing* shares on an exchange without underwriters and without raising new money (Spotify, 2018). No dilution, no spread, no road show, book building, lockup or greenshoe, but no new capital either, and no underwriter committed to making a market.
+- **SPAC (Special Purpose Acquisition Company)**: a shell ("blank cheque") company created solely to raise money in its own IPO and then find a private target and take it public by merging with it, at a *negotiated* valuation. SPACs boomed in 2020–21 (nearly 40% of new listings in 2021) as a faster route than a traditional IPO, but the book finds them no cheaper once all costs are counted, and the cash the target actually receives is uncertain because SPAC investors may redeem their shares before the merger; post-merger performance has been poor. The general name for "a private firm merges into a company that is already listed and so becomes public without its own IPO" is a **reverse merger** (standard term; may not be on the slides); a SPAC deal is one kind of reverse merger.
 
 <div class="tip">
 

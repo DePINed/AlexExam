@@ -21,7 +21,7 @@ This is what "a promise to pay fixed amounts" looks like on a timeline. Look at 
 
 <div class="key">
 
-**Chief advantage of debt** (a mock-exam true/false): debt does **not dilute** the current owners' share of the business. Second advantage: the interest tax shield.
+**Chief advantage of debt** (a mock-exam true/false): debt does **not dilute** the current owners' share of the business. Second advantage: the interest tax shield. The course book's chapter opening says the same in one breath: debt financing does not dilute ownership, but the firm is legally obliged to make the interest and principal payments, and if it fails it is in **default** and can be forced into bankruptcy.
 
 </div>
 

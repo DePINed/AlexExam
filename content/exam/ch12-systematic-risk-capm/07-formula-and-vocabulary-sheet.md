@@ -45,8 +45,10 @@ The sheet also repeats the Chapter 11 tools you need for problems that start fro
 | | $\rho = 0$: $\mathrm{Var}(R_P) = w_1^2\sigma_1^2 + w_2^2\sigma_2^2$ | cross term vanishes | Knob off: the cross term dies. |
 | | $\rho = -1$: $\mathrm{SD}(R_P) = \lvert w_1\sigma_1 - w_2\sigma_2 \rvert$ | can be zero | Knob fully down: $(a-b)^2$, risk can reach zero. |
 | | $n$ independent stocks, equal weights, same $\sigma$: $\mathrm{SD}(R_P) = \sigma/\sqrt{n}$ | from Chapter 11 | **Ten stocks, a third of the risk** ($\sqrt{10} \approx 3.2$). |
+| | Equally weighted, $n$ stocks: $\mathrm{Var}(R_P) = \frac{1}{n}\,\overline{\mathrm{Var}} + \left(1 - \frac{1}{n}\right)\overline{\mathrm{Cov}}$; floor $\mathrm{SD}(R_P) \to \sqrt{\overline{\mathrm{Cov}}} = \sqrt{\bar\rho}\,\sigma$ | average variance and average covariance of the stocks (book formula; may not be on the slides) | Own risk fades with $1/n$; the average covariance is the floor (40% stocks, $\rho = 0.25$: 20%). |
 | | Market cap$_i$ = shares$_i$ × price$_i$; $w_i^{Mkt} = \text{cap}_i / \sum_j \text{cap}_j$ | value-weighted (market) portfolio | **Cap, not count.** Value-weighted needs no rebalancing. |
 | | $\beta_i = \dfrac{\mathrm{Cov}(R_i,R_{Mkt})}{\mathrm{Var}(R_{Mkt})} = \dfrac{\sigma_i\,\mathrm{Corr}(R_i,R_{Mkt})}{\sigma_{Mkt}}$ | $\sigma_{Mkt}$ volatility of the market | **Beta is how much it Bends with the market:** the slope of stock on market. Market $\beta = 1$, T-bills 0. |
+| | $R_i - r_f = \alpha_i + \beta_i\,(R_{Mkt} - r_f) + \varepsilon_i$ | regression of excess returns: slope $\beta$, intercept $\alpha$, residual $\varepsilon$ zero on average (book formula; may not be on the slides) | Beta is the slope of the dots, alpha the height above the line, the scatter the diversifiable risk. |
 | | $\Delta R_i \approx \beta_i \times \Delta R_{Mkt}$ | "stock moves $\beta$ times the market"; $\beta = \Delta R_i / \Delta R_{Mkt}$ | Beta is a multiplier: stock move over market move. |
 | | Market risk premium $= E[R_{Mkt}] - r_f$ | $r_f$ risk-free rate; also called the equity risk premium | The **bonus**: premium, not return. Subtract $r_f$ first. |
 | 12.6 | $E[R_i] = r_f + \beta_i\,(E[R_{Mkt}] - r_f)$ | CAPM; $E[R_i]$ is also the cost of equity $r_E$ | **Base + Beta × Bonus.** What investors demand is what the firm must deliver. |
@@ -67,27 +69,38 @@ The sheet also repeats the Chapter 11 tools you need for problems that start fro
 | Variance | Volatility squared; the quantity Eq. 12.4 computes. |
 | Covariance | Measure of how two returns move together, in (return)² units; sign gives direction. |
 | Correlation ($\rho$) | Covariance scaled to lie between −1 and +1; the degree to which two returns share common risk. |
-| Diversification | Reduction of risk from holding many securities whose risks are not perfectly correlated. |
+| Diversification | The averaging out of independent risks in a large portfolio; reduces risk whenever the securities are not perfectly correlated. |
 | Independent / firm-specific / unsystematic / diversifiable risk | Risk unique to a firm; averaged out in a large portfolio; earns no risk premium. |
-| Common / market / systematic / undiversifiable risk | Risk that affects all firms through the economy; cannot be diversified away; earns a risk premium. |
+| Common / market / systematic / undiversifiable risk | Risk that affects all firms through the economy (common risk = perfectly correlated risk); cannot be diversified away; earns a risk premium. |
 | Market portfolio | Portfolio of all risky securities held in proportion to their market values; the benchmark for systematic risk; $\beta = 1$. |
 | Value-weighted portfolio | Portfolio in which each security's weight equals its market cap divided by the total; the market portfolio is one; needs no rebalancing when prices move. |
-| Efficient portfolio | A portfolio that cannot be diversified any further: no other portfolio offers a higher expected return for the same volatility (or lower volatility for the same expected return); it carries only systematic risk. The CAPM assumes the market portfolio is efficient (standard term; may not be on the slides). |
+| Equal-ownership portfolio | The book's second name for a value-weighted portfolio: you own the same fraction of every firm's shares outstanding (book term; may not be on the slides). |
+| Passive portfolio | A portfolio that needs no rebalancing in response to price changes; a value-weighted portfolio is one (book term; may not be on the slides). |
+| Price-weighted portfolio | Holds an equal *number* of shares of each stock, so weights follow share prices, not firm size; the Dow Jones Industrial Average (30 stocks) is one, which is why it is not the market proxy (book term; may not be on the slides). |
+| Equally weighted portfolio | The same dollar amount in each stock (weights $1/n$); not the market portfolio (book term; may not be on the slides). |
+| Efficient portfolio | A portfolio that contains only systematic risk and cannot be diversified further: there is no way to lower its volatility without lowering its expected return. Under the CAPM the market portfolio is the efficient portfolio (book term; may not be on the slides). |
 | Market capitalisation | Shares outstanding × share price. |
-| Market proxy | An index used to stand in for the unobservable market portfolio, e.g. the S&P 500. |
-| S&P 500 | Value-weighted index of 500 large U.S. stocks; the usual U.S. market proxy. |
+| Market proxy | A portfolio whose return is believed to track the true, unobservable market portfolio closely, e.g. the S&P 500. |
+| S&P 500 | Value-weighted index of 500 of the largest U.S. stocks (about 80% of U.S. market cap); the usual U.S. market proxy. |
+| Market index / index fund / ETF | An index reports the value of a particular portfolio (S&P 500, Wilshire 5000); an index fund or exchange-traded fund (ETF, e.g. SPY) lets a small investor hold that portfolio and so buy broad diversification cheaply (book terms; may not be on the slides). |
 | Beta ($\beta$) | Expected % change in a security's (excess) return for a 1% change in the market's (excess) return; the measure of systematic risk; slope of the regression of the stock's returns on the market's. |
+| Cyclical / defensive stocks | Cyclical stocks (computer hardware, luxury goods, cars, leisure) have demand that moves with the business cycle and betas above 1; defensive stocks (household products, food, beverages, utilities) have demand insensitive to the economy and betas well below 1 (book terms; may not be on the slides). |
+| Linear regression / error term | The best-fit line of a stock's excess returns on the market's excess returns; its slope is beta, its intercept alpha, and the residual $\varepsilon_i$ (zero on average) is the diversifiable risk (book terms; may not be on the slides). |
 | Excess return | Return minus the risk-free rate. |
-| Risk-free rate ($r_f$) | Return on a riskless investment (short-term government bills); $\beta = 0$. |
-| Market risk premium / equity risk premium | $E[R_{Mkt}] - r_f$; the reward per unit of beta. |
+| Risk-free rate ($r_f$) | The rate at which money can be borrowed or lent without risk; proxied by government (Treasury) yields: short-term bills on the slides, matched to the investment's horizon in the book; $\beta = 0$. |
+| Market risk premium / equity risk premium | $E[R_{Mkt}] - r_f$, the reward per unit of beta; the textbook estimates it as the historical average excess return of the market (5% to 7% for the S&P 500 over Treasury bonds, depending on the period). |
 | Risk premium of security $i$ | $\beta_i \times$ market risk premium $= E[R_i] - r_f$. |
-| Capital Asset Pricing Model (CAPM) | Model stating $E[R_i] = r_f + \beta_i (E[R_{Mkt}] - r_f)$: systematic risk alone determines expected return. |
+| Capital Asset Pricing Model (CAPM) | Equilibrium model stating $E[R_i] = r_f + \beta_i (E[R_{Mkt}] - r_f)$: systematic risk alone determines expected return. |
+| Homogeneous expectations | The CAPM assumption that all investors share the same estimates of volatilities, correlations and expected returns (book term; may not be on the slides). |
 | Cost of equity capital ($r_E$) | Return equity investors require; given by the CAPM; the discount rate for equity-financed projects of the same risk. |
-| Security market line (SML) | Graph of the CAPM: expected return against beta; all fairly priced securities lie on it. |
+| Security market line (SML) | Graph of the CAPM: expected return against beta, a straight line through $(0, r_f)$ and $(1, E[R_{Mkt}])$; all fairly priced securities lie on it. |
+| Capital market line (CML) | In the volatility picture, the line from the risk-free asset through the market portfolio: the best expected return for each level of volatility. Not the SML, and not on the exam beyond this sentence (book term; may not be on the slides). |
 | Above / below the SML | Offered return exceeds / falls short of the CAPM return: underpriced (buy) / overpriced (avoid). |
-| Alpha ($\alpha$) | The gap between a stock's expected (or realised) return and the return the CAPM says it should earn: $\alpha = E[R_i] - [r_f + \beta_i(E[R_{Mkt}] - r_f)]$; positive above the SML, negative below, zero for every stock if the CAPM holds exactly (standard term; may not be on the slides). |
-| Required vs realised return | What the CAPM says investors need beforehand vs what the investment actually delivered. |
-| Negative-beta asset | Moves against the market; negative risk premium; "recession insurance". |
+| Alpha ($\alpha$) | The gap between a stock's expected (or realised) return and the return the CAPM says it should earn: $\alpha = E[R_i] - [r_f + \beta_i(E[R_{Mkt}] - r_f)]$; positive above the SML, negative below, zero for every stock if the CAPM holds exactly; estimated from history it is the intercept of the beta regression (book term; may not be on the slides). |
+| Required return | The expected return an investment must offer to compensate for its risk; the CAPM return, and the investor's hurdle before buying. |
+| Realised return | What the investment actually delivered over the period, $(P_1 - P_0 + \text{Div})/P_0$; compare it with the CAPM required return. |
+| Negative-beta asset | Moves against the market (goods or services in greater demand in a recession); negative risk premium, expected return below $r_f$; "recession insurance". |
+| Multi-factor model (chapter appendix) | Prices systematic risk with several portfolios ("risk factors": the market, small-minus-big, high-minus-low and momentum in the Fama-French-Carhart specification) instead of the market alone; the appendix is not in the module guide's reading (book term; may not be on the slides). |
 
 ## D. Ten things to be able to say from memory
 

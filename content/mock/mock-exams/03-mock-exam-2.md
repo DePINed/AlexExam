@@ -203,7 +203,7 @@ Why the others are wrong: A – the mortgage bond is *secured*, so it is the saf
 
 **Answer: TRUE.**
 
-A sinking fund spreads the repayment of principal over the life of the bond. The issuer either repurchases bonds in the open market at the current price or calls a portion at par (often selected by lottery). Benefits: it reduces default risk because the principal is not all due in one lump. Drawback for bondholders: bonds may be called at par when they trade above par. From the company's view it increases the cash outflows during the bond's life and reduces the final outflow at maturity. The opposite structure is a **balloon payment**, where only interest is paid during the bond's life and the whole principal is due at maturity.
+A sinking fund spreads the repayment of principal over the life of the bond. The issuer either repurchases bonds in the open market at the current price or calls a portion at par (often selected by lottery). Benefits: it reduces default risk because the principal is not all due in one lump. Drawback for bondholders: bonds may be called at par when they trade above par. From the company's view it increases the cash outflows during the bond's life and reduces the final outflow at maturity. If the sinking-fund payments are not enough to retire the whole issue, the large remaining repayment at maturity is called a **balloon payment**.
 
 </details>
 </div>
@@ -221,7 +221,7 @@ D) The principal of Treasury Inflation-Protected Securities (TIPS) is fixed in n
 
 **Answer: B.**
 
-The slides list: **T-bills** – short-term, maturities up to 52 weeks, sold at a discount with no coupons; **T-notes** – 2 to 10 years, semiannual coupons; **T-bonds** – 20 to 30 years, semiannual coupons; **TIPS** – principal adjusted for inflation using the CPI, with interest paid on the adjusted principal.
+The slides list: **T-bills** – short-term, maturities up to 52 weeks, sold at a discount with no coupons; **T-notes** – 2 to 10 years, semiannual coupons; **T-bonds** – 20 to 30 years, semiannual coupons; **TIPS** – principal adjusted for inflation using the CPI, with interest paid on the adjusted principal. (The authors' longer *Corporate Finance* text draws the lines slightly differently: notes 1 to 10 years, bonds longer than 10 years, with 30-year bonds the ones currently issued; option B is correct under both. The course book itself does not cover Treasury securities in this chapter.)
 
 Why the others are wrong: A swaps the features of bills and bonds. C swaps bonds and bills. D is the opposite of what TIPS do: their principal *rises* with inflation (and the final repayment is protected against deflation: you get at least the original face value).
 
@@ -284,7 +284,7 @@ Sinking fund $= 0.125 \times €400 \text{ million} = €50 \text{ million}$.
 
 Total payment $= €24 + €50 = €74 \text{ million}$.
 
-**Evaluate.** Option A is the coupon alone and option B the sinking-fund payment alone. Option D treats the whole principal as due in year 1, which is a balloon structure, not a sinking fund. After this payment only €350 million remains outstanding, so next year's coupon falls to €21 million; the sinking fund steadily reduces both the interest bill and the final repayment.
+**Evaluate.** Option A is the coupon alone and option B the sinking-fund payment alone. Option D treats the whole principal as repayable on the first coupon date; under a sinking fund it is retired in instalments, and without one it would be due at maturity in year 8. After this payment only €350 million remains outstanding, so next year's coupon falls to €21 million; the sinking fund steadily reduces both the interest bill and the final repayment.
 
 </details>
 </div>
@@ -304,7 +304,7 @@ D) The risk-free interest rate.
 
 **Answer: B.**
 
-When future outcomes are uncertain and the environment is stable, the historical **average** (arithmetic mean) return is the unbiased estimate of the expected return. The slides' S&P 500 example makes exactly this point: "our best estimate of the expected return for the S&P 500 is its average return, 3.1%, but it is risky, with a standard deviation of 24.1%".
+When future outcomes are uncertain and the environment is stable, the historical **average** (arithmetic mean) return is the unbiased estimate of the expected return. The book's S&P 500 example (Example 11.3, returns for 2005–2009) makes exactly this point: "our best estimate of the expected return for the S&P 500 is its average return, 3.1%, but it is risky, with a standard deviation of 24.1%".
 
 Why the others are wrong: A – a single year is one draw from the distribution and is far too noisy. C – the standard deviation measures risk (how far returns tend to fall from the average), not the level of return. D – the risk-free rate is the expected return of a riskless asset, not of a risky stock, which should earn a risk premium above it.
 

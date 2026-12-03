@@ -25,7 +25,7 @@ D) Commercial banks
 
 **Answer: D.**
 
-The chapter (and the slides) list four sources of equity for private companies: angel investors, venture capital firms, institutional investors (pension funds, insurance companies, endowments, foundations) and corporate investors. A commercial bank lends money; a loan is **debt**, not equity, so the bank does not become a part-owner.
+The chapter (and the slides) list four sources of equity for private companies: angel investors, venture capital firms, institutional investors (pension funds, insurance companies, endowments, foundations) and corporate investors (the newer editions add private equity firms as a fifth: the "A VC PIC" hook). A commercial bank lends money; a loan is **debt**, not equity, so the bank does not become a part-owner.
 
 Why the others are wrong: A, B and C are all named sources of private equity capital. Institutional investors (C) may invest directly or indirectly as limited partners in venture capital funds, but they are still equity providers.
 

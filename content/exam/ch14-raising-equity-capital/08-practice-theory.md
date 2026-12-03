@@ -77,7 +77,7 @@ D) Most entrepreneurs do not have relationships with individuals who have substa
 
 <details class="solution"><summary>Show solution</summary>
 
-**D** (mock Q3). Angels are found through personal networks, and most founders simply do not know anyone rich enough. A is backwards (VCs typically demand *more* control, via board seats). B is wrong because angels do not charge fees. C is wrong because angels' expertise is one of their main attractions.
+**D** (mock Q3; the book's own words). Angels are found through personal networks, and most founders, especially first-time founders, "have few relationships with people who have substantial capital to invest"; firms also soon need more than a few angels can supply. A is backwards (VCs typically demand *more* control, via board seats). B is wrong because angels do not charge fees. C is wrong because angels' expertise is one of their main attractions.
 
 </details>
 </div>
@@ -188,7 +188,7 @@ Underpricing means the market values the shares **more** on the first trading da
 
 <details class="solution"><summary>Show solution</summary>
 
-Some investors are better informed about the firm's true value than others. When an IPO is underpriced, informed investors pile in, the issue is oversubscribed, and uninformed investors receive only a small allocation. When an IPO is overpriced, informed investors stay away and uninformed investors get everything they asked for. So the uninformed investor "wins" (gets a full allocation) mostly when the deal is bad. To keep uninformed investors participating at all, IPOs must be underpriced *on average*.
+Some investors are better informed about the firm's true value than others. When an IPO is underpriced, informed investors pile in, the issue is oversubscribed, and uninformed investors receive only a small allocation. When an IPO is overpriced, informed investors stay away and uninformed investors get everything they asked for. So the uninformed investor "wins" (gets a full allocation) mostly when the deal is bad. To keep uninformed investors participating at all, IPOs must be underpriced *on average*. If the question instead asks for the *book's* reason, answer: underwriters bear the risk of a firm commitment, shares priced low are easier to sell, so they use book-building information to underprice deliberately.
 
 </details>
 </div>
@@ -199,7 +199,7 @@ Some investors are better informed about the firm's true value than others. When
 
 <details class="solution"><summary>Show solution</summary>
 
-Because the number of IPOs swings dramatically from year to year ("hot" and "cold" markets), while firms' underlying **need for capital should not vary so widely** from one year to the next (critical thinking Q8). Name the other three puzzles if asked: underpricing, the high and uniform 7% cost, and long-run underperformance over three to five years.
+Because the number of IPOs swings dramatically from year to year ("hot" and "cold" markets), while firms' underlying **need for capital should not vary so widely** from one year to the next (critical thinking Q8). The book's illustration: an almost seven-fold rise in IPOs from the early to the mid-1990s and a drop of nearly 75% from 2000 to 2001; no change in growth opportunities can plausibly explain swings that size, so the number of IPOs is not driven solely by the demand for capital. Name the other three puzzles if asked: underpricing, the high and uniform 7% cost, and long-run underperformance over three to five years.
 
 </details>
 </div>
@@ -221,7 +221,7 @@ A **rights offer** has lower costs (little or no underwriting) and **protects ex
 
 <details class="solution"><summary>Show solution</summary>
 
-**Adverse selection**, the "lemons problem". Managers who protect their existing shareholders will sell new shares only at a price that correctly values or **overvalues** the firm. Investors understand this, so they infer from the decision to sell that the firm is likely overvalued, and the price drops on the announcement (a few percent on average, about 1.5% to 3%). Critical thinking Q11.
+**Adverse selection**, the "lemons problem". Managers who protect their existing shareholders will sell new shares only at a price that correctly values or **overvalues** the firm. Investors understand this, so they infer from the decision to sell that the firm is likely overvalued, and the price drops on the announcement. The book's chart (Figure 14.9) shows a drop of about 1.5% on the announcement day, and the value destroyed can be a significant fraction of the money raised. Critical thinking Q11.
 
 </details>
 </div>

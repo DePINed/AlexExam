@@ -80,7 +80,7 @@ $R_P = 0.40 \times 20\% + 0.60 \times (-5\%) = 8\% - 3\% = 5\%$. Same answer.
 **(c) New weights if you do not trade.**
 $w_{Apple} = 48{,}000 / 105{,}000 = 0.4571 = 45.71\%$; $\quad w_{Coke} = 57{,}000 / 105{,}000 = 0.5429 = 54.29\%$.
 
-Apple's weight rose from 40% to 45.71% because it outperformed. (Rounded to 2 decimals of a percent.)
+Apple's weight rose from 40% to 45.71% because its 20% return beat the portfolio's 5%: without trading, the weights rise for the stocks whose return exceeds the portfolio's return and fall for the others. (Rounded to 2 decimals of a percent.)
 
 </div>
 
@@ -101,6 +101,8 @@ E[R_P] = w_1 E[R_1] + w_2 E[R_2] + \dots + w_n E[R_n] \qquad (12.3)
 $$
 
 To use it you need exactly two ingredients: the expected return of each asset, and the weight of each asset (Critical Thinking question 1).
+
+A theory twist from the textbook problems (problem 5): you could instead compute the portfolio's expected return directly, from the expected end value and dividends of the portfolio as a whole. Which method gives the higher number? Neither: both give exactly the same expected return, because the expectation of a weighted sum is the weighted sum of the expectations.
 
 <div class="memo">
 
