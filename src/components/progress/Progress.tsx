@@ -78,6 +78,35 @@ const PageCtx = createContext<Info | null>(null);
 
 /** Says which page this is, for the buttons and the section bookmarks inside it. */
 export function PageInfo({ value, children }: { value: Info; children: ReactNode }) {
+  // Opened at a bookmarked section (#id): once fonts, formulas and diagrams have settled, put the heading back
+  // just under the header if the page grew above it meanwhile.
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id) return;
+    let cancelled = false;
+    const align = () => {
+      const el = document.getElementById(id);
+      if (cancelled || !el) return;
+      const top = el.getBoundingClientRect().top;
+      if (top < 40 || top > 200) el.scrollIntoView({ block: "start" });
+    };
+    const timers = [150, 600, 1500].map((ms) => setTimeout(align, ms));
+    document.fonts?.ready.then(align);
+    const stop = () => {
+      cancelled = true;
+    };
+    // (the reader's own scroll wins)
+    window.addEventListener("wheel", stop, { once: true, passive: true });
+    window.addEventListener("touchstart", stop, { once: true, passive: true });
+    window.addEventListener("keydown", stop, { once: true });
+    return () => {
+      cancelled = true;
+      timers.forEach(clearTimeout);
+      window.removeEventListener("wheel", stop);
+      window.removeEventListener("touchstart", stop);
+      window.removeEventListener("keydown", stop);
+    };
+  }, [value.path]);
   return <PageCtx.Provider value={value}>{children}</PageCtx.Provider>;
 }
 
