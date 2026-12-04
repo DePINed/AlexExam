@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { chapters, getLessons } from "@/lib/content";
+import { CardProgress, ExamProgress } from "@/components/progress/Progress";
+import { progressGroups, STUDY_ORDER } from "@/lib/progress-data";
 
 function ChapterCard({ slug }: { slug: string }) {
   const c = chapters.find((x) => x.slug === slug)!;
@@ -21,6 +23,7 @@ function ChapterCard({ slug }: { slug: string }) {
             ? `${nLessons} page${nLessons === 1 ? "" : "s"}`
             : `${nLessons} lesson${nLessons === 1 ? "" : "s"} · ${nPractice} practice set${nPractice === 1 ? "" : "s"}`}
       </div>
+      <CardProgress keys={lessons.map((l) => `${c.slug}/${l.slug}`)} />
     </Link>
   );
 }
@@ -44,6 +47,8 @@ export default function Home() {
           and the class exercises.
         </div>
       </section>
+
+      <ExamProgress groups={progressGroups()} order={STUDY_ORDER} />
 
       <section>
         <h2 className="text-xl font-semibold">Start here</h2>

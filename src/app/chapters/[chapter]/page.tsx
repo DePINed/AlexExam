@@ -3,6 +3,7 @@ import PageSkeleton from "@/components/PageSkeleton";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { chapters, getChapter, getLessons } from "@/lib/content";
+import { ChapterBar, LessonMarked, LessonTick } from "@/components/progress/Progress";
 
 export function generateStaticParams() {
   return chapters.map((c) => ({ chapter: c.slug }));
@@ -28,6 +29,8 @@ async function ChapterBody({ params }: { params: PageProps<"/chapters/[chapter]"
         </div>
       )}
 
+      {lessons.length > 0 && <ChapterBar keys={lessons.map((l) => `${chapter.slug}/${l.slug}`)} />}
+
       <h2 className="mt-10 text-xl font-semibold">Path</h2>
       {lessons.length === 0 ? (
         <p className="mt-3 text-zinc-500">Content for this chapter is being written.</p>
@@ -39,8 +42,9 @@ async function ChapterBody({ params }: { params: PageProps<"/chapters/[chapter]"
                 href={`/chapters/${chapter.slug}/${l.slug}`}
                 className="flex items-center gap-4 rounded-lg border border-zinc-200 px-4 py-3 hover:border-zinc-400 transition"
               >
-                <span className="w-6 text-sm text-zinc-400 tabular-nums">{i + 1}</span>
+                <LessonTick pageKey={`${chapter.slug}/${l.slug}`} n={i + 1} />
                 <span className="flex-1 font-medium">{l.title}</span>
+                <LessonMarked path={`/chapters/${chapter.slug}/${l.slug}`} />
                 <span
                   className={`text-xs rounded-full px-2 py-0.5 ${
                     l.kind === "practice" ? "bg-emerald-50 text-emerald-700" : "bg-sky-50 text-sky-700"

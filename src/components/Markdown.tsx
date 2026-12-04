@@ -7,9 +7,33 @@ import rehypeSlug from "rehype-slug";
 import Diagram from "./Diagram";
 import Generator from "./Generator";
 import { Mcq } from "./Practice";
+import { SectionBookmark } from "./progress/Progress";
 import { prepareQuestions } from "@/lib/questions";
 
+type HNode = { type: string; value?: string; tagName?: string; properties?: Record<string, unknown>; children?: HNode[] };
+/** A heading's plain text; a formula in it is given as its TeX source. */
+function hastText(n?: HNode): string {
+  if (!n) return "";
+  if (n.type === "text") return n.value ?? "";
+  const cls = n.properties?.className;
+  const classes = Array.isArray(cls) ? cls.map(String) : typeof cls === "string" ? cls.split(" ") : [];
+  if (classes.includes("katex")) {
+    const find = (x: HNode): string | null => (x.tagName === "annotation" ? hastText({ type: "root", children: x.children }) : (x.children ?? []).map(find).find((t) => t !== null) ?? null);
+    return find(n) ?? "";
+  }
+  return (n.children ?? []).map(hastText).join("");
+}
+
 const components: Components = {
+  h2: ({ node, children, className, ...rest }) => {
+    const id = (rest as { id?: string }).id;
+    return (
+      <h2 className={["group", className].filter(Boolean).join(" ")} {...rest}>
+        {children}
+        {id ? <SectionBookmark id={id} label={hastText(node as unknown as HNode).replace(/\s+/g, " ").trim()} /> : null}
+      </h2>
+    );
+  },
   div: (props) => {
     const { node, ...rest } = props;
     void node;

@@ -3,6 +3,7 @@ import path from "node:path";
 import Link from "next/link";
 import Markdown from "@/components/Markdown";
 import PrintButton from "@/components/PrintButton";
+import { PageInfo } from "@/components/progress/Progress";
 
 export const metadata = { title: "Exam-day summary · Alex Exam Prep" };
 
@@ -15,7 +16,9 @@ export default function CheatSheet() {
         <PrintButton />
       </div>
       <div className="mt-4">
-        <Markdown source={body} />
+        <PageInfo value={{ pageKey: "cheat-sheet", path: "/cheat-sheet", title: "Exam-day summary", chapter: "Exam-day summary" }}>
+          <Markdown source={body} />
+        </PageInfo>
       </div>
     </div>
   );
